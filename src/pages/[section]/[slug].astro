@@ -72,9 +72,9 @@ const schema: object[] = [
   <div class="page guide">
     {!live && (
       <div class="draft-banner" role="note">
-        <strong>Draft for review.</strong>
-        {d.medical && d.review.status !== 'reviewed' ? ' Waiting for clinical review. ' : ' '}
-        This page is not on the live site and is hidden from search engines.
+        <strong>{d.medical && d.review.status !== 'reviewed' ? 'Draft, pending clinical review.' : 'Draft for review.'}</strong>
+        {' '}A clinician hasn't checked this page yet, so don't use it to make decisions about your care.
+        It is hidden from search engines.
       </div>
     )}
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: section.title, href: `/${d.section}/` }, { name: d.title, href: guideUrl(guide) }]} />
@@ -107,7 +107,7 @@ const schema: object[] = [
     <div class="prose">
       <Content />
     </div>
-    {d.serenityCta && <SerenityCTA service={d.serenityCta} />}
+    {d.serenityCta && <SerenityCTA service={d.serenityCta} campaign={guide.id} />}
     <p class="disclaimer-line">
       This guide is general information, not medical advice. Results vary from person to person.
       Talk with a licensed clinician about your own care. <a href="/medical-disclaimer/">Medical disclaimer</a>.
@@ -121,6 +121,12 @@ const schema: object[] = [
           ))}
         </ol>
       </section>
+    )}
+    {!live && d.quoteCards.length > 0 && (
+      <aside class="review-panel" aria-label="Notes for review">
+        <p><strong>For review: quote-card lines</strong></p>
+        <ul>{d.quoteCards.map((q) => <li>{q}</li>)}</ul>
+      </aside>
     )}
     <BeehiivEmbed placement="articleEnd" />
   </div>

@@ -235,3 +235,43 @@ main:focus { outline: none; }
 @media print {
   .night, .site-footer, .signup, .toc { display: none; }
 }
+
+/* Preview ribbon (preview mode only) */
+.preview-ribbon { background: var(--gold); color: var(--night-950); text-align: center; font-size: 0.9rem; font-weight: 600; padding: 0.4rem 1rem; }
+
+/* Review notes on draft guides */
+.review-panel { max-width: var(--measure); margin: 1.5rem auto; border: 2px dashed var(--gold-deep); border-radius: var(--radius); padding: 0.8rem 1.1rem; background: #fffaf0; font-size: 0.98rem; }
+.review-panel ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+
+/* Find care directory */
+.directory > h1, .directory > .lede, .directory > .breadcrumbs, .directory > .crisis, .directory > .employer-note, .directory > .prose { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+.directory .doors { margin: 1.5rem 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.8rem 1rem; margin: 2rem 0 0.5rem; position: sticky; top: 0; z-index: 2; }
+.filters label { font-weight: 600; font-size: 0.98rem; display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; }
+.filters select { font: inherit; padding: 0.35rem 0.5rem; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+.filters input[type='checkbox'] { width: 1.15rem; height: 1.15rem; accent-color: var(--night-700); }
+.filter-count { margin: 0 0 0 auto; color: var(--muted); font-size: 0.95rem; }
+.clinic-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }
+.clinic { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.15rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.clinic[hidden], [data-group][hidden] { display: none; }
+.clinic--featured { border: 2px solid var(--gold); box-shadow: 0 4px 14px rgba(138, 90, 0, 0.12); }
+.clinic-badge { margin: 0; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold-deep); }
+.clinic h3 { margin: 0.1rem 0 0.2rem; font-size: 1.2rem; }
+.clinic-loc { font-weight: 400; color: var(--muted); }
+.clinic-address { margin: 0; font-size: 0.98rem; }
+.chips { list-style: none; padding: 0; margin: 0.3rem 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chips li { background: #eef1fb; color: var(--night-700); border-radius: 999px; padding: 0.15rem 0.6rem; font-size: 0.85rem; font-weight: 600; }
+.clinic-facts { margin: 0.3rem 0; font-size: 0.95rem; display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.8rem; }
+.clinic-facts dt { font-weight: 700; color: var(--night-800); }
+.clinic-facts dd { margin: 0; color: var(--ink); }
+.clinic-sources { font-size: 0.9rem; color: var(--muted); margin-top: auto; }
+.clinic-sources summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.clinic-sources ul { padding-left: 1.1rem; margin: 0.3rem 0; }
+.clinic-sources a { word-break: break-word; }
+.empty-note { font-weight: 600; }
+.directory-foot { max-width: var(--measure); margin: 2rem auto 0; }
+@media (max-width: 34rem) {
+  .clinic-facts { grid-template-columns: 1fr; }
+  .filters { position: static; }
+  .filter-count { margin-left: 0; }
+}

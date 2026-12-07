@@ -14,6 +14,17 @@ export const site = {
   contactEmail: '',
 };
 
+/**
+ * Preview mode, for the proof of concept on the workers.dev preview address.
+ * While enabled: draft guides are shown with a "Draft, pending clinical review" banner,
+ * every page is marked noindex, and robots.txt asks search engines to stay out.
+ * Parker chose this on Dec 7, 2026. Set enabled to false before attaching doorstotherapy.com.
+ */
+export const preview = {
+  enabled: true,
+  note: 'Preview site. Not public yet: articles marked as drafts are waiting for clinical review.',
+};
+
 export const author = {
   name: 'Parker',
   // Parker's own words: he may use the title "Patient Care Team Lead".
@@ -106,6 +117,15 @@ export const sections = {
 
 export type SectionId = keyof typeof sections;
 export const sectionIds = Object.keys(sections) as SectionId[];
+
+/** Every link to Serenity carries these tags so clicks from this site can be counted. */
+export function serenityLink(url: string, campaign: string): string {
+  const u = new URL(url);
+  u.searchParams.set('utm_source', 'doorstotherapy');
+  u.searchParams.set('utm_medium', 'referral');
+  u.searchParams.set('utm_campaign', campaign);
+  return u.href;
+}
 
 export const crisis = {
   line: 'If you are in crisis or thinking about suicide, call or text 988, or chat at 988lifeline.org. In an emergency, call 911.',

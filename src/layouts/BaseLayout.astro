@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { site } from '../site.config';
+import { site, preview } from '../site.config';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -29,7 +29,7 @@ const canonical = new URL(Astro.url.pathname, site.url).href;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {(noindex || preview.enabled) && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#0a1430" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap.xml" />
@@ -44,6 +44,7 @@ const canonical = new URL(Astro.url.pathname, site.url).href;
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    {preview.enabled && <div class="preview-ribbon" role="note">{preview.note}</div>}
     <div class={hero ? 'night night--hero' : 'night'}>
       <Header />
       {hero && <div class="hero-wrap"><slot name="hero" /></div>}

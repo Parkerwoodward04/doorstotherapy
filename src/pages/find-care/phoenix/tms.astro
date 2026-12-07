@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import CrisisBox from '../../../components/CrisisBox.astro';
+import EmployerNote from '../../../components/EmployerNote.astro';
+import ClinicList from '../../../components/ClinicList.astro';
+import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
+import { site } from '../../../site.config';
+
+const clinics = publishedClinics('phoenix', (c) => c.services.tms === true);
+const waiting = waitingClinics('phoenix', (c) => c.services.tms === true);
+const title = 'TMS clinics in the Phoenix area';
+const description = `${clinics.length} TMS clinic locations across Phoenix, Scottsdale, Mesa, Gilbert and nearby, each checked against two sources, with the device each one uses.`;
+const url = new URL('/find-care/phoenix/tms/', site.url).href;
+const orgs = new Set(clinics.map((c) => c.organization)).size;
+---
+<BaseLayout title={title} description={description} schema={[clinicListSchema(title, url, clinics)]}>
+  <div class="page directory">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }, { name: 'TMS', href: '/find-care/phoenix/tms/' }]} />
+    <h1>{title}</h1>
+    <p class="lede">
+      {clinics.length} locations from {orgs} practices that list TMS (transcranial magnetic stimulation) for depression and other conditions.
+      Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}.
+    </p>
+    <CrisisBox />
+    <EmployerNote />
+
+    <div class="prose">
+      <h2>Before you call a TMS clinic</h2>
+      <p>
+        Most insurance plans cover TMS for depression only after you've tried antidepressants that didn't work, and only
+        with prior approval. Have your medication history handy when you call. These questions help you compare clinics:
+      </p>
+      <ul>
+        <li>Which TMS device do you use, and is it FDA-cleared for my condition?</li>
+        <li>Are you in network with my plan, and do you handle the prior authorization?</li>
+        <li>How long is each session, and how many weeks would I come in?</li>
+        <li>How soon could I start, and do I need a referral?</li>
+      </ul>
+      <p>
+        New to TMS? Read <a href="/tms/does-tms-hurt/">what TMS feels like</a>, <a href="/tms/what-does-tms-help-with/">what it's cleared to treat</a>
+        and <a href="/insurance/does-insurance-cover-tms/">how insurance coverage works</a>.
+      </p>
+    </div>
+
+    <ClinicList clinics={clinics} focus="tms" campaign="directory-phoenix-tms" />
+
+    <p class="small directory-foot">
+      Listings show what each clinic says on its own website, checked on the date shown. Call the clinic to confirm before you go.
+      {waiting > 0 && ` ${waiting} more locations are waiting for a second source before they're added.`}
+      No one pays to be listed or to rank higher. <a href="/find-care/how-it-works/">How this directory works</a>.
+    </p>
+  </div>
+</BaseLayout>

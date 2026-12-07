@@ -26,6 +26,8 @@ const guides = defineCollection({
     // Optional: show the Serenity call to action after the guide, for this service
     // (must be listed in serenity.services in site.config.ts). Never "Spravato".
     serenityCta: z.string().optional(),
+    // Two or three lines from the guide that work on their own as Instagram quote cards.
+    quoteCards: z.array(z.string()).default([]),
     sources: z
       .array(z.object({ title: z.string(), url: z.string().url(), verified: z.boolean().default(false) }))
       .default([]),

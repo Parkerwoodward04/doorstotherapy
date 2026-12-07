@@ -59,9 +59,22 @@ From then on, every change merged into the main branch goes live automatically. 
 
 ---
 
+## Preview mode (on now)
+
+`preview.enabled` in `src/site.config.ts` is `true` for the proof of concept. While it's on, draft guides show with a
+"Draft, pending clinical review" banner, every page is noindex, robots.txt blocks crawlers, and a ribbon says it's a preview.
+**Turn it off before attaching doorstotherapy.com.**
+
+## The Find Care directory
+
+Listings live in `src/data/phoenix-clinics.json` (pages in `src/pages/find-care/`). A listing appears only when
+`published` is `true`, which means it was checked against two sources. Serenity listings have `featured: true` and are
+labeled "Featured: the site owner's employer". The method is on `/find-care/how-it-works/`.
+
 ## Before the first guide goes live
 
 - [ ] Tell Serenity about the site and get its social media and outside-activity policy in writing.
+- [ ] Set `preview.enabled` to `false` in `src/site.config.ts`.
 - [ ] Line up a clinical reviewer and add them to `reviewers` in `src/site.config.ts`.
 - [ ] Paste your Beehiiv form codes into `newsletter.embeds` in `src/site.config.ts` (one form per placement).
 - [ ] Add your Beehiiv public page link to `newsletter.publicUrl`.

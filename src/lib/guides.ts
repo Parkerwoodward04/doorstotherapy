@@ -1,10 +1,10 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { reviewers, type SectionId } from '../site.config';
+import { reviewers, preview, type SectionId } from '../site.config';
 
 export type Guide = CollectionEntry<'guides'>;
 
-/** Drafts show in `npm run dev` and in `npm run build:drafts` (for review), never in a normal build. */
-export const showDrafts = import.meta.env.DEV || process.env.SHOW_DRAFTS === 'true';
+/** Drafts show in `npm run dev`, in `npm run build:drafts`, and while preview mode is on (see site.config.ts). */
+export const showDrafts = import.meta.env.DEV || process.env.SHOW_DRAFTS === 'true' || preview.enabled;
 
 /** A guide can go live only if it is not a draft and, when medical, a listed clinician has reviewed it. */
 export function isLive(g: Guide): boolean {
@@ -42,7 +42,7 @@ export function formatDate(d: Date): string {
  */
 export function undisclosedSerenityMentions(body: string): string[] {
   const out: string[] = [];
-  const re = /Serenity(?: Mental Health Centers)?(?!\s*\(my employer\))/g;
+  const re = /Serenity(?:\s+Mental\s+Health\s+Centers)?(?!\s*\(my employer\)|\s+Mental)/g;
   let m: RegExpExecArray | null;
   while ((m = re.exec(body))) out.push(body.slice(Math.max(0, m.index - 30), m.index + 50).replace(/\s+/g, ' '));
   return out;

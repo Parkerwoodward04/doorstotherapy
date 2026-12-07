@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import CrisisBox from '../../../components/CrisisBox.astro';
+import EmployerNote from '../../../components/EmployerNote.astro';
+import ClinicList from '../../../components/ClinicList.astro';
+import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
+import { site } from '../../../site.config';
+
+const clinics = publishedClinics('phoenix', (c) => c.services.spravato === true);
+const waiting = waitingClinics('phoenix', (c) => c.services.spravato === true);
+const title = 'Spravato treatment centers in the Phoenix area';
+const description = `${clinics.length} Phoenix-area clinics that list Spravato (esketamine) on their websites, with what to ask about certification, monitoring and insurance.`;
+const url = new URL('/find-care/phoenix/spravato/', site.url).href;
+---
+<BaseLayout title={title} description={description} schema={[clinicListSchema(title, url, clinics)]}>
+  <div class="page directory">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }, { name: 'Spravato', href: '/find-care/phoenix/spravato/' }]} />
+    <h1>{title}</h1>
+    <p class="lede">
+      {clinics.length} clinic locations that list Spravato (esketamine nasal spray) on their own websites. Last checked {formatCheck(latestCheck(clinics))}.
+    </p>
+    <CrisisBox />
+    <EmployerNote />
+
+    <div class="prose">
+      <h2>What to know before you call</h2>
+      <p>
+        Spravato is FDA-approved for treatment-resistant depression. It can only be given in a certified treatment setting,
+        and you stay at the clinic to be monitored for at least two hours after each dose, so you'll need a ride home.
+        Because of those rules, it's worth confirming certification with the clinic directly.
+        (Source: <a href="https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression" rel="noopener">Johnson &amp; Johnson's announcement of the FDA approval</a>.)
+      </p>
+      <p>
+        I haven't yet been able to confirm these listings against the official Spravato treatment center locator, so for now each one shows what the clinic's own website says.
+        Serenity Mental Health Centers (my employer) doesn't offer Spravato, so none of its clinics appear here.
+      </p>
+      <ul>
+        <li>Are you a certified Spravato treatment center, and do you give it on site?</li>
+        <li>Can your psychiatrists prescribe it, or do I need a referral?</li>
+        <li>Do you handle the insurance approval, and what will each visit cost me?</li>
+        <li>How long will I be there on treatment days?</li>
+      </ul>
+    </div>
+
+    <ClinicList clinics={clinics} focus="spravato" campaign="directory-phoenix-spravato" />
+
+    <p class="small directory-foot">
+      Listings show what each clinic says on its own website, checked on the date shown. Call the clinic to confirm before you go.
+      {waiting > 0 && ` ${waiting} more locations are waiting for a second source before they're added.`}
+      No one pays to be listed or to rank higher. <a href="/find-care/how-it-works/">How this directory works</a>.
+    </p>
+  </div>
+</BaseLayout>

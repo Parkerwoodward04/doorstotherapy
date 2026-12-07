@@ -1,0 +1,1715 @@
+[
+  {
+    "id": "serenity-biltmore",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "Biltmore",
+    "featured": true,
+    "address": "2355 E Camelback Rd, Suite 625",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85016",
+    "phone": "(480) 535-0363",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/biltmore/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1710492095",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity Biltmore location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/biltmore/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity Biltmore",
+        "url": "https://www.brainsway.com/location/serenity-tms-centers-phoenix-biltmore/",
+        "what": "Listed as a BrainsWay Deep TMS provider (listed by name on the Arizona locator list)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      },
+      {
+        "title": "NPI Registry: Serenity TMS Centers LLC (NPI 1710492095)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SERENITY%20MENTAL*&state=AZ&limit=50",
+        "what": "Practice-location address matches"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-chandler",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "Chandler",
+    "featured": true,
+    "address": "4545 E Chandler Blvd, Suite 308",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85048",
+    "phone": "(480) 956-5660",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/chandler/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1710492095",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity Chandler location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/chandler/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity Chandler",
+        "url": "https://www.brainsway.com/location/serenity-psychiatry-phoenix-chandler-blvd/",
+        "what": "Listed as a BrainsWay Deep TMS provider (listed by name on the Arizona locator list)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      },
+      {
+        "title": "NPI Registry: Serenity TMS Centers LLC (NPI 1710492095)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SERENITY%20MENTAL*&state=AZ&limit=50",
+        "what": "Practice-location address matches"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-desert-ridge",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "Desert Ridge",
+    "featured": true,
+    "address": "20950 N Tatum Blvd, Suite 380",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85050",
+    "phone": "(480) 956-5670",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/desert-ridge/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1710492095",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity Desert Ridge location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/desert-ridge/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity Desert Ridge",
+        "url": "https://www.brainsway.com/location/serenity-psychiatry-phoenix-desert-ridge/",
+        "what": "Listed as a BrainsWay Deep TMS provider (listed by name on the Arizona locator list)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      },
+      {
+        "title": "NPI Registry: Serenity TMS Centers LLC (NPI 1710492095)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SERENITY%20MENTAL*&state=AZ&limit=50",
+        "what": "Practice-location address matches"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-estrella",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "Estrella",
+    "featured": true,
+    "address": "1860 N 95th Ln, Suite 300",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85037",
+    "phone": "(480) 956-5690",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/estrella/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1710492095",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity Estrella location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/estrella/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity Estrella",
+        "url": "https://www.brainsway.com/location/serenity-tms-centers-phoenix-estrella/",
+        "what": "Listed as a BrainsWay Deep TMS provider (listed by name on the Arizona locator list)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      },
+      {
+        "title": "NPI Registry: Serenity TMS Centers LLC (NPI 1710492095)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SERENITY%20MENTAL*&state=AZ&limit=50",
+        "what": "Practice-location address matches"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-gilbert",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "Gilbert",
+    "featured": true,
+    "address": "1501 N Gilbert Rd, Suite 206",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85234",
+    "phone": "(480) 956-5710",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/gilbert/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": "Location page says its psychiatrists treat 'patients of all ages, including children, adolescents, and adults'",
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1710492095",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity Gilbert location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/gilbert/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity Gilbert",
+        "url": "https://www.brainsway.com/location/serenity-psychiatry-gilbert/",
+        "what": "Listed as a BrainsWay Deep TMS provider (listed by name on the Arizona locator list)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      },
+      {
+        "title": "NPI Registry: Serenity TMS Centers LLC (NPI 1710492095)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SERENITY%20MENTAL*&state=AZ&limit=50",
+        "what": "Practice-location address matches"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-mesa",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "Mesa",
+    "featured": true,
+    "address": "2046 Riverview Auto Dr, Suite 401",
+    "city": "Mesa",
+    "state": "AZ",
+    "zip": "85201",
+    "phone": "(480) 864-3341",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/mesa/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": null,
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity Mesa location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/mesa/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity Mesa",
+        "url": "https://www.brainsway.com/location/serenity-mental-health-centers-mesa/",
+        "what": "Listed as a BrainsWay Deep TMS provider (address and phone match)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-san-tan-valley",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "San Tan Valley",
+    "featured": true,
+    "address": "36457 N Gantzel Rd, Suite 102",
+    "city": "San Tan Valley",
+    "state": "AZ",
+    "zip": "85140",
+    "phone": "(480) 956-5720",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/san-tan-valley/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1710492095",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity San Tan Valley location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/san-tan-valley/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity San Tan Valley",
+        "url": "https://www.brainsway.com/location/serenity-mental-health-centers-san-tan-valley/",
+        "what": "Listed as a BrainsWay Deep TMS provider (listed by name on the Arizona locator list)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      },
+      {
+        "title": "NPI Registry: Serenity TMS Centers LLC (NPI 1710492095)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SERENITY%20MENTAL*&state=AZ&limit=50",
+        "what": "Practice-location address matches"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "serenity-south-gilbert",
+    "organization": "Serenity Mental Health Centers",
+    "locationName": "South Gilbert",
+    "featured": true,
+    "address": "1760 E Pecos Rd, Suite 247",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85295",
+    "phone": "(480) 524-1632",
+    "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/south-gilbert/",
+    "services": {
+      "tms": true,
+      "spravato": false,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS",
+      "accelerated"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "major depressive disorder",
+      "OCD",
+      "anxiety disorders (page calls this off-label)"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": null,
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Serenity South Gilbert location page",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/south-gilbert/",
+        "what": "Address, phone, TMS, ketamine infusion therapy, medication management, QbTest ADHD testing, insurance list"
+      },
+      {
+        "title": "Serenity Arizona clinics index",
+        "url": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/",
+        "what": "Address and phone for this location"
+      },
+      {
+        "title": "BrainsWay provider locator: Serenity South Gilbert",
+        "url": "https://www.brainsway.com/location/serenity-mental-health-centers-south-gilbert/",
+        "what": "Listed as a BrainsWay Deep TMS provider (address and phone match)"
+      },
+      {
+        "title": "Serenity news release on accelerated Deep TMS",
+        "url": "https://serenitymentalhealthcenters.com/news-release/serenity-patients-to-benefit-immediately-from-fda-cleared-accelerated-deep-tms-protocol/",
+        "what": "'Serenity already uses BrainsWay machines in its clinics'; accelerated Deep TMS protocol (organization-wide, not location-specific)"
+      },
+      {
+        "title": "Serenity TMS service page",
+        "url": "https://serenitymentalhealthcenters.com/?p=14472",
+        "what": "TMS conditions; names Deep TMS, standard rTMS and theta burst"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "camelback-integrated-health-phoenix",
+    "organization": "Camelback Integrated Health and Wellness",
+    "locationName": "Phoenix",
+    "featured": false,
+    "address": "4527 N 16th St, Suite 201",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85016",
+    "phone": "(480) 631-9623",
+    "website": "https://camelbackintegratedhealth.com/transcranial-magnetic-stimulation-phoenix-az/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "anxious depression",
+      "OCD",
+      "late-life depression",
+      "adolescent depression (ages 15-21, add-on)",
+      "smoking cessation"
+    ],
+    "ages": "Psychiatric care for patients age 6 and older; Deep TMS for adults, and ages 15-21 as add-on for depression",
+    "insuranceNote": "Says it accepts most major insurance plans; names UnitedHealthcare, Aetna, Cigna, Blue Cross Blue Shield; CareCredit financing",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1700637196",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://camelbackintegratedhealth.com/",
+        "what": "Address, phone, BrainsWay H1/H7 coils, telehealth for psychiatry, insurance"
+      },
+      {
+        "title": "Clinic TMS page",
+        "url": "https://camelbackintegratedhealth.com/transcranial-magnetic-stimulation-phoenix-az/",
+        "what": "TMS conditions, BrainsWay device, ages"
+      },
+      {
+        "title": "BrainsWay provider locator",
+        "url": "https://www.brainsway.com/location/camelback-integrated-health-and-wellness/",
+        "what": "Listed at same address and phone"
+      },
+      {
+        "title": "NPI Registry (CAMELBACK*)",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=CAMELBACK*&state=AZ&limit=100",
+        "what": "Address 4527 N 16th St Ste 201 registered to Camelback Physicians Group LLC"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "cora-health-solutions-phoenix",
+    "organization": "Cora Health Solutions",
+    "locationName": "Phoenix",
+    "featured": false,
+    "address": "4647 N 32nd St, Suite B-220",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85018",
+    "phone": "(602) 907-5300",
+    "website": "https://corahealthsolutions.com/services/transcranial-magnetic-stimulation/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS"
+    ],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "anxious depression",
+      "OCD",
+      "smoking cessation",
+      "Spravato: treatment-resistant depression",
+      "Spravato: MDD with suicidal thoughts or actions"
+    ],
+    "ages": "Site says it serves adolescents and adults; TMS and Spravato pages refer to adults",
+    "insuranceNote": "TMS page: many major carriers cover TMS for treatment-resistant depression when criteria are met; Spravato page: many plans cover it, often with prior authorization",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1184319493",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://corahealthsolutions.com/",
+        "what": "Address, phone, services list incl. TMS and Spravato Treatment Center"
+      },
+      {
+        "title": "Clinic TMS page",
+        "url": "https://corahealthsolutions.com/services/transcranial-magnetic-stimulation/",
+        "what": "'Our clinic uses BrainsWay Deep TMS technology'; conditions"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://corahealthsolutions.com/services/spravato-treatment-center/",
+        "what": "'every dose is given in our office with close monitoring'"
+      },
+      {
+        "title": "BrainsWay provider locator",
+        "url": "https://www.brainsway.com/location/cora-health-solutions/",
+        "what": "Listed as BrainsWay provider, same street and phone"
+      },
+      {
+        "title": "NPI Registry: Cora Health Solutions LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=CORA%20HEALTH*&state=AZ&limit=50",
+        "what": "NPI 1184319493 at 4647 N 32nd St Ste B-200"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "integrity-mental-health-gilbert",
+    "organization": "Integrity Mental Health",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "625 N Gilbert Rd, Suite 104",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85234",
+    "phone": "(480) 834-3507",
+    "website": "https://integritymentalhealth.com/tms/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [
+      "BrainsWay Deep TMS"
+    ],
+    "tmsProtocols": [
+      "Deep TMS"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "treatment-resistant depression",
+      "anxious depression",
+      "OCD"
+    ],
+    "ages": "Site says it serves adults and teens",
+    "insuranceNote": "Says most insurance plans cover TMS; no plans named",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1669983433",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "http://www.integritymentalhealth.com",
+        "what": "Address, phone, psychiatry, telepsychiatry anywhere in Arizona, addiction services"
+      },
+      {
+        "title": "Clinic TMS page",
+        "url": "https://integritymentalhealth.com/tms/",
+        "what": "BrainsWay Deep TMS H-Coil; conditions"
+      },
+      {
+        "title": "BrainsWay provider locator",
+        "url": "https://www.brainsway.com/location/integrity-mental-health/",
+        "what": "Listed at same address and phone"
+      },
+      {
+        "title": "NPI Registry: Integrity Mental Health LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=INTEGRITY%20MENTAL*&state=AZ&limit=50",
+        "what": "NPI 1669983433, same address"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "neurostim-tms-gilbert",
+    "organization": "NeuroStim TMS",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "1760 E Pecos Rd, Suite 312",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85295",
+    "phone": "(480) 916-4610",
+    "website": "https://neurostimtms.com/gilbert-office/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "OCD",
+      "PTSD",
+      "postpartum depression"
+    ],
+    "ages": null,
+    "insuranceNote": "Says many plans including Medicare cover TMS for depression when criteria are met; does not accept AHCCCS",
+    "freeConsult": true,
+    "spravatoConfirmedBy": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "NeuroStim Gilbert office page",
+        "url": "https://neurostimtms.com/gilbert-office/",
+        "what": "Address, phone, conditions, free phone consultation, psychiatry/medication management"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false
+  },
+  {
+    "id": "neurostim-tms-scottsdale",
+    "organization": "NeuroStim TMS",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "8901 E Mountain View Rd, Suite 130",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85258",
+    "phone": "(480) 870-4910",
+    "website": "https://neurostimtms.com/scottsdale-office/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression incl. treatment-resistant depression",
+      "OCD",
+      "PTSD",
+      "postpartum depression"
+    ],
+    "ages": null,
+    "insuranceNote": "Says many plans cover TMS for depression, including Medicare and most major providers; does not accept AHCCCS",
+    "freeConsult": true,
+    "spravatoConfirmedBy": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "NeuroStim Scottsdale office page",
+        "url": "https://neurostimtms.com/scottsdale-office/",
+        "what": "Address, phone, conditions, free phone and in-office consultation, psychiatry"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false
+  },
+  {
+    "id": "family-care-center-mesa",
+    "organization": "Family Care Center",
+    "locationName": "Mesa",
+    "featured": false,
+    "address": "1910 S Stapley Dr, Suite 209",
+    "city": "Mesa",
+    "state": "AZ",
+    "zip": "85204",
+    "phone": "(480) 351-8020",
+    "website": "https://fccwellbeing.com/tms-mesa-az/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "depression",
+      "OCD",
+      "anxiety",
+      "PTSD"
+    ],
+    "ages": null,
+    "insuranceNote": "Says TMS is covered by most major insurance; lists Aetna, Anthem BCBS, Cigna, Medicare, UnitedHealthcare, VA, TRICARE; also accepts out-of-network and self-pay",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1598535288",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "FCC Mesa TMS page",
+        "url": "https://fccwellbeing.com/tms-mesa-az/",
+        "what": "TMS at Family Care Center Mesa, address, phones, conditions, insurance"
+      },
+      {
+        "title": "FCC Arizona locations page",
+        "url": "https://fccwellbeing.com/clinic-locations/arizona-mental-health-clinics",
+        "what": "Mesa address"
+      },
+      {
+        "title": "NPI Registry: Family Care Center, LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=FAMILY%20CARE%20CENTER*&state=AZ&limit=50",
+        "what": "NPI 1598535288 at 1910 S Stapley Dr Ste 209, Mesa"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "family-care-center-peoria",
+    "organization": "Family Care Center",
+    "locationName": "Peoria",
+    "featured": false,
+    "address": "9000 W Thunderbird Rd, Suite 115",
+    "city": "Peoria",
+    "state": "AZ",
+    "zip": "85381",
+    "phone": "(623) 253-1226",
+    "website": "https://fccwellbeing.com/clinic-locations/arizona/peoria-clinic/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "depression",
+      "OCD",
+      "anxiety",
+      "PTSD"
+    ],
+    "ages": null,
+    "insuranceNote": "Says TMS is covered by most major insurance; lists Aetna, Anthem BCBS, Cigna, Medicare, UnitedHealthcare, VA, TRICARE; also accepts out-of-network and self-pay",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "FCC Peoria clinic page",
+        "url": "https://fccwellbeing.com/clinic-locations/arizona/peoria-clinic/",
+        "what": "Address, phones, 'TMS appointments are offered in-person only at our convenient Peoria TMS location', telehealth"
+      },
+      {
+        "title": "FCC Peoria TMS page",
+        "url": "https://fccwellbeing.com/tms-peoria-az/",
+        "what": "TMS conditions and insurance"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false
+  },
+  {
+    "id": "family-care-center-goodyear",
+    "organization": "Family Care Center",
+    "locationName": "Goodyear",
+    "featured": false,
+    "address": "1616 N Litchfield Rd, Suite 270",
+    "city": "Goodyear",
+    "state": "AZ",
+    "zip": "85395",
+    "phone": "(623) 288-9137",
+    "website": "https://fccwellbeing.com/clinic-locations/arizona/goodyear-clinic/",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "OCD"
+    ],
+    "ages": "Clinic page lists adult, child and geriatric psychiatric care (not TMS-specific)",
+    "insuranceNote": null,
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "FCC Goodyear clinic page",
+        "url": "https://fccwellbeing.com/clinic-locations/arizona/goodyear-clinic/",
+        "what": "Address, phones, 'TMS appointments are offered in-person only', TMS for depression and OCD, telehealth"
+      },
+      {
+        "title": "FCC Arizona locations page",
+        "url": "https://fccwellbeing.com/clinic-locations/arizona-mental-health-clinics",
+        "what": "Goodyear address"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false
+  },
+  {
+    "id": "sonoran-sun-wellness-scottsdale",
+    "organization": "Sonoran Sun Wellness",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "4383 N 75th St, Suite 101",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85251",
+    "phone": "(888) 792-3001",
+    "website": "https://www.sswaz.com/tms-therapy-scottsdale",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "OCD (adjunct)",
+      "Spravato: treatment-resistant depression"
+    ],
+    "ages": "TMS and Spravato pages refer to adults; separate teen/adolescent TMS page exists (not read)",
+    "insuranceNote": "Says in-network with Cigna, BCBS, UHC, Aetna, TRICARE, VA-CCN, CHAMPVA and more; TMS page also lists Medicare; Cherry financing",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1427757541",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://www.sswaz.com",
+        "what": "Address, phone, NeuroStar TMS and Spravato, telehealth, insurance"
+      },
+      {
+        "title": "Clinic TMS page",
+        "url": "https://www.sswaz.com/tms-therapy-scottsdale",
+        "what": "NeuroStar, 36 sessions, conditions"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://www.sswaz.com/spravato-scottsdale",
+        "what": "'administered in our certified Scottsdale office under direct medical supervision'"
+      },
+      {
+        "title": "NeuroStar provider locator",
+        "url": "https://neurostar.com/providers/sonoran-sun-wellness-llc/",
+        "what": "Listed at same address and phone"
+      },
+      {
+        "title": "NPI Registry: Sonoran Sun Wellness, LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SONORAN%20SUN*&state=AZ&limit=50",
+        "what": "NPI 1427757541 at 4383 N 75th St"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "schulte-institute-scottsdale",
+    "organization": "The Schulte Institute",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "7032 E Cochise Rd, Suite A130",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85253",
+    "phone": "(480) 941-9004",
+    "website": "https://drhjimschulte.com/neurostar-advanced-tms-therapy/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "depression with comorbid anxiety",
+      "OCD",
+      "adolescent MDD (15+)",
+      "Spravato: treatment-resistant depression",
+      "Spravato: MDD with acute suicidal thoughts or behaviors"
+    ],
+    "ages": "TMS for adults and adolescents 15+ (page also says 15-21 for adolescents); Spravato for adults",
+    "insuranceNote": "Says most major plans cover NeuroStar TMS when criteria are met; names BCBS, Aetna, UnitedHealthcare/Optum, Cigna, Tricare; prior authorization required",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1730815408",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://www.drhjimschulte.com",
+        "what": "Address, phone, psychiatry, medication management, TMS with NeuroStar, Spravato"
+      },
+      {
+        "title": "Clinic TMS page",
+        "url": "https://drhjimschulte.com/neurostar-advanced-tms-therapy/",
+        "what": "NeuroStar device, 36 sessions, conditions, insurance"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://drhjimschulte.com/spravato-esketamine/",
+        "what": "Given in Scottsdale office; REMS certified"
+      },
+      {
+        "title": "NeuroStar provider locator",
+        "url": "https://neurostar.com/providers/hj-schulte-md/",
+        "what": "Listed at same address and phone"
+      },
+      {
+        "title": "NPI Registry: The Schulte Institute",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=THE%20SCHULTE*&state=AZ&limit=50",
+        "what": "NPI 1730815408, same address"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "core-self-gilbert",
+    "organization": "Core Self",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "3126 S Higley Rd, Suite 104",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85295",
+    "phone": "(520) 492-7602",
+    "website": "https://www.coreself.org/tms-therapy-gilbert",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": null,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "treatment-resistant depression",
+      "anxiety, OCD, PTSD (page says 'may also be helpful')"
+    ],
+    "ages": "Separate 'Teen TMS for Depression Ages 15+' page listed in site navigation",
+    "insuranceNote": "Says insurance plans incl. Medicare and Tricare cover NeuroStar (coverage varies); cash-pay and financing options",
+    "freeConsult": null,
+    "spravatoConfirmedBy": null,
+    "npi": "1629811674",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Core Self Gilbert TMS page",
+        "url": "https://www.coreself.org/tms-therapy-gilbert",
+        "what": "Gilbert and Chandler addresses and phones, NeuroStar device, 5 days a week for 4-6 weeks, conditions"
+      },
+      {
+        "title": "NeuroStar provider locator",
+        "url": "https://neurostar.com/providers/core-self-llc/",
+        "what": "Listed at 3126 S Higley Rd Unit 104, Gilbert"
+      },
+      {
+        "title": "NPI Registry: Core Self LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=CORE%20SELF*&state=AZ&limit=50",
+        "what": "NPI 1629811674; practice location 3126 S Higley Rd Ste 104"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "bella-vida-tms-glendale",
+    "organization": "Bella Vida TMS",
+    "locationName": "Glendale",
+    "featured": false,
+    "address": "9250 W Thomas Rd, Suite 100",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85037",
+    "phone": "(602) 610-1191",
+    "website": "https://bellavidatms.com/glendale/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "anxiety",
+      "PTSD",
+      "OCD",
+      "autism",
+      "ADHD",
+      "substance addiction"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it accepts most major insurance; logos for TRICARE, Medicare, Humana, Cigna, UnitedHealthcare, Blue Cross, GEHA, Aetna",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1215700943",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Bella Vida Glendale page",
+        "url": "https://bellavidatms.com/glendale/",
+        "what": "Address, phone, 'We offer TMS therapy, Spravato/esketamine, ketamine treatment, and medication management'"
+      },
+      {
+        "title": "Bella Vida homepage",
+        "url": "https://bellavidatms.com",
+        "what": "Locations, IV ketamine listed, conditions, insurance logos"
+      },
+      {
+        "title": "NPI Registry: Bella Vida TMS LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=BELLA%20VIDA*&state=AZ&limit=50",
+        "what": "NPI 1215700943 at 9250 W Thomas Rd Ste 100"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "bella-vida-tms-gilbert",
+    "organization": "Bella Vida TMS",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "2450 E Guadalupe Rd, Suite 103",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85234",
+    "phone": "(602) 610-1191",
+    "website": "https://bellavidatms.com/gilbert/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "anxiety",
+      "PTSD",
+      "OCD",
+      "autism",
+      "ADHD",
+      "substance addiction"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it accepts most major insurance; logos for TRICARE, Medicare, Humana, Cigna, UnitedHealthcare, Blue Cross, GEHA, Aetna; Gilbert page says insurance does not cover anxiety treatment",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1215700943",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Bella Vida Gilbert page",
+        "url": "https://bellavidatms.com/gilbert/",
+        "what": "Address, phone, TMS, Spravato, ketamine, medication management"
+      },
+      {
+        "title": "Bella Vida homepage",
+        "url": "https://bellavidatms.com",
+        "what": "Locations, IV ketamine listed, insurance logos"
+      },
+      {
+        "title": "NPI Registry: Bella Vida TMS LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=BELLA%20VIDA*&state=AZ&limit=50",
+        "what": "Practice location 2450 E Guadalupe Rd Ste 103"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "american-tms-clinics-scottsdale",
+    "organization": "American TMS Clinics",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "5020 E Shea Blvd, Suite 120",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85254",
+    "phone": "(602) 922-0960",
+    "website": "https://americantmsclinics.com",
+    "services": {
+      "tms": true,
+      "spravato": null,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "major depressive disorder",
+      "OCD",
+      "PTSD",
+      "postpartum depression",
+      "ADHD",
+      "concussion",
+      "anxiety",
+      "substance abuse",
+      "autism",
+      "bipolar disorder"
+    ],
+    "ages": null,
+    "insuranceNote": "Says most major insurance plans and all forms of Medicare are accepted; does not accept AHCCCS; self-pay for non-covered conditions",
+    "freeConsult": true,
+    "spravatoConfirmedBy": null,
+    "npi": "1972364149",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://americantmsclinics.com",
+        "what": "Address, phone, conditions menu, psychiatry/medication management, free TMS EEG and evaluation offer"
+      },
+      {
+        "title": "NPI Registry: Scottsdale TMS Clinic LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=AMERICAN%20TMS*&state=AZ&limit=50",
+        "what": "NPI 1972364149 at 5020 E Shea Blvd Ste 120"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "scottsdale-tms-therapy",
+    "organization": "Scottsdale TMS Therapy",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "7287 E Earll Dr, Suite 1",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85251",
+    "phone": "(480) 841-9279",
+    "website": "https://scottsdaletmstherapy.com",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [
+      "SAINT"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "treatment-resistant depression",
+      "anxiety disorders",
+      "OCD",
+      "late-life depression",
+      "nicotine dependence",
+      "Spravato: treatment-resistant depression"
+    ],
+    "ages": "Site says care is for adults 18 and older",
+    "insuranceNote": "Says in-network with all BCBS plans and nearly all major insurance plans, except the UHC AHCCCS plan",
+    "freeConsult": false,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1588496772",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://scottsdaletmstherapy.com",
+        "what": "Address, phone, TMS conditions, Spravato, insurance, $200 private-pay initial consultation"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://scottsdaletmstherapy.com/spravato-scottsdale/",
+        "what": "\"Every dose is given in-clinic, under direct medical supervision, as part of a REMS-certified program\""
+      },
+      {
+        "title": "NPI Registry: Scottsdale TMS LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=SCOTTSDALE%20TMS*&state=AZ&limit=50",
+        "what": "NPI 1588496772 at 7287 E Earll Dr"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "unchained-psychiatry-gilbert",
+    "organization": "Unchained Psychiatry & Wellness",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "201 W Guadalupe Rd, Suite 302",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85233",
+    "phone": "(480) 536-9473",
+    "website": "https://www.unchainedwc.com/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "Spravato: treatment-resistant depression",
+      "Spravato: MDD with suicidal ideation"
+    ],
+    "ages": null,
+    "insuranceNote": "Says TMS and Spravato are covered by most major plans incl. UHC, Aetna, Cigna, BCBS, Medicare; Spravato page adds Tricare, TriWest; IV ketamine typically self-pay",
+    "freeConsult": true,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1578274346",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://www.unchainedwc.com/",
+        "what": "Address, phone, TMS, Spravato, IV ketamine, psychiatry, free consultation, insurance"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://www.unchainedwc.com/spravato/",
+        "what": "'administered in-office by our REMS-certified clinical team'"
+      },
+      {
+        "title": "NPI Registry: Unchained-Gilbert LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=UNCHAINED*&state=AZ&limit=50",
+        "what": "NPI 1578274346, same address"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "lighthouse-psychiatry-gilbert",
+    "organization": "Lighthouse Psychiatry",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "4001 E Baseline Rd, Suite 204",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85234",
+    "phone": "(480) 565-6440",
+    "website": "https://lighthousepsychiatry.com/gilbert-arizona/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [],
+    "ages": null,
+    "insuranceNote": null,
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1326596719",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Lighthouse Gilbert location page",
+        "url": "https://lighthousepsychiatry.com/gilbert-arizona/",
+        "what": "Address, TMS, Spravato, ketamine, medication management, in-person and telehealth"
+      },
+      {
+        "title": "Lighthouse homepage",
+        "url": "https://lighthousepsychiatry.com",
+        "what": "Customer service phone; 'Advance Rapid TMS'"
+      },
+      {
+        "title": "NPI Registry: Lighthouse Psychiatry LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=LIGHTHOUSE%20PSYCHIATRY*&state=AZ&limit=50",
+        "what": "NPI 1326596719 at 4001 E Baseline Rd Ste 204"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "lighthouse-psychiatry-scottsdale",
+    "organization": "Lighthouse Psychiatry",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "15300 N 90th St, Suite 750",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85260",
+    "phone": "(480) 565-6440",
+    "website": "https://lighthousepsychiatry.com/scottsdale-arizona/",
+    "services": {
+      "tms": true,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [],
+    "ages": null,
+    "insuranceNote": null,
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "Lighthouse Scottsdale location page",
+        "url": "https://lighthousepsychiatry.com/scottsdale-arizona/",
+        "what": "Address, TMS, EEG-guided TMS, Spravato, ketamine, medication management, in-person and telehealth"
+      },
+      {
+        "title": "Lighthouse homepage",
+        "url": "https://lighthousepsychiatry.com",
+        "what": "Customer service phone"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false
+  },
+  {
+    "id": "phoenix-pointe-psychiatry-tempe",
+    "organization": "Phoenix Pointe Psychiatry",
+    "locationName": "Tempe",
+    "featured": false,
+    "address": "1845 E Broadway Rd, Suite 113",
+    "city": "Tempe",
+    "state": "AZ",
+    "zip": "85282",
+    "phone": "(480) 378-6323",
+    "website": "https://www.phoenixpointepsychiatry.com/service/spravato-esketamine",
+    "services": {
+      "tms": null,
+      "spravato": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "MDD with acute suicidal ideation or behavior"
+    ],
+    "ages": "Practice says it cares for children, adolescents and adults; Spravato for adults",
+    "insuranceNote": "Says it accepts most commercial insurance; may be out-of-network for some plans; cash pay available",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1063125664",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://phoenixpointepsychiatry.com",
+        "what": "Tempe and Gilbert addresses, phone, psychiatry, medication management, telehealth throughout Arizona, insurance"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://www.phoenixpointepsychiatry.com/service/spravato-esketamine",
+        "what": "Spravato administered in a safe environment; REMS; conditions"
+      },
+      {
+        "title": "NPI Registry: Phoenix Pointe Psychiatry LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=PHOENIX%20POINTE*&state=AZ&limit=50",
+        "what": "NPI 1063125664 at 1845 E Broadway Rd Ste 113"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "alevea-mental-health-tempe",
+    "organization": "Alevea Mental Health",
+    "locationName": "Tempe",
+    "featured": false,
+    "address": "2034 E Southern Ave, Units D, E, F",
+    "city": "Tempe",
+    "state": "AZ",
+    "zip": "85282",
+    "phone": "(480) 923-6200",
+    "website": "https://www.aleveamentalhealth.com/spravato",
+    "services": {
+      "tms": null,
+      "spravato": true,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [],
+    "ages": "Spravato for eligible adults",
+    "insuranceNote": "Says most major insurance plans accepted; Spravato page names UnitedHealthcare, BCBS of Arizona, Aetna, Cigna (prior authorization typical); self-pay and student discounts",
+    "freeConsult": null,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1619482478",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://www.aleveamentalhealth.com",
+        "what": "'Alevea provides medically supervised Spravato treatment and IV ketamine therapy for eligible adults at our Tempe clinic'; address, phone, telehealth"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://www.aleveamentalhealth.com/spravato",
+        "what": "In-office Spravato at Tempe clinic; REMS certified; names UHC, BCBS of Arizona, Aetna, Cigna"
+      },
+      {
+        "title": "NPI Registry: Alevea Mental Health LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=ALEVEA*&state=AZ&limit=50",
+        "what": "NPI 1619482478 at 2034 E Southern Ave"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "kadelyx-health-phoenix",
+    "organization": "Kadelyx Health",
+    "locationName": "Phoenix",
+    "featured": false,
+    "address": "3601 N 44th St",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85018",
+    "phone": "(602) 206-4980",
+    "website": "https://kadelyx.com/spravato/",
+    "services": {
+      "tms": false,
+      "spravato": true,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "MDD with suicidal thoughts"
+    ],
+    "ages": null,
+    "insuranceNote": "Spravato page lists BCBS of Arizona, UnitedHealthcare, Aetna; ketamine treatments self-pay; CareCredit",
+    "freeConsult": true,
+    "spravatoConfirmedBy": "clinic website only",
+    "npi": "1366247298",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://kadelyx.com",
+        "what": "Address, phone, IV ketamine, Spravato, free consultation"
+      },
+      {
+        "title": "Clinic Spravato page",
+        "url": "https://kadelyx.com/spravato/",
+        "what": "'Every Spravato session is conducted in a calm, monitored setting'; insurance"
+      },
+      {
+        "title": "NPI Registry: Kadelyx Health LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=KADELYX*&state=AZ&limit=50",
+        "what": "NPI 1366247298, same address"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  }
+]

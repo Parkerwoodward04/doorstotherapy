@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import CrisisBox from '../../components/CrisisBox.astro';
+import { metros, publishedClinics } from '../../lib/directory';
+
+const count = publishedClinics('phoenix', () => true).length;
+---
+<BaseLayout title="Find care: a hand-checked clinic directory" description="A small, hand-checked directory of TMS clinics and Spravato treatment centers, starting with the Phoenix metro. No paid listings, no reviews.">
+  <div class="page directory">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }]} />
+    <h1>Find care</h1>
+    <p class="lede">
+      A small directory of clinics that offer TMS and Spravato, checked by hand. It starts with one area so every listing
+      can be checked properly.
+    </p>
+    <CrisisBox />
+    <ul class="doors">
+      <li>
+        <a class="door" href="/find-care/phoenix/">
+          <span class="door-title">{metros.phoenix.name}</span>
+          <span class="door-blurb">TMS clinics and Spravato treatment centers in Phoenix, Scottsdale, Tempe, Mesa, Gilbert and nearby.</span>
+          <span class="door-more">{count} locations<span aria-hidden="true"> →</span></span>
+        </a>
+      </li>
+    </ul>
+    <div class="prose">
+      <h2>What makes this directory different</h2>
+      <ul>
+        <li>Every listing is checked against at least two sources, and shows the date it was checked.</li>
+        <li>No paid placement, no star ratings, no reviews and no success rates.</li>
+        <li>My employer's clinics are featured and clearly labeled, so you always know.</li>
+      </ul>
+      <p><a href="/find-care/how-it-works/">Read how it works</a>.</p>
+    </div>
+  </div>
+</BaseLayout>

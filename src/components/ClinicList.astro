@@ -1,0 +1,76 @@
+---
+import ClinicCard from './ClinicCard.astro';
+import type { Clinic } from '../lib/directory';
+
+interface Props {
+  clinics: Clinic[];
+  focus: 'tms' | 'spravato';
+  campaign: string;
+}
+const { clinics, focus, campaign } = Astro.props;
+const cities = [...new Set(clinics.map((c) => c.city))].sort();
+const featured = clinics.filter((c) => c.featured);
+const others = clinics.filter((c) => !c.featured);
+---
+<form class="filters" aria-label="Filter clinics" data-clinic-filters>
+  <label>
+    City
+    <select name="city">
+      <option value="">All cities</option>
+      {cities.map((c) => <option value={c}>{c}</option>)}
+    </select>
+  </label>
+  {focus === 'tms' && <label class="check"><input type="checkbox" name="deep" /> Deep TMS</label>}
+  {focus === 'tms' && <label class="check"><input type="checkbox" name="spravato" /> Also lists Spravato</label>}
+  <label class="check"><input type="checkbox" name="ketamine" /> Also lists IV ketamine</label>
+  <label class="check"><input type="checkbox" name="medicare" /> Mentions Medicare</label>
+  <p class="filter-count" aria-live="polite" data-count>{clinics.length} locations</p>
+</form>
+
+{featured.length > 0 && (
+  <section aria-labelledby="featured-h" data-group>
+    <h2 id="featured-h">Featured: my employer's clinics</h2>
+    <p class="small">
+      I work at Serenity Mental Health Centers (my employer), so its clinics are featured and labeled.
+      They were checked the same way as every other listing.
+    </p>
+    <div class="clinic-grid">{featured.map((c) => <ClinicCard clinic={c} focus={focus} campaign={campaign} />)}</div>
+  </section>
+)}
+
+<section aria-labelledby="all-h" data-group>
+  <h2 id="all-h">{featured.length ? 'Other clinics' : 'Clinics'}, by city</h2>
+  <div class="clinic-grid">{others.map((c) => <ClinicCard clinic={c} focus={focus} campaign={campaign} />)}</div>
+</section>
+<p class="empty-note" data-empty hidden>No clinics match those filters. Try fewer filters or another city.</p>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-clinic-filters]');
+  if (form) {
+    const cards = [...document.querySelectorAll<HTMLElement>('.clinic')];
+    const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
+    const count = form.querySelector<HTMLElement>('[data-count]');
+    const empty = document.querySelector<HTMLElement>('[data-empty]');
+    const apply = () => {
+      const fd = new FormData(form);
+      const city = String(fd.get('city') ?? '');
+      let shown = 0;
+      for (const card of cards) {
+        const d = card.dataset;
+        const ok =
+          (!city || d.city === city) &&
+          (!fd.get('deep') || d.deep === '1') &&
+          (!fd.get('spravato') || d.spravato === '1') &&
+          (!fd.get('ketamine') || d.ketamine === '1') &&
+          (!fd.get('medicare') || d.medicare === '1');
+        card.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const g of groups) g.hidden = !g.querySelector('.clinic:not([hidden])');
+      if (count) count.textContent = `${shown} location${shown === 1 ? '' : 's'}`;
+      if (empty) empty.hidden = shown > 0;
+    };
+    form.addEventListener('change', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+  }
+</script>
