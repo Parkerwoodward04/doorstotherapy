@@ -20,10 +20,10 @@ export interface StockImage {
 
 export const images = {
   door: {
-    file: 'photo-1774518755203-38a27959fd90',
-    alt: 'An open door letting warm sunlight into a dark room',
-    photographer: 'Metin Ozer',
-    source: 'https://unsplash.com/photos/open-door-with-sunlight-casting-shadows-inside-EfUmP_YwRrI',
+    file: 'photo-1519984280670-1833119da5d1',
+    alt: 'Four closed doors in red and yellow, side by side, like choosing which kind of mental health care to try first',
+    photographer: 'Marco Bianchetti',
+    source: 'https://unsplash.com/photos/photo-of-four-closed-doors-0JV2z7Ko2m4',
   },
   phoenix: {
     file: 'photo-1648830258433-c365efb9a469',
