@@ -1,0 +1,31 @@
+---
+// A stock photo from src/data/images.ts, sized for the slot it sits in.
+import { images, imageUrl, type ImageKey } from '../data/images';
+interface Props {
+  image: ImageKey;
+  /** Width-to-height ratio of the slot, e.g. 2 for a 2:1 banner. */
+  ratio?: number;
+  /** The widest the photo is shown, in CSS pixels. */
+  maxWidth?: number;
+  /** true for the first, above-the-fold photo on a page. */
+  eager?: boolean;
+  class?: string;
+}
+const { image, ratio = 2, maxWidth = 1100, eager = false, class: cls = 'photo' } = Astro.props;
+const widths = [480, 768, 1100, 1600].filter((w) => w <= maxWidth * 2);
+const h = (w: number) => Math.round(w / ratio);
+const base = Math.min(maxWidth, 1100);
+---
+<img
+  class={cls}
+  src={imageUrl(image, base, h(base))}
+  srcset={widths.map((w) => `${imageUrl(image, w, h(w))} ${w}w`).join(', ')}
+  sizes={`(max-width: ${maxWidth}px) 100vw, ${maxWidth}px`}
+  width={base}
+  height={h(base)}
+  alt={images[image].alt}
+  loading={eager ? 'eager' : 'lazy'}
+  fetchpriority={eager ? 'high' : undefined}
+  decoding="async"
+  referrerpolicy="no-referrer"
+/>

@@ -4,6 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CrisisBox from '../../components/CrisisBox.astro';
 import EmployerNote from '../../components/EmployerNote.astro';
+import Photo from '../../components/Photo.astro';
+import { imageUrl } from '../../data/images';
 import SerenityCTA from '../../components/SerenityCTA.astro';
 import BeehiivEmbed from '../../components/BeehiivEmbed.astro';
 import { getGuides, guideUrl, isLive, reviewerFor, formatDate, mentionsSerenity, undisclosedSerenityMentions, type Guide } from '../../lib/guides';
@@ -68,7 +70,7 @@ const schema: object[] = [
   },
 ];
 ---
-<BaseLayout title={d.title} description={d.description} ogType="article" schema={schema} noindex={!live}>
+<BaseLayout title={d.title} description={d.description} ogType="article" schema={schema} noindex={!live} ogImage={d.image ? imageUrl(d.image, 1200, 630) : undefined}>
   <div class="page guide">
     {!live && (
       <div class="draft-banner" role="note">
@@ -96,6 +98,7 @@ const schema: object[] = [
         </p>
       )}
     </header>
+    {d.image && <Photo image={d.image} ratio={2.2} maxWidth={760} eager class="photo guide-photo" />}
     <CrisisBox />
     {mentionsSerenity(guide) && <EmployerNote />}
     {toc.length > 2 && (

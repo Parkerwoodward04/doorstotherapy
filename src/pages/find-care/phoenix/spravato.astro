@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisBox from '../../../components/CrisisBox.astro';
+import Photo from '../../../components/Photo.astro';
 import EmployerNote from '../../../components/EmployerNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
 import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
@@ -20,6 +21,7 @@ const url = new URL('/find-care/phoenix/spravato/', site.url).href;
     <p class="lede">
       {clinics.length} clinic locations that list Spravato (esketamine nasal spray) on their own websites. Last checked {formatCheck(latestCheck(clinics))}.
     </p>
+    <Photo image="phoenix" ratio={3.2} maxWidth={760} eager class="photo banner-photo narrow" />
     <CrisisBox />
     <EmployerNote />
 

@@ -224,6 +224,9 @@ main:focus { outline: none; }
 .site-footer a { color: #eef1fb; }
 .footer-inner { max-width: 72rem; margin: 0 auto; padding: 2rem 1rem; }
 .site-footer .crisis { color: var(--ink); }
+/* Crisis links stay dark on the light yellow box, wherever the box sits. */
+.crisis a, .site-footer .crisis a, .night .crisis a { color: #5a3a00; font-weight: 600; }
+.crisis a:hover, .site-footer .crisis a:hover { color: #3d2700; }
 .site-footer ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; }
 .site-footer ul a { display: inline-block; min-height: 44px; line-height: 2.4; }
 .footer-copy { color: #8f98b8; font-size: 0.88rem; }
@@ -275,3 +278,11 @@ main:focus { outline: none; }
   .filters { position: static; }
   .filter-count { margin-left: 0; }
 }
+
+/* Stock photos (src/data/images.ts) */
+.photo { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--line); object-fit: cover; }
+.guide-photo { max-width: var(--measure); margin: 0 auto 1.25rem; aspect-ratio: 2.2; }
+.banner-photo { aspect-ratio: 3; margin: 0 0 1.5rem; }
+.banner-photo.narrow { max-width: var(--measure); margin-left: auto; margin-right: auto; aspect-ratio: 2.6; }
+.card { overflow: hidden; }
+.card-photo { aspect-ratio: 1.8; border-radius: 0; margin: -1rem -1.15rem 0.75rem; width: calc(100% + 2.3rem); max-width: none; }

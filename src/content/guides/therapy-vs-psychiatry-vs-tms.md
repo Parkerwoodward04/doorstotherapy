@@ -4,6 +4,7 @@ description: "Therapy, psychiatry or TMS? A plain side-by-side of what each one 
 section: compare
 targetKeyword: therapy vs psychiatry
 updated: 2026-12-07
+image: conversation
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the "who it's usually for" lines and the table.
 draft: true

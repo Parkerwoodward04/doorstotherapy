@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GuideCard from '../components/GuideCard.astro';
 import BeehiivEmbed from '../components/BeehiivEmbed.astro';
+import Photo from '../components/Photo.astro';
 import { getGuides, guidesInSection } from '../lib/guides';
 import { site, author, sections, sectionIds } from '../site.config';
 
@@ -29,6 +30,7 @@ const schema = [
 
   <div class="page">
     <section aria-labelledby="doors-h">
+      <Photo image="door" ratio={3} maxWidth={1100} eager class="photo banner-photo" />
       <h2 id="doors-h">Which door are you at?</h2>
       <ul class="doors">
         {doors.map((d) => (
@@ -58,18 +60,6 @@ const schema = [
       </section>
     )}
 
-    <section class="why" aria-labelledby="why-h">
-      <h2 id="why-h">Why this site exists</h2>
-      <p>
-        I'm {author.name}. I lead a team that answers the phone for people trying to start psychiatric care, and
-        I've heard the same questions again and again: Will insurance cover this? What happens when I call?
-        What's left to try when my medication stopped working? This site answers them in plain words.
-      </p>
-      <p>
-        I'm not a clinician, so medical guides are checked by one before they go live.
-        I also work for a provider, which I tell you about wherever it matters. <a href="/about/">More about me</a>.
-      </p>
-    </section>
 
     <BeehiivEmbed placement="articleEnd" heading="New guides in your inbox" />
   </div>

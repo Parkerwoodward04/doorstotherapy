@@ -1,10 +1,12 @@
 ---
 import { guideUrl, isLive, type Guide } from '../lib/guides';
 import { sections, type SectionId } from '../site.config';
+import Photo from './Photo.astro';
 interface Props { guide: Guide; showSection?: boolean }
 const { guide, showSection = true } = Astro.props;
 ---
 <article class="card">
+  {guide.data.image && <Photo image={guide.data.image} ratio={1.8} maxWidth={420} class="photo card-photo" />}
   {showSection && <p class="card-kicker">{sections[guide.data.section as SectionId].title}</p>}
   <h3><a href={guideUrl(guide)}>{guide.data.title}</a></h3>
   <p>{guide.data.description}</p>

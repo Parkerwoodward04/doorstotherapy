@@ -4,6 +4,7 @@ description: "What happens at your first psychiatrist appointment? From the book
 section: getting-care
 targetKeyword: first psychiatrist appointment
 updated: 2026-12-07
+image: notebook
 # DRAFT FOR REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Parker: please check the booking-call section against how intake calls really go.
 # Reviewer: please check the evaluation section.

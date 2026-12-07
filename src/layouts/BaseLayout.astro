@@ -15,9 +15,11 @@ interface Props {
   schema?: object[];
   /** Dark starry hero area above the content. */
   hero?: boolean;
+  /** Full URL of the share image (Open Graph). */
+  ogImage?: string;
 }
 
-const { title, description, bareTitle = false, noindex = false, ogType = 'website', schema = [], hero = false } = Astro.props;
+const { title, description, bareTitle = false, noindex = false, ogType = 'website', schema = [], hero = false, ogImage } = Astro.props;
 const fullTitle = bareTitle ? title : `${title} | ${site.name}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 ---
@@ -39,7 +41,8 @@ const canonical = new URL(Astro.url.pathname, site.url).href;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={site.locale} />
-    <meta name="twitter:card" content="summary" />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
     {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
   </head>
   <body>

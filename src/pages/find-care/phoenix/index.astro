@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisBox from '../../../components/CrisisBox.astro';
+import Photo from '../../../components/Photo.astro';
 import { publishedClinics } from '../../../lib/directory';
 
 const tms = publishedClinics('phoenix', (c) => c.services.tms === true);
@@ -16,6 +17,7 @@ const cities = [...new Set([...tms, ...spravato].map((c) => c.city))].sort();
       For when your medication hasn't worked and you want to know who nearby offers the next options.
       Every listing was checked by hand, and nobody pays to be here.
     </p>
+    <Photo image="phoenix" ratio={2.6} maxWidth={760} eager class="photo banner-photo narrow" />
     <CrisisBox />
 
     <ul class="doors">

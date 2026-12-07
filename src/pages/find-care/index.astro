@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CrisisBox from '../../components/CrisisBox.astro';
+import Photo from '../../components/Photo.astro';
 import { metros, publishedClinics } from '../../lib/directory';
 
 const count = publishedClinics('phoenix', () => true).length;
@@ -14,6 +15,7 @@ const count = publishedClinics('phoenix', () => true).length;
       A small directory of clinics that offer TMS and Spravato, checked by hand. It starts with one area so every listing
       can be checked properly.
     </p>
+    <Photo image="phoenix" ratio={2.6} maxWidth={760} eager class="photo banner-photo narrow" />
     <CrisisBox />
     <ul class="doors">
       <li>

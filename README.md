@@ -132,7 +132,7 @@ The build stops with a clear message if:
 - `serenityCta` is set to Spravato, because Serenity doesn't offer it;
 - `serenityCta` names a service that isn't in `serenity.services` in the config.
 
-Every page also gets the 988 crisis box, the employer disclosure and the medical disclaimer in its footer.
+Every page gets the 988 crisis box, the medical disclaimer and a Disclosure link in its footer. The employer note itself shows only where Serenity is mentioned (guides that mention it, and the directory pages), not on the home page.
 
 ### Writing rules (from the research doc's compliance checklist)
 
@@ -160,3 +160,14 @@ npm run preview        # look at the last build locally
 
 `antidepressants-not-working.md` is a **sample draft**. It shows the guide layout and is marked for clinical review.
 It is not final medical content and won't appear on the live site until a clinician has reviewed it and its sources are checked.
+
+## Stock photos
+
+All photos are listed in `src/data/images.ts` with the photographer and the Unsplash page that shows the license
+(Unsplash License: free for commercial use, no credit required). Only use photos marked "Free to use under the
+Unsplash License", never Unsplash+, and avoid photos of real people in clinical settings or in distress.
+
+- Give a guide a photo with `image: <key>` in its front matter. It shows at the top of the guide, on its card and as
+  the share image.
+- Photos load from Unsplash's image CDN, resized for each slot (`src/components/Photo.astro`), lazy-loaded below the
+  fold, with `referrerpolicy="no-referrer"`.

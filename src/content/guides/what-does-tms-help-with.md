@@ -4,6 +4,7 @@ description: "What does TMS treat? It's FDA-cleared for depression, OCD, quittin
 section: tms
 targetKeyword: what does tms treat
 updated: 2026-12-07
+image: sunlitRoom
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check every clearance date against the FDA 510(k) database and the device labels,
 # and the insurance summary against current payer policies. Sources marked "to verify" were researched

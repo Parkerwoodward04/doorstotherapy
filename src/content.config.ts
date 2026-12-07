@@ -1,6 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { sectionIds } from './site.config';
+import { imageKeys } from './data/images';
 
 const guides = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
@@ -26,6 +27,8 @@ const guides = defineCollection({
     // Optional: show the Serenity call to action after the guide, for this service
     // (must be listed in serenity.services in site.config.ts). Never "Spravato".
     serenityCta: z.string().optional(),
+    // Stock photo for the top of the guide and its card (a key in src/data/images.ts).
+    image: z.enum(imageKeys).optional(),
     // Two or three lines from the guide that work on their own as Instagram quote cards.
     quoteCards: z.array(z.string()).default([]),
     sources: z

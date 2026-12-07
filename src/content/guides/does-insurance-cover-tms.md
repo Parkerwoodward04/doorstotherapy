@@ -4,6 +4,7 @@ description: "Does insurance cover TMS? Usually, for adult depression after medi
 section: insurance
 targetKeyword: does insurance cover tms
 updated: 2026-12-07
+image: paperwork
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: payer policies change. Recheck Aetna CPB 0469 and Noridian L37086 before this goes live,
 # and confirm the summary of each is fair.

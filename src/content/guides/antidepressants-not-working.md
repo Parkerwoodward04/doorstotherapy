@@ -4,6 +4,7 @@ description: "Your antidepressant isn't helping, or stopped helping. A calm, ste
 section: when-meds-dont-work
 targetKeyword: antidepressants not working
 updated: 2026-11-29
+image: path
 # SAMPLE DRAFT. Not reviewed. Must not go live until a licensed clinician has reviewed it.
 # Reviewer notes: check every medical statement against current evidence and labeling;
 # open each source and set verified: true once it supports the text.

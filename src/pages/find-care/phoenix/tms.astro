@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisBox from '../../../components/CrisisBox.astro';
+import Photo from '../../../components/Photo.astro';
 import EmployerNote from '../../../components/EmployerNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
 import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
@@ -22,6 +23,7 @@ const orgs = new Set(clinics.map((c) => c.organization)).size;
       {clinics.length} locations from {orgs} practices that list TMS (transcranial magnetic stimulation) for depression and other conditions.
       Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}.
     </p>
+    <Photo image="phoenix" ratio={3.2} maxWidth={760} eager class="photo banner-photo narrow" />
     <CrisisBox />
     <EmployerNote />
 
