@@ -31,8 +31,14 @@ const schema = [
   <div class="page">
     <section aria-labelledby="doors-h">
       <Photo image="door" ratio={3} maxWidth={1100} eager class="photo banner-photo" />
-      <h2 id="doors-h">Which door are you at?</h2>
-      <ul class="doors">
+      <div class="doors-head">
+        <h2 id="doors-h">Which door are you at?</h2>
+        <div class="doors-arrows" hidden>
+          <button type="button" class="doors-arrow" data-dir="-1" aria-controls="doors-track" aria-label="Previous doors"><span aria-hidden="true">←</span></button>
+          <button type="button" class="doors-arrow" data-dir="1" aria-controls="doors-track" aria-label="Next doors"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <ul class="doors doors-carousel" id="doors-track" aria-roledescription="carousel" aria-label="Which door are you at?">
         {doors.map((d) => (
           <li>
             <a class="door" href={d.count ? `/${d.id}/` : '/newsletter/'}>
@@ -50,6 +56,31 @@ const schema = [
           </a>
         </li>
       </ul>
+      <script>
+        // Moves only when someone clicks an arrow or swipes. No autoplay.
+        const track = document.getElementById('doors-track');
+        const arrows = document.querySelector('.doors-arrows');
+        if (track && arrows) {
+          const [prev, next] = arrows.querySelectorAll('button');
+          const step = () => {
+            const card = track.querySelector('li');
+            const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+            return card ? card.getBoundingClientRect().width + gap : track.clientWidth;
+          };
+          const update = () => {
+            const fits = track.scrollWidth <= track.clientWidth + 2;
+            arrows.hidden = fits;
+            prev.disabled = track.scrollLeft <= 2;
+            next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+          };
+          arrows.querySelectorAll('button').forEach((b) =>
+            b.addEventListener('click', () => track.scrollBy({ left: Number(b.dataset.dir) * step(), behavior: 'smooth' }))
+          );
+          track.addEventListener('scroll', update, { passive: true });
+          window.addEventListener('resize', update);
+          update();
+        }
+      </script>
     </section>
 
     {latest.length > 0 && (

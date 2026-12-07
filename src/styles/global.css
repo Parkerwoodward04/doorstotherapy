@@ -339,3 +339,27 @@ main:focus { outline: none; }
 .city-jump { display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: baseline; margin: 1.25rem 0 0.5rem; font-size: 0.95rem; }
 .city-jump ul { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; list-style: none; margin: 0; padding: 0; }
 .filter-note { margin: 0 0 1rem; }
+
+/* Home page doors: a row you move with the arrows or by swiping. No autoplay. */
+.doors-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1.8em 0 0.75em; }
+.doors-head h2 { margin: 0; }
+.doors-arrows { display: flex; gap: 0.5rem; flex-shrink: 0; }
+.doors-arrows[hidden] { display: none; }
+.doors-arrow {
+  width: 2.75rem; height: 2.75rem; border-radius: 50%; cursor: pointer;
+  border: 1px solid var(--night-700); background: var(--night-900); color: #fff;
+  font-size: 1.2rem; line-height: 1; display: grid; place-items: center;
+}
+.doors-arrow:hover:not(:disabled) { background: var(--night-800); }
+.doors-arrow:disabled { opacity: 0.35; cursor: default; }
+.doors-arrow:focus-visible { outline: 3px solid var(--gold-soft); outline-offset: 2px; }
+.doors.doors-carousel {
+  display: flex; grid-template-columns: none; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none;
+  padding: 0.25rem 0.1rem 0.75rem; margin: 0 -0.1rem;
+}
+.doors-carousel::-webkit-scrollbar { display: none; }
+.doors-carousel > li { flex: 0 0 calc((100% - 2rem) / 3); scroll-snap-align: start; }
+@media (max-width: 52rem) { .doors-carousel > li { flex-basis: calc((100% - 1rem) / 2); } }
+@media (max-width: 34rem) { .doors-carousel > li { flex-basis: 82%; } }
+@media (prefers-reduced-motion: reduce) { .doors.doors-carousel { scroll-behavior: auto; } }
