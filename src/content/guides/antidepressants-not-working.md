@@ -1,0 +1,93 @@
+---
+title: "Antidepressants stopped working? What to do next"
+description: "Your antidepressant isn't helping, or stopped helping. A calm, step-by-step guide to what to do next and what to ask at your next appointment."
+section: when-meds-dont-work
+targetKeyword: antidepressants not working
+updated: 2026-11-29
+# SAMPLE DRAFT. Not reviewed. Must not go live until a licensed clinician has reviewed it.
+# Reviewer notes: check every medical statement against current evidence and labeling;
+# open each source and set verified: true once it supports the text.
+# Written by a non-clinician. Nothing here comes from any real patient's call.
+draft: true
+medical: true
+review:
+  status: pending
+serenityCta: psychiatry
+sources:
+  - title: "National Institute of Mental Health: Depression"
+    url: "https://www.nimh.nih.gov/health/topics/depression"
+  - title: "FDA: risks of compounded ketamine"
+    url: "https://www.fda.gov/drugs/human-drug-compounding/fda-warns-patients-and-health-care-providers-about-potential-risks-associated-compounded-ketamine"
+  - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
+    url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
+  - title: "Medicare Local Coverage Determination L36469: TMS for Major Depressive Disorder"
+    url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=36469"
+  - title: "988 Suicide & Crisis Lifeline"
+    url: "https://988lifeline.org/"
+---
+
+
+If your antidepressant isn't helping, or it helped for a while and then stopped, you're not doing anything wrong. It happens to a lot of people, and it usually means it's time for a new plan, not that nothing will work.
+
+This is one of the most common questions people ask when they call a psychiatry clinic. Here's the path I'd want someone I love to know about.
+
+## First: don't stop your medication on your own
+
+It's tempting to quit a pill that doesn't seem to do anything. But stopping some antidepressants suddenly can cause withdrawal-like symptoms and can make depression worse. Talk with the person who prescribed it first. They can tell you whether and how to taper safely.
+
+If you're having thoughts of suicide or feel unsafe, don't wait for an appointment. Call or text 988, or call 911.
+
+## Step 1: Write down your medication history
+
+Before your next appointment, make a simple list of every medication you've taken for depression or anxiety. It helps your clinician see the full picture, and many insurers ask for exactly this information before they'll approve newer treatments like TMS.
+
+| Medication | Highest dose | Started | Stopped | What happened |
+| --- | --- | --- | --- | --- |
+| Example: sertraline | 100 mg | March 2025 | October 2025 | Helped a little at first, side effects, stopped helping |
+
+Write down what you remember, even if some dates are rough guesses. Your pharmacy or patient portal can usually fill in the gaps.
+
+## Step 2: Ask the basic questions
+
+Sometimes a medication hasn't had a fair chance yet. These are good questions to bring to your clinician:
+
+- Have I been on this medication long enough? Many antidepressants take several weeks to reach their full effect.
+- Is my dose where it should be?
+- Am I taking it the way it was prescribed? (No judgment: missed doses happen to everyone.)
+- Could something else be affecting my mood, like sleep, alcohol, other medications or another health condition?
+
+## Step 3: Know the usual next steps
+
+If the answer is that the medication really isn't working, your clinician may talk with you about options like these:
+
+- **Adjusting the dose** of the medication you're on.
+- **Switching** to a different antidepressant, sometimes from a different class.
+- **Adding** a second medication to boost the first one.
+- **Adding or changing therapy.** Talk therapy and medication often work better together.
+
+None of these is a failure. Finding the right fit often takes more than one try.
+
+## Step 4: If several medications haven't helped
+
+When depression hasn't improved after trying at least two antidepressants at a good dose for long enough, clinicians often call it **treatment-resistant depression**. That name sounds scary, but it mostly opens the door to more options:
+
+- **TMS (transcranial magnetic stimulation):** a non-medication treatment that uses magnetic pulses, done in a clinic while you're awake. The FDA has cleared several TMS devices for depression; who qualifies depends on the device and your insurance.
+- **Spravato (esketamine):** a nasal spray that's FDA-approved for treatment-resistant depression. It's given only at certified treatment centers, and you're monitored for at least two hours afterward, so you'll need a ride home.
+- **IV ketamine:** not FDA-approved for depression. Some clinics offer it off-label, so it's worth asking about the evidence, safety and cost.
+- **ECT (electroconvulsive therapy):** one of the longest-studied treatments for severe depression, done under anesthesia.
+
+Each has its own benefits, risks, time commitment and insurance rules. A psychiatrist can help you weigh them for your situation.
+
+## Step 5: Questions to ask at your next appointment
+
+- Do you think this medication has had a fair trial? If not, what would that look like?
+- What would you suggest next, and why?
+- Would I be a candidate for treatment-resistant depression options like TMS?
+- What would my insurance need from you, or from me, to cover the next step?
+- Should I be seeing a psychiatrist, not only my primary care doctor?
+
+## When to see a psychiatrist
+
+Many antidepressants are prescribed by primary care doctors, and that's often a fine place to start. If you've tried two or more without relief, it's reasonable to ask for a referral to a psychiatrist. Psychiatrists focus on mental health medications every day and can offer options that primary care may not.
+
+Wait times for psychiatry can be long, so it can help to call a few places, ask whether they're taking new patients, and ask whether they offer telehealth visits.

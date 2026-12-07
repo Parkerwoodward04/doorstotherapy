@@ -1,0 +1,38 @@
+---
+// Section hub pages, e.g. /tms/. Only built for sections that have guides, so there are no empty pages.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import { getGuides, guidesInSection, type Guide } from '../../lib/guides';
+import { sections, sectionIds, site, type SectionId } from '../../site.config';
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return sectionIds
+    .map((id) => ({ params: { section: id }, props: { id, guides: guidesInSection(guides, id) } }))
+    .filter((p) => p.props.guides.length > 0);
+}
+
+const { id, guides } = Astro.props as { id: SectionId; guides: Guide[] };
+const s = sections[id];
+const url = new URL(`/${id}/`, site.url).href;
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: s.title,
+    url,
+    hasPart: guides.map((g) => ({ '@type': 'Article', headline: g.data.title, url: new URL(`/${id}/${g.id}/`, site.url).href })),
+  },
+];
+---
+<BaseLayout title={`${s.title}: plain-language guides`} description={s.blurb} schema={schema}>
+  <div class="page">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: s.title, href: `/${id}/` }]} />
+    <h1>{s.title}</h1>
+    <p class="lede">{s.blurb}</p>
+    <div class="card-grid">
+      {guides.map((g) => <GuideCard guide={g} showSection={false} />)}
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GuideCard from '../components/GuideCard.astro';
+import BeehiivEmbed from '../components/BeehiivEmbed.astro';
+import { getGuides, guidesInSection } from '../lib/guides';
+import { site, author, sections, sectionIds } from '../site.config';
+
+const guides = await getGuides();
+// The home page doors, in the order of the research plan.
+const doorOrder = ['when-meds-dont-work', 'tms', 'getting-care', 'insurance'] as const;
+const doors = doorOrder.map((id) => ({ id, ...sections[id], count: guidesInSection(guides, id).length }));
+const latest = guides.slice(0, 6);
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, url: site.url + '/', description: site.description, inLanguage: 'en-US', publisher: { '@id': `${site.url}/#org` } },
+      { '@type': 'Organization', '@id': `${site.url}/#org`, name: site.name, url: site.url + '/', founder: { '@type': 'Person', name: author.name, url: new URL(author.url, site.url).href } },
+    ],
+  },
+];
+---
+<BaseLayout title={`${site.name}: find your way to mental health care`} bareTitle description={site.description} schema={schema} hero>
+  <div slot="hero" class="hero">
+    <h1>When you're looking for help, the hardest part is knowing which door to knock on.</h1>
+    <p>{site.tagline}</p>
+  </div>
+
+  <div class="page">
+    <section aria-labelledby="doors-h">
+      <h2 id="doors-h">Which door are you at?</h2>
+      <ul class="doors">
+        {doors.map((d) => (
+          <li>
+            <a class="door" href={d.count ? `/${d.id}/` : '/newsletter/'}>
+              <span class="door-title">{d.door}</span>
+              <span class="door-blurb">{d.blurb}</span>
+              <span class="door-more">{d.count ? `${d.count} guide${d.count > 1 ? 's' : ''}` : 'Guides coming soon. Get them by email'}<span aria-hidden="true"> →</span></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    {latest.length > 0 && (
+      <section aria-labelledby="latest-h">
+        <h2 id="latest-h">Latest guides</h2>
+        <div class="card-grid">{latest.map((g) => <GuideCard guide={g} />)}</div>
+        <p><a href="/guides/">See all guides</a></p>
+      </section>
+    )}
+
+    <section class="why" aria-labelledby="why-h">
+      <h2 id="why-h">Why this site exists</h2>
+      <p>
+        I'm {author.name}. I lead a team that answers the phone for people trying to start psychiatric care, and
+        I've heard the same questions again and again: Will insurance cover this? What happens when I call?
+        What's left to try when my medication stopped working? This site answers them in plain words.
+      </p>
+      <p>
+        I'm not a clinician, so medical guides are checked by one before they go live.
+        I also work for a provider, which I tell you about wherever it matters. <a href="/about/">More about me</a>.
+      </p>
+    </section>
+
+    <BeehiivEmbed placement="articleEnd" heading="New guides in your inbox" />
+  </div>
+</BaseLayout>

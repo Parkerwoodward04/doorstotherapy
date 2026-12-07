@@ -1,0 +1,27 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { site, author, serenity } from '../site.config';
+---
+<PageLayout title="Disclosure" description={`How ${site.name} is connected to ${serenity.name}, and how that connection is shown on every page.`} updated="2026-11-29">
+  <p>
+    I'm {author.name}, and I work at {serenity.name} (my employer) as a Patient Care Team Lead.
+    {site.name} is my personal project. Serenity doesn't own, fund, edit or approve it, and nothing on this site is an official statement from Serenity.
+  </p>
+  <h2>Where you'll see it</h2>
+  <ul>
+    <li>Right next to every mention of or link to Serenity, with the words "my employer".</li>
+    <li>In a short note before the first Serenity mention in a guide.</li>
+    <li>In the footer of every page, and on this page.</li>
+  </ul>
+  <h2>Money</h2>
+  <p>
+    I'm not paid per visitor, signup or booking, by Serenity or anyone else. The site runs no ads and no ad-tracking pixels.
+    If that ever changes, this page will say so first.
+  </p>
+  <h2>Other providers</h2>
+  <p>
+    Guides explain options in general terms and include care Serenity doesn't offer. When a provider directory launches,
+    it will list other clinics too, explain how listings are chosen and sorted, and label Serenity's listings as
+    featured because Serenity is the site owner's employer.
+  </p>
+</PageLayout>

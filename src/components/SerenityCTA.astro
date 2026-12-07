@@ -1,0 +1,28 @@
+---
+/**
+ * A call to action that points to Serenity, with the "my employer" wording built in.
+ * Usage in a guide: <SerenityCTA service="TMS" />
+ */
+import { serenity } from '../site.config';
+
+interface Props {
+  /** One of the services Serenity offers, e.g. "TMS", "IV ketamine", "psychiatry". */
+  service: string;
+}
+const { service } = Astro.props;
+
+if (/spravato|esketamine/i.test(service)) {
+  throw new Error('SerenityCTA: Serenity does not offer Spravato. Do not send Spravato readers to Serenity.');
+}
+if (!serenity.services.some((s) => s.toLowerCase() === service.toLowerCase())) {
+  throw new Error(`SerenityCTA: "${service}" is not in serenity.services in site.config.ts. Confirm Serenity offers it first.`);
+}
+---
+<aside class="serenity-cta" aria-label="Where I work">
+  <p>
+    <strong>{serenity.name} (my employer)</strong> offers {service} in several states.
+    If you'd like to talk with their team, you can find a clinic and contact them on
+    <a href={serenity.url} rel="noopener">Serenity's website</a>.
+  </p>
+  <p class="small">I work there, so I'm not neutral. Compare your options, and choose the care that fits you.</p>
+</aside>

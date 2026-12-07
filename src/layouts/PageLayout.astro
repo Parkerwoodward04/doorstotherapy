@@ -1,0 +1,16 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { formatDate } from '../lib/guides';
+interface Props { title: string; description: string; updated?: string; schema?: object[] }
+const { title, description, updated, schema } = Astro.props;
+---
+<BaseLayout title={title} description={description} schema={schema}>
+  <div class="page">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: title, href: Astro.url.pathname }]} />
+    <h1>{title}</h1>
+    {updated && <p class="byline">Last updated <time datetime={updated}>{formatDate(new Date(updated))}</time></p>}
+    <div class="prose"><slot /></div>
+    <slot name="after" />
+  </div>
+</BaseLayout>

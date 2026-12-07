@@ -1,0 +1,31 @@
+---
+/**
+ * Beehiiv signup form. Paste the embed code into newsletter.embeds in src/site.config.ts.
+ * With no code yet: shows a link to the public Beehiiv page if set, otherwise
+ * a reminder box in dev and nothing on the live site.
+ */
+import { newsletter } from '../site.config';
+
+interface Props {
+  placement: keyof typeof newsletter.embeds;
+  heading?: string;
+}
+const { placement, heading = `Get new guides by email` } = Astro.props;
+const code = newsletter.embeds[placement]?.trim();
+const isDev = import.meta.env.DEV;
+---
+{(code || newsletter.publicUrl || isDev) && (
+  <section class="signup" aria-labelledby={`signup-${placement}`}>
+    <h2 id={`signup-${placement}`}>{heading}</h2>
+    <p>{newsletter.pitch}</p>
+    {code ? (
+      <div class="signup-embed" set:html={code} />
+    ) : newsletter.publicUrl ? (
+      <p><a class="button" href={newsletter.publicUrl} rel="noopener">Subscribe to {newsletter.name}</a></p>
+    ) : (
+      <div class="embed-placeholder">
+        Beehiiv form goes here. Paste the "{placement}" embed code into <code>newsletter.embeds</code> in <code>src/site.config.ts</code>.
+      </div>
+    )}
+  </section>
+)}

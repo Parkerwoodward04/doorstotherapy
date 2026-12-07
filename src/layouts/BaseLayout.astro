@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+import { site } from '../site.config';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Skip the " | Doors to Therapy" suffix (home page). */
+  bareTitle?: boolean;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  /** JSON-LD objects for this page. */
+  schema?: object[];
+  /** Dark starry hero area above the content. */
+  hero?: boolean;
+}
+
+const { title, description, bareTitle = false, noindex = false, ogType = 'website', schema = [], hero = false } = Astro.props;
+const fullTitle = bareTitle ? title : `${title} | ${site.name}`;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#0a1430" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={site.locale} />
+    <meta name="twitter:card" content="summary" />
+    {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class={hero ? 'night night--hero' : 'night'}>
+      <Header />
+      {hero && <div class="hero-wrap"><slot name="hero" /></div>}
+    </div>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

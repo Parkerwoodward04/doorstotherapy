@@ -1,0 +1,30 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { site } from '../site.config';
+---
+<PageLayout title="Editorial policy" description={`How ${site.name} guides are researched, written, reviewed and kept up to date, including how AI tools are used.`} updated="2026-11-29">
+  <h2>What we write</h2>
+  <p>Guides answer the practical questions people ask when they look for mental health care, from the patient's side.</p>
+  <h2>How a guide is made</h2>
+  <ol>
+    <li>Research from primary sources: FDA labeling and safety notices, insurers' published policies, government sites and peer-reviewed studies. Each guide lists its sources.</li>
+    <li>A draft is written in plain language.</li>
+    <li>A person checks every fact and every source link.</li>
+    <li>Medical guides go to a licensed clinician for review. They don't go live until that review is done.</li>
+    <li>Each guide shows when it was last updated. That date changes only when the content really changes.</li>
+  </ol>
+  <h2>How AI is used</h2>
+  <p>
+    AI tools help with research, outlines and first drafts. A person fact-checks everything an AI tool helped write,
+    and medical guides are also reviewed by a clinician. AI is never used to write patient stories, reviews or testimonials.
+  </p>
+  <h2>Stories and reviews</h2>
+  <p>
+    Patient stories appear only with the person's written consent. They're never taken from calls, never made up and never combined
+    from several people. Stories show one person's experience, and results vary.
+  </p>
+  <h2>Words we don't use</h2>
+  <p>No guide promises a cure or guaranteed results, calls a treatment painless or free of side effects, or quotes a success rate without a source.</p>
+  <h2>Corrections</h2>
+  <p>When a guide is corrected, it's updated and the date changes. Important corrections are noted on the guide.</p>
+</PageLayout>

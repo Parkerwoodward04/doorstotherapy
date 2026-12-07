@@ -1,0 +1,26 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { reviewers, site } from '../site.config';
+---
+<PageLayout title="Medical review" description={`Who reviews ${site.name} medical guides and what a review covers.`} updated="2026-11-29">
+  <p>
+    The author isn't a clinician, so every guide about symptoms, treatments or medications is reviewed by a licensed clinician
+    before it's published. Each medical guide shows the reviewer's name, credential and the review date.
+  </p>
+  <h2>What a review checks</h2>
+  <ul>
+    <li>Medical facts are accurate and match current evidence and labeling.</li>
+    <li>Risks and side effects are described fairly.</li>
+    <li>Nothing could lead a reader to make an unsafe choice without their own clinician.</li>
+  </ul>
+  <h2>Reviewers</h2>
+  {reviewers.length === 0 ? (
+    <p>Reviewers will be listed here, with their credentials and their own affiliations, as they join.</p>
+  ) : (
+    <ul>
+      {reviewers.map((r) => (
+        <li id={r.id}><strong>{r.name}, {r.credential}.</strong> {r.bio} <em>Affiliations: {r.affiliations}</em></li>
+      ))}
+    </ul>
+  )}
+</PageLayout>

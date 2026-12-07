@@ -1,0 +1,127 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import CrisisBox from '../../components/CrisisBox.astro';
+import EmployerNote from '../../components/EmployerNote.astro';
+import SerenityCTA from '../../components/SerenityCTA.astro';
+import BeehiivEmbed from '../../components/BeehiivEmbed.astro';
+import { getGuides, guideUrl, isLive, reviewerFor, formatDate, mentionsSerenity, undisclosedSerenityMentions, type Guide } from '../../lib/guides';
+import { site, author, sections, type SectionId } from '../../site.config';
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return guides.map((guide) => ({ params: { section: guide.data.section, slug: guide.id }, props: { guide } }));
+}
+
+const { guide } = Astro.props as { guide: Guide };
+const d = guide.data;
+const live = isLive(guide);
+const section = sections[d.section as SectionId];
+const reviewer = reviewerFor(guide);
+
+const bad = undisclosedSerenityMentions(guide.body ?? '');
+if (bad.length) {
+  throw new Error(`Guide "${guide.id}": every Serenity mention needs "(my employer)" right after it. Fix: ${bad.join(' | ')}`);
+}
+
+const { Content, headings } = await render(guide);
+const toc = headings.filter((h) => h.depth === 2);
+const url = new URL(guideUrl(guide), site.url).href;
+const sectionUrl = new URL(`/${d.section}/`, site.url).href;
+
+const schema: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        headline: d.title,
+        description: d.description,
+        mainEntityOfPage: url,
+        ...(d.published && { datePublished: d.published.toISOString() }),
+        dateModified: d.updated.toISOString(),
+        author: { '@type': 'Person', name: author.name, jobTitle: author.role, url: new URL(author.url, site.url).href },
+        publisher: { '@type': 'Organization', name: site.name, url: site.url },
+        ...(d.targetKeyword && { keywords: d.targetKeyword }),
+      },
+      {
+        '@type': d.medical ? 'MedicalWebPage' : 'WebPage',
+        '@id': url,
+        url,
+        name: d.title,
+        ...(reviewer && live && {
+          reviewedBy: { '@type': 'Person', name: reviewer.name, honorificSuffix: reviewer.credential },
+          lastReviewed: d.review.date?.toISOString().slice(0, 10),
+        }),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
+          { '@type': 'ListItem', position: 2, name: section.title, item: sectionUrl },
+          { '@type': 'ListItem', position: 3, name: d.title, item: url },
+        ],
+      },
+    ],
+  },
+];
+---
+<BaseLayout title={d.title} description={d.description} ogType="article" schema={schema} noindex={!live}>
+  <div class="page guide">
+    {!live && (
+      <div class="draft-banner" role="note">
+        <strong>Draft for review.</strong>
+        {d.medical && d.review.status !== 'reviewed' ? ' Waiting for clinical review. ' : ' '}
+        This page is not on the live site and is hidden from search engines.
+      </div>
+    )}
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: section.title, href: `/${d.section}/` }, { name: d.title, href: guideUrl(guide) }]} />
+    <header class="guide-header">
+      <h1>{d.title}</h1>
+      <p class="lede">{d.description}</p>
+      <p class="byline">
+        By <a href={author.url}>{author.name}</a>, {author.role.replace(' at Serenity Mental Health Centers', '')} (not a clinician)
+        <span aria-hidden="true"> · </span>
+        Updated <time datetime={d.updated.toISOString()}>{formatDate(d.updated)}</time>
+      </p>
+      {d.medical && (
+        <p class="review-line">
+          {reviewer && d.review.status === 'reviewed' && d.review.date ? (
+            <>Medically reviewed by <a href="/medical-review/">{reviewer.name}, {reviewer.credential}</a> on <time datetime={d.review.date.toISOString()}>{formatDate(d.review.date)}</time></>
+          ) : (
+            <>Medical review: pending</>
+          )}
+        </p>
+      )}
+    </header>
+    <CrisisBox />
+    {mentionsSerenity(guide) && <EmployerNote />}
+    {toc.length > 2 && (
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </nav>
+    )}
+    <div class="prose">
+      <Content />
+    </div>
+    {d.serenityCta && <SerenityCTA service={d.serenityCta} />}
+    <p class="disclaimer-line">
+      This guide is general information, not medical advice. Results vary from person to person.
+      Talk with a licensed clinician about your own care. <a href="/medical-disclaimer/">Medical disclaimer</a>.
+    </p>
+    {d.sources.length > 0 && (
+      <section class="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ol>
+          {d.sources.map((s) => (
+            <li><a href={s.url} rel="noopener">{s.title}</a>{!live && !s.verified && <span class="draft-tag"> to verify</span>}</li>
+          ))}
+        </ol>
+      </section>
+    )}
+    <BeehiivEmbed placement="articleEnd" />
+  </div>
+</BaseLayout>

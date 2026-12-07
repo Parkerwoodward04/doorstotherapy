@@ -1,0 +1,11 @@
+---
+// A doorway with light spilling out, under one star. Original mark, not based on any painting.
+interface Props { size?: number }
+const { size = 34 } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M30 6.5l1.1 2.4 2.4 1.1-2.4 1.1L30 13.5l-1.1-2.4-2.4-1.1 2.4-1.1z" fill="#f7d98a" />
+  <path d="M8 36V19a9 9 0 0 1 18 0v17" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M12.5 36V20a4.5 4.5 0 0 1 9 0v16z" fill="#f2c14e" opacity=".9" />
+  <path d="M12.5 36L5 39h24l-7.5-3z" fill="#f2c14e" opacity=".35" />
+</svg>

@@ -1,0 +1,112 @@
+/**
+ * Site settings for doorstotherapy.com.
+ * Most day-to-day changes (your name, the newsletter form, the reviewer) happen here.
+ */
+
+export const site = {
+  name: 'Doors to Therapy',
+  url: 'https://doorstotherapy.com',
+  tagline: 'Plain-language guides for finding mental health care, written from the patient side of the phone.',
+  description:
+    'Plain-language guides for people looking for mental health care: what to do when meds stop working, TMS, ketamine, insurance and your first psychiatry appointment.',
+  locale: 'en_US',
+  // Optional: an address readers can write to. Leave empty to hide it.
+  contactEmail: '',
+};
+
+export const author = {
+  name: 'Parker',
+  // Parker's own words: he may use the title "Patient Care Team Lead".
+  role: 'Patient Care Team Lead at Serenity Mental Health Centers',
+  isClinician: false,
+  url: '/about/',
+};
+
+/**
+ * Serenity Mental Health Centers: the site owner's employer.
+ * Every mention must carry the "my employer" disclosure (FTC Endorsement Guides).
+ * No Serenity logo, trademarks or "official" / "endorsed by" claims anywhere.
+ */
+export const serenity = {
+  name: 'Serenity Mental Health Centers',
+  url: 'https://serenitymentalhealthcenters.com/',
+  // Services Parker confirmed or Serenity's own site lists.
+  // Serenity offers IV ketamine but NOT Spravato (Parker, Nov 29, 2026).
+  // Never send Spravato readers to Serenity.
+  services: ['psychiatry', 'medication management', 'TMS', 'IV ketamine', 'ADHD care'],
+};
+
+/**
+ * Beehiiv signup forms for "Secrets of Therapy".
+ * In Beehiiv: Grow > Subscribe forms > create a form > Get embed code.
+ * Make one form per placement so Beehiiv shows where each subscriber came from,
+ * then paste each form's full embed code between the backticks below.
+ */
+export const newsletter = {
+  name: 'Secrets of Therapy',
+  pitch: 'One short email when a new guide goes up, plus honest notes on mental health and ambition. No spam, unsubscribe anytime.',
+  // Your public Beehiiv page, e.g. https://secretsoftherapy.beehiiv.com/ (used as a fallback link).
+  publicUrl: '',
+  embeds: {
+    newsletterPage: ``,
+    articleEnd: ``,
+  },
+};
+
+/**
+ * Clinical reviewers. Add one before any medical guide can go live.
+ * Example: { id: 'jdoe', name: 'Jane Doe', credential: 'MD', bio: '...', affiliations: '...' }
+ */
+export const reviewers: Array<{
+  id: string;
+  name: string;
+  credential: string;
+  bio: string;
+  affiliations: string;
+}> = [];
+
+/** Guide sections, following the site map in the launch research doc. */
+export const sections = {
+  'getting-care': {
+    title: 'Getting care',
+    door: 'I need a psychiatrist',
+    blurb: 'Your first appointment, what happens when you call a clinic, wait times and what to bring.',
+  },
+  'when-meds-dont-work': {
+    title: "When meds don't work",
+    door: "My meds aren't working",
+    blurb: 'What to do when antidepressants stop helping, and the next steps people ask about.',
+  },
+  tms: {
+    title: 'TMS',
+    door: "I'm curious about TMS",
+    blurb: 'What TMS is, what it feels like, how long it takes and what it costs.',
+  },
+  ketamine: {
+    title: 'Ketamine',
+    door: 'I want to understand ketamine',
+    blurb: 'IV ketamine for depression: what it is, what it is not, and the questions to ask.',
+  },
+  spravato: {
+    title: 'Spravato',
+    door: 'I want to understand Spravato',
+    blurb: 'Esketamine nasal spray: how treatment days work, safety rules and cost.',
+  },
+  insurance: {
+    title: 'Insurance',
+    door: 'I have insurance questions',
+    blurb: 'What your plan covers, prior authorization and what to do after a denial.',
+  },
+  compare: {
+    title: 'Compare options',
+    door: 'I want to compare options',
+    blurb: 'Side-by-side guides to treatments and ways of getting care.',
+  },
+} as const;
+
+export type SectionId = keyof typeof sections;
+export const sectionIds = Object.keys(sections) as SectionId[];
+
+export const crisis = {
+  line: 'If you are in crisis or thinking about suicide, call or text 988, or chat at 988lifeline.org. In an emergency, call 911.',
+};

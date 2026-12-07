@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import BeehiivEmbed from '../../components/BeehiivEmbed.astro';
+import { getGuides, guidesInSection } from '../../lib/guides';
+import { sections, sectionIds } from '../../site.config';
+
+const guides = await getGuides();
+const groups = sectionIds.map((id) => ({ id, ...sections[id], guides: guidesInSection(guides, id) })).filter((g) => g.guides.length);
+---
+<BaseLayout title="All guides" description="Every Doors to Therapy guide, grouped by where you are: getting care, when meds don't work, TMS, ketamine, Spravato and insurance.">
+  <div class="page">
+    <h1>All guides</h1>
+    <p class="lede">Plain-language answers to the questions people ask when they're looking for mental health care.</p>
+    {groups.length === 0 && (
+      <p>The first guides are on their way. Get them by email as soon as they're up.</p>
+    )}
+    {groups.map((g) => (
+      <section class="guide-group" id={g.id} aria-labelledby={`h-${g.id}`}>
+        <h2 id={`h-${g.id}`}><a href={`/${g.id}/`}>{g.title}</a></h2>
+        <div class="card-grid">{g.guides.map((guide) => <GuideCard guide={guide} showSection={false} />)}</div>
+      </section>
+    ))}
+    <BeehiivEmbed placement="articleEnd" />
+  </div>
+</BaseLayout>

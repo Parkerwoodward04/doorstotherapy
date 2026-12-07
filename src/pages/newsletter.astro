@@ -1,0 +1,13 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import BeehiivEmbed from '../components/BeehiivEmbed.astro';
+import { newsletter } from '../site.config';
+---
+<PageLayout title={`${newsletter.name} newsletter`} description={`Subscribe to ${newsletter.name}: new Doors to Therapy guides by email, plus honest notes on mental health and ambition.`}>
+  <p>
+    {newsletter.name} is a free email about the parts of mental health care nobody explains, and about doing hard things while
+    you take care of yourself. You'll get each new guide when it goes up.
+  </p>
+  <BeehiivEmbed placement="newsletterPage" heading="Subscribe" slot="after" />
+  {newsletter.publicUrl && <p>Want to read past issues first? <a href={newsletter.publicUrl} rel="noopener">See the archive</a>.</p>}
+</PageLayout>

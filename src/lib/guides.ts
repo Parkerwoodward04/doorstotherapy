@@ -1,0 +1,53 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { reviewers, type SectionId } from '../site.config';
+
+export type Guide = CollectionEntry<'guides'>;
+
+/** Drafts show in `npm run dev` and in `npm run build:drafts` (for review), never in a normal build. */
+export const showDrafts = import.meta.env.DEV || process.env.SHOW_DRAFTS === 'true';
+
+/** A guide can go live only if it is not a draft and, when medical, a listed clinician has reviewed it. */
+export function isLive(g: Guide): boolean {
+  if (g.data.draft) return false;
+  if (!g.data.medical) return true;
+  const r = g.data.review;
+  return r.status === 'reviewed' && !!r.date && reviewers.some((x) => x.id === r.reviewerId);
+}
+
+export async function getGuides(opts: { includeDrafts?: boolean } = {}): Promise<Guide[]> {
+  const include = opts.includeDrafts ?? showDrafts;
+  const all = await getCollection('guides', (g) => include || isLive(g));
+  return all.sort((a, b) => b.data.updated.valueOf() - a.data.updated.valueOf());
+}
+
+export function guideUrl(g: Guide): string {
+  return `/${g.data.section}/${g.id}/`;
+}
+
+export function guidesInSection(guides: Guide[], s: SectionId): Guide[] {
+  return guides.filter((g) => g.data.section === s);
+}
+
+export function reviewerFor(g: Guide) {
+  return reviewers.find((r) => r.id === g.data.review.reviewerId);
+}
+
+export function formatDate(d: Date): string {
+  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+}
+
+/**
+ * FTC check: every "Serenity" in a guide's text must say "(my employer)" right after it.
+ * Returns the offending snippets so the build can stop with a clear message.
+ */
+export function undisclosedSerenityMentions(body: string): string[] {
+  const out: string[] = [];
+  const re = /Serenity(?: Mental Health Centers)?(?!\s*\(my employer\))/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(body))) out.push(body.slice(Math.max(0, m.index - 30), m.index + 50).replace(/\s+/g, ' '));
+  return out;
+}
+
+export function mentionsSerenity(g: Guide): boolean {
+  return !!g.data.serenityCta || /Serenity/.test(g.body ?? '');
+}

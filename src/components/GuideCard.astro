@@ -1,0 +1,12 @@
+---
+import { guideUrl, isLive, type Guide } from '../lib/guides';
+import { sections, type SectionId } from '../site.config';
+interface Props { guide: Guide; showSection?: boolean }
+const { guide, showSection = true } = Astro.props;
+---
+<article class="card">
+  {showSection && <p class="card-kicker">{sections[guide.data.section as SectionId].title}</p>}
+  <h3><a href={guideUrl(guide)}>{guide.data.title}</a></h3>
+  <p>{guide.data.description}</p>
+  {!isLive(guide) && <p class="draft-tag">Draft, not on the live site</p>}
+</article>

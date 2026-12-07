@@ -1,0 +1,8 @@
+---
+// Goes right before the first Serenity mention in a guide (FTC: clear and close to the mention).
+import { author, serenity } from '../site.config';
+---
+<p class="employer-note">
+  <strong>Heads up:</strong> I work at {serenity.name} as a {author.role.replace(` at ${serenity.name}`, '')}.
+  This is my personal site, and Serenity doesn't own, pay for or review it.
+</p>

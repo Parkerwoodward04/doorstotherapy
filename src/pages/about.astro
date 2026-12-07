@@ -1,0 +1,38 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { site, author, serenity } from '../site.config';
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: { '@type': 'Person', name: author.name, jobTitle: 'Patient Care Team Lead', worksFor: { '@type': 'Organization', name: serenity.name }, url: new URL(author.url, site.url).href },
+}];
+---
+<PageLayout title="About" description={`Who writes ${site.name}, why it exists, and how I'm connected to ${serenity.name}.`} updated="2026-11-29" schema={schema}>
+  <p>
+    Hi, I'm {author.name}. I'm a Patient Care Team Lead at {serenity.name} (my employer), a psychiatry and TMS practice.
+    My team answers the calls and messages from people trying to start care, and from patients already in it.
+  </p>
+  <p>
+    Those calls taught me that most people don't need more science. They need someone to explain, in plain words,
+    what happens next: what a clinic will ask, what insurance wants to see, and what's left to try when a
+    medication stops working. {site.name} is where I write those answers down.
+  </p>
+  <h2>What I am, and what I'm not</h2>
+  <ul>
+    <li><strong>I'm not a clinician.</strong> I don't diagnose or treat anyone, and nothing here is medical advice.</li>
+    <li><strong>Medical guides are clinically reviewed.</strong> A licensed clinician checks them before they go live, and each one says who reviewed it and when. <a href="/medical-review/">How review works</a>.</li>
+    <li><strong>I never use details from real calls.</strong> Nothing here comes from any patient's information.</li>
+  </ul>
+  <h2>My employer</h2>
+  <p>
+    I work at {serenity.name}. This is my personal site: Serenity doesn't own it, pay for it or review it, and
+    nothing here is an official Serenity statement. When a guide mentions Serenity, it says "my employer" right there,
+    so you can weigh what I say. <a href="/disclosure/">Read the full disclosure</a>.
+  </p>
+  {site.contactEmail && (
+    <>
+      <h2>Contact</h2>
+      <p>Spot a mistake or have a question about the site? Email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. Please don't send health details by email.</p>
+    </>
+  )}
+</PageLayout>

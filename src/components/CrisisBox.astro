@@ -1,0 +1,13 @@
+---
+import { crisis } from '../site.config';
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<aside class:list={['crisis', { 'crisis--compact': compact }]} aria-label="Crisis help">
+  <p>
+    <strong>Need help now?</strong>
+    Call or text <a href="tel:988">988</a>, or chat at <a href="https://988lifeline.org/" rel="noopener">988lifeline.org</a>.
+    In an emergency, call <a href="tel:911">911</a>.
+  </p>
+  <span class="sr-only">{crisis.line}</span>
+</aside>

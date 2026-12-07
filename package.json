@@ -1,0 +1,19 @@
+{
+  "name": "doors-to-therapy",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "doorstotherapy.com: plain-language guides for people looking for mental health care.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:drafts": "SHOW_DRAFTS=true astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "5.18.2"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  }
+}

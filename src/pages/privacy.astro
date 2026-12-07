@@ -1,0 +1,29 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { site, newsletter } from '../site.config';
+---
+<PageLayout title="Privacy policy" description={`What ${site.name} collects (very little), how the newsletter works, and your choices.`} updated="2026-11-29">
+  <p>Short version: this site doesn't ask for your health information, runs no ads and uses no ad-tracking pixels.</p>
+  <h2>What this site collects</h2>
+  <ul>
+    <li><strong>Reading the site:</strong> the site is hosted on Cloudflare, which keeps standard technical logs (such as IP address and browser type) to run and protect the service.</li>
+    <li><strong>Analytics:</strong> none right now. If privacy-friendly, cookie-free analytics are added later, this page will be updated first.</li>
+    <li><strong>Health information:</strong> the site never asks for it. Please don't send health details through any form or email.</li>
+  </ul>
+  <h2>The newsletter</h2>
+  <p>
+    If you subscribe to {newsletter.name}, your email address is stored by Beehiiv, the newsletter service, which handles
+    the signup form and sends the emails. Beehiiv may record which form you used and whether emails are opened.
+    You can unsubscribe from any email, and you can ask for your address to be deleted.
+  </p>
+  <h2>What we never do</h2>
+  <ul>
+    <li>Sell or rent your information.</li>
+    <li>Share your email, or which pages you read, with advertisers or ad platforms.</li>
+    <li>Pass your information to any healthcare provider, including the author's employer.</li>
+  </ul>
+  <h2>Links to other sites</h2>
+  <p>Guides link to other websites, such as providers and insurers. Their own privacy policies apply once you leave this site.</p>
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top changes too.</p>
+</PageLayout>

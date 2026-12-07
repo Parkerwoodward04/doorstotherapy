@@ -1,0 +1,30 @@
+---
+import CrisisBox from './CrisisBox.astro';
+import { site, author, serenity } from '../site.config';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="footer-inner">
+    <CrisisBox compact />
+    <p class="footer-disclosure">
+      {site.name} is my personal site. I'm {author.name}, a {author.role.replace(serenity.name, `${serenity.name} (my employer)`)}.
+      Serenity doesn't own, pay for or review this site. <a href="/disclosure/">Full disclosure</a>.
+    </p>
+    <p class="footer-disclaimer">
+      Educational information, not medical advice. Talk with a licensed clinician about your own care.
+      <a href="/medical-disclaimer/">Medical disclaimer</a>.
+    </p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+        <li><a href="/medical-review/">Medical review</a></li>
+        <li><a href="/disclosure/">Disclosure</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/newsletter/">Newsletter</a></li>
+      </ul>
+    </nav>
+    <p class="footer-copy">&copy; {year} {site.name}</p>
+  </div>
+</footer>
