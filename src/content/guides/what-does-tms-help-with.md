@@ -116,4 +116,4 @@ Outside depression, coverage gets thin. Aetna lists OCD among the uses it consid
 - What does my insurance usually ask for before approving TMS for this?
 - If my use is off-label, what would I pay out of pocket?
 
-If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) shows which device each clinic uses and the conditions it lists.
+If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) shows which device each clinic uses and the conditions it lists, sorted by city.

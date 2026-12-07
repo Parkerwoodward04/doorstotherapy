@@ -40,6 +40,8 @@ faq:
     a: "Mayo Clinic notes that, unlike ECT, repetitive TMS doesn't cause memory loss and doesn't require anesthesia."
   - q: "How many TMS sessions will I need?"
     a: "A common schedule is five days a week for four to six weeks. For depression, that's often about 30 to 36 sessions."
+  - q: "How soon does TMS start working?"
+    a: "Cleveland Clinic says you might notice improvement within a couple of weeks. Mayo Clinic says relief may take a few weeks of treatment."
 related:
   - what-does-tms-help-with
   - does-insurance-cover-tms
@@ -67,11 +69,15 @@ That's also why you can usually work and drive between TMS sessions. Cleveland C
 
 ## What happens at the first TMS appointment?
 
-The first visit is longer. Mayo Clinic says it usually lasts about an hour.
+The first visit is longer. Mayo Clinic says it usually lasts about an hour. Here's the usual order, from the front desk to the drive home:
 
-The technician moves the coil around your head to find the spot that makes your fingers or hand twitch. Then they test stronger and weaker pulses to find how much energy your brain needs. This is often called mapping, or finding your motor threshold.
+1. **Check-in and screening.** You'll answer questions about your health, your medications and anything metal or electronic in or near your head. Cleveland Clinic says you can eat and drink normally beforehand.
+2. **Getting settled.** You take off metal items like hair clips and glasses, sit in a reclining chair and put in earplugs.
+3. **Mapping.** The technician moves the coil around your head to find the spot that makes your fingers or hand twitch. Then they test stronger and weaker pulses to find how much energy your brain needs. This is often called mapping, or finding your motor threshold.
+4. **Your first treatment.** Once your dose is set, many clinics give your first session the same day.
+5. **Heading home.** You're awake the whole time, with no anesthesia. Mayo Clinic says you don't need someone to drive you home, but you may prefer a ride after the first session.
 
-The twitch can feel strange. It's expected, and it's how the team sets the right dose for you.
+The twitch during mapping can feel strange. It's expected, and it's how the team sets the right dose for you.
 
 ## How long does a TMS session take?
 
@@ -112,6 +118,18 @@ Things worth asking your TMS team:
 - Can you adjust the coil position or the strength?
 - Is it OK for me to take an over-the-counter pain reliever before sessions? (Ask your own doctor too.)
 - What usually helps people in the first week?
+
+## Can I stop or pause a TMS session?
+
+Yes. You're awake and sitting up the whole time, and a technician stays with you. If a pulse train feels like too much, say so. Mayo Clinic notes that your provider can adjust the level of stimulation to reduce discomfort, and the team can also move the coil.
+
+You can also decide to stop treatment altogether. If you're thinking about it, talk with the psychiatrist who ordered it first, because they can tell you whether a change in strength or schedule might help.
+
+## When will I start to feel better?
+
+Not on day one, and that's normal. Cleveland Clinic says you might notice improvement within a couple of weeks. Mayo Clinic says symptom relief may take a few weeks of treatment.
+
+Some people notice small things first, like sleeping a little better or having more energy, before their mood lifts. Your TMS team usually checks how you're doing with a short questionnaire during the course. If you're a few weeks in and nothing has changed, ask them what they're seeing.
 
 ## Questions to ask a TMS clinic before you start
 

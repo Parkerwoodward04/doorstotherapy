@@ -29,6 +29,9 @@ sources:
     verified: true
   - title: "Sun et al., Low availability, long wait times, and high geographic disparity of psychiatric outpatient care in the US (2023)"
     url: "https://pubmed.ncbi.nlm.nih.gov/37290263/"
+  - title: "Headspace: How will my psychiatrist manage my medication?"
+    url: "https://help.headspace.com/hc/en-us/articles/19793571523867-How-will-my-psychiatrist-manage-my-medication"
+    verified: false
 shortAnswer:
   - "The booking call is short and practical: your details, your insurance, a short reason for the visit and times that work."
   - "The first visit is mostly a conversation about what's going on, your health and anything you've tried before."
@@ -39,7 +42,7 @@ faq:
   - q: "Do I need the right words when I call?"
     a: "No. \"I haven't felt like myself for a while\" is a perfectly good place to start. The person on the phone isn't diagnosing you."
   - q: "Are follow-up visits as long as the first one?"
-    a: "Usually not. Follow-ups are often shorter than the first visit."
+    a: "Usually not. Follow-ups, often called medication management visits, are shorter. How often you meet depends on your plan, often every few weeks at first and less often once things are steady."
 related:
   - therapy-vs-psychiatry-vs-tms
   - antidepressants-not-working
@@ -58,8 +61,12 @@ The booking call is usually short and mostly practical. Expect questions like th
 - A short reason for the visit, in your own words
 - Whether you'd like to be seen in person or by video, if the clinic offers both
 - What days and times work for you
+- Whether you've seen a psychiatrist before, and what medications you take now
+- Whether you're interested in something specific, like medication help, TMS or IV ketamine, or just want an evaluation
 
 You don't need the right words. "I haven't felt like myself for a while" is a perfectly good place to start. The person on the phone isn't diagnosing you. Their job is to get you to the right appointment.
+
+It helps to have a few things nearby when you call: your insurance card, a list of current medications and a couple of days and times that work. If the first available date is weeks away, ask to go on the cancellation list and whether a video visit would be sooner.
 
 Every clinic runs this a little differently, so it's fine to ask the scheduler what the first visit will cost with your insurance and how long it will take.
 
@@ -112,6 +119,8 @@ NAMI suggests questions like these:
 
 ## What happens after the first visit?
 
-You'll usually leave with a plan: a follow-up appointment, maybe a referral for therapy, and any next steps the psychiatrist suggested. Follow-ups are often shorter than the first visit.
+You'll usually leave with a plan: a follow-up appointment, maybe a referral for therapy, and any next steps the psychiatrist suggested.
+
+If you start a medication, the follow-ups become what's often called medication management. These visits are shorter than the first one. The psychiatrist asks how the medication is working, what side effects you've noticed and how you're sleeping and feeling, then decides whether to keep the dose, change it or try something else. How often you meet depends on the plan. Early on it's often every few weeks, and once things are steady it can be every one to two months. If something feels off between visits, call. You don't have to wait for the next appointment.
 
 If you're in crisis or thinking about suicide, don't wait for an appointment. Call or text 988, or call 911 in an emergency.

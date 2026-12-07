@@ -25,6 +25,9 @@ sources:
     url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=36469"
   - title: "988 Suicide & Crisis Lifeline"
     url: "https://988lifeline.org/"
+  - title: "University of Utah Health (Huntsman Mental Health Institute): Ketamine infusion"
+    url: "https://healthcare.utah.edu/hmhi/treatments/ketamine-infusion"
+    verified: false
 shortAnswer:
   - "Don't stop your medication on your own. Talk with whoever prescribed it first."
   - "A medication that isn't working usually means it's time for a new plan: a dose change, a switch, an add-on or therapy."
@@ -39,6 +42,7 @@ faq:
 related:
   - what-does-tms-help-with
   - does-insurance-cover-tms
+  - first-psychiatrist-appointment
 ---
 
 
@@ -86,8 +90,8 @@ None of these is a failure. Finding the right fit often takes more than one try.
 
 When depression hasn't improved after trying at least two antidepressants at a good dose for long enough, clinicians often call it **treatment-resistant depression**. That name sounds scary, but it mostly opens the door to more options:
 
-- **TMS (transcranial magnetic stimulation):** a non-medication treatment ([what TMS helps with](/tms/what-does-tms-help-with/)) that uses magnetic pulses, done in a clinic while you're awake. The FDA has cleared several TMS devices for depression; who qualifies depends on the device and your insurance.
-- **IV ketamine:** not FDA-approved for depression. Some clinics offer it off-label, so it's worth asking about the evidence, safety and cost.
+- **TMS (transcranial magnetic stimulation):** a non-medication treatment ([what TMS helps with](/tms/what-does-tms-help-with/)) that uses magnetic pulses, done in a clinic while you're awake. The FDA has cleared several TMS devices for depression; who qualifies depends on the device and your insurance. Sessions are usually five days a week for several weeks, and you can drive yourself between them.
+- **IV ketamine:** a low dose of ketamine given through an IV in a clinic, usually as a short series of infusions, with staff monitoring you during and after. It isn't FDA-approved for depression, so clinics offer it off-label. You'll need a ride home, and insurance often doesn't cover it, so ask about the evidence, safety and full cost.
 - **ECT (electroconvulsive therapy):** one of the longest-studied treatments for severe depression, done under anesthesia.
 
 Each has its own benefits, risks, time commitment and insurance rules. A psychiatrist can help you weigh them for your situation. The [therapy vs. psychiatry vs. TMS guide](/compare/therapy-vs-psychiatry-vs-tms/) lays out how they fit together.
