@@ -50,6 +50,20 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8832221"
   - title: "Meta-analysis of rTMS for ADHD, Brain and Behavior (2025)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11743978/"
+shortAnswer:
+  - "TMS is FDA-cleared for major depression, including depression with anxiety and, as an add-on to medication, in teens 15 to 21."
+  - "Certain devices are also cleared for OCD and quitting smoking, and a separate handheld device for migraine."
+  - "PTSD, generalized anxiety and ADHD have early research but no FDA clearance. Outside adult depression, insurance coverage depends on your plan and is often thin."
+faq:
+  - q: "Is TMS FDA-approved?"
+    a: "TMS machines are medical devices, so the FDA clears them rather than approving them like a drug. Each clearance covers a specific device, used a specific way, for a specific condition."
+  - q: "What does off-label TMS mean?"
+    a: "Using a cleared device for a use it wasn't cleared for. If a clinic suggests it, ask what the research says, how many people they've treated for your condition and what you'd pay if insurance says no."
+  - q: "Does TMS work for anxiety?"
+    a: "TMS is cleared for depression with anxiety. For generalized anxiety on its own, a 2021 review found only six small studies, and its authors said that isn't enough to change practice."
+related:
+  - does-tms-hurt
+  - does-insurance-cover-tms
 ---
 
 Once someone hears that TMS might be an option, the next question is almost always some version of "Wait, what does TMS treat? Would it work for what I have?"
@@ -68,7 +82,7 @@ FDA-cleared also isn't a promise that it will work for you. It means the device 
 
 **Depression with anxiety.** BrainsWay says Deep TMS has been cleared for anxious depression since 2021, and other device makers have similar clearances.
 
-**Faster schedules for hard-to-treat depression.** An accelerated protocol called SAINT, with several sessions a day over five days, was cleared in 2022. Its main trial was small: 29 patients, and it was stopped early. Ask your clinic which schedule it uses and why.
+**Faster schedules for [hard-to-treat depression](/when-meds-dont-work/antidepressants-not-working/).** An accelerated protocol called SAINT, with several sessions a day over five days, was cleared in 2022. Its main trial was small: 29 patients, and it was stopped early. Ask your clinic which schedule it uses and why.
 
 **Depression in teens 15 to 21.** Some devices are now cleared for this age group as an add-on to an antidepressant. NeuroStar was first in 2024, and others have followed.
 
@@ -97,6 +111,7 @@ Outside depression, coverage gets thin. Aetna lists OCD among the uses it consid
 ## Questions to ask a TMS clinic
 
 - Which device do you use, and is it FDA-cleared for my condition?
+- What will the sessions feel like? (The guide to [whether TMS hurts](/tms/does-tms-hurt/) covers this.)
 - Is the schedule you'd use for me the standard one or an accelerated one?
 - What does my insurance usually ask for before approving TMS for this?
 - If my use is off-label, what would I pay out of pocket?

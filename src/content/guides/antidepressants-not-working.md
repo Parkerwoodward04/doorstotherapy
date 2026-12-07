@@ -25,6 +25,20 @@ sources:
     url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=36469"
   - title: "988 Suicide & Crisis Lifeline"
     url: "https://988lifeline.org/"
+shortAnswer:
+  - "Don't stop your medication on your own. Talk with whoever prescribed it first."
+  - "A medication that isn't working usually means it's time for a new plan: a dose change, a switch, an add-on or therapy."
+  - "If two or more antidepressants haven't helped, ask a psychiatrist about options like TMS, Spravato or ECT."
+faq:
+  - q: "How long should I give an antidepressant before deciding it isn't working?"
+    a: "Many antidepressants take several weeks to reach their full effect. Ask your prescriber whether yours has had a fair trial at the right dose before you change anything."
+  - q: "Can my primary care doctor handle this, or do I need a psychiatrist?"
+    a: "Primary care is often a fine place to start. If you've tried two or more antidepressants without relief, it's reasonable to ask for a referral to a psychiatrist."
+  - q: "What is treatment-resistant depression?"
+    a: "It's the name clinicians often use when depression hasn't improved after at least two antidepressants at a good dose for long enough. It mostly opens the door to more options, not fewer."
+related:
+  - what-does-tms-help-with
+  - does-insurance-cover-tms
 ---
 
 
@@ -40,7 +54,7 @@ If you're having thoughts of suicide or feel unsafe, don't wait for an appointme
 
 ## Step 1: Write down your medication history
 
-Before your next appointment, make a simple list of every medication you've taken for depression or anxiety. It helps your clinician see the full picture, and many insurers ask for exactly this information before they'll approve newer treatments like TMS.
+Before your next appointment, make a simple list of every medication you've taken for depression or anxiety. It helps your clinician see the full picture, and many insurers ask for exactly this information before they'll approve newer treatments like TMS. (Here's [how insurance coverage for TMS works](/insurance/does-insurance-cover-tms/).)
 
 | Medication | Highest dose | Started | Stopped | What happened |
 | --- | --- | --- | --- | --- |
@@ -72,12 +86,12 @@ None of these is a failure. Finding the right fit often takes more than one try.
 
 When depression hasn't improved after trying at least two antidepressants at a good dose for long enough, clinicians often call it **treatment-resistant depression**. That name sounds scary, but it mostly opens the door to more options:
 
-- **TMS (transcranial magnetic stimulation):** a non-medication treatment that uses magnetic pulses, done in a clinic while you're awake. The FDA has cleared several TMS devices for depression; who qualifies depends on the device and your insurance.
+- **TMS (transcranial magnetic stimulation):** a non-medication treatment ([what TMS helps with](/tms/what-does-tms-help-with/)) that uses magnetic pulses, done in a clinic while you're awake. The FDA has cleared several TMS devices for depression; who qualifies depends on the device and your insurance.
 - **Spravato (esketamine):** a nasal spray that's FDA-approved for treatment-resistant depression. It's given only at certified treatment centers, and you're monitored for at least two hours afterward, so you'll need a ride home.
 - **IV ketamine:** not FDA-approved for depression. Some clinics offer it off-label, so it's worth asking about the evidence, safety and cost.
 - **ECT (electroconvulsive therapy):** one of the longest-studied treatments for severe depression, done under anesthesia.
 
-Each has its own benefits, risks, time commitment and insurance rules. A psychiatrist can help you weigh them for your situation.
+Each has its own benefits, risks, time commitment and insurance rules. A psychiatrist can help you weigh them for your situation. The [therapy vs. psychiatry vs. TMS guide](/compare/therapy-vs-psychiatry-vs-tms/) lays out how they fit together.
 
 ## Step 5: Questions to ask at your next appointment
 
@@ -89,6 +103,6 @@ Each has its own benefits, risks, time commitment and insurance rules. A psychia
 
 ## When to see a psychiatrist
 
-Many antidepressants are prescribed by primary care doctors, and that's often a fine place to start. If you've tried two or more without relief, it's reasonable to ask for a referral to a psychiatrist. Psychiatrists focus on mental health medications every day and can offer options that primary care may not.
+Many antidepressants are prescribed by primary care doctors, and that's often a fine place to start. If you've tried two or more without relief, it's reasonable to ask for a referral to a psychiatrist. Here's [what happens at a first psychiatrist appointment](/getting-care/first-psychiatrist-appointment/). Psychiatrists focus on mental health medications every day and can offer options that primary care may not.
 
 Wait times for psychiatry can be long, so it can help to call a few places, ask whether they're taking new patients, and ask whether they offer telehealth visits.

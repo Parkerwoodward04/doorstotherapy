@@ -5,6 +5,7 @@ import CrisisBox from '../../../components/CrisisBox.astro';
 import Photo from '../../../components/Photo.astro';
 import EmployerNote from '../../../components/EmployerNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
+import AtAGlance from '../../../components/AtAGlance.astro';
 import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
 import { site } from '../../../site.config';
 
@@ -21,12 +22,17 @@ const url = new URL('/find-care/phoenix/spravato/', site.url).href;
     <p class="lede">
       {clinics.length} clinic locations that list Spravato (esketamine nasal spray) on their own websites. Last checked {formatCheck(latestCheck(clinics))}.
     </p>
-    <Photo image="phoenix" ratio={3.2} maxWidth={760} eager class="photo banner-photo narrow" />
-    <CrisisBox />
+    <AtAGlance clinics={clinics} focus="spravato" />
+    <CrisisBox compact />
     <EmployerNote />
+    <p class="small jump-line">Each listing shows what the clinic's own website says. They haven't been checked against the official Spravato locator yet, so confirm certification when you call.</p>
+    <p class="small jump-line">New to this? <a href="#before-you-call">Questions to ask before you call</a> are below the list.</p>
 
+    <ClinicList clinics={clinics} focus="spravato" campaign="directory-phoenix-spravato" />
+
+    <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />
     <div class="prose">
-      <h2>What to know before you call</h2>
+      <h2 id="before-you-call">What to know before you call</h2>
       <p>
         Spravato is FDA-approved for treatment-resistant depression. It can only be given in a certified treatment setting,
         and you stay at the clinic to be monitored for at least two hours after each dose, so you'll need a ride home.
@@ -44,8 +50,6 @@ const url = new URL('/find-care/phoenix/spravato/', site.url).href;
         <li>How long will I be there on treatment days?</li>
       </ul>
     </div>
-
-    <ClinicList clinics={clinics} focus="spravato" campaign="directory-phoenix-spravato" />
 
     <p class="small directory-foot">
       Listings show what each clinic says on its own website, checked on the date shown. Call the clinic to confirm before you go.

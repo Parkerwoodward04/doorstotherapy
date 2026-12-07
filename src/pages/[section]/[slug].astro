@@ -8,6 +8,10 @@ import Photo from '../../components/Photo.astro';
 import { imageUrl } from '../../data/images';
 import SerenityCTA from '../../components/SerenityCTA.astro';
 import BeehiivEmbed from '../../components/BeehiivEmbed.astro';
+import ShortAnswer from '../../components/ShortAnswer.astro';
+import GuideFaq from '../../components/GuideFaq.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import NextStep from '../../components/NextStep.astro';
 import { getGuides, guideUrl, isLive, reviewerFor, formatDate, mentionsSerenity, undisclosedSerenityMentions, type Guide } from '../../lib/guides';
 import { site, author, sections, type SectionId } from '../../site.config';
 
@@ -17,6 +21,12 @@ export async function getStaticPaths() {
 }
 
 const { guide } = Astro.props as { guide: Guide };
+const allGuides = await getGuides();
+// "Read next": the guides named in `related`, topped up from the same section, then the newest.
+const others = allGuides.filter((g) => g.id !== guide.id);
+const named = guide.data.related.map((id) => others.find((g) => g.id === id)).filter((g): g is Guide => !!g);
+const sameSection = others.filter((g) => g.data.section === guide.data.section && !named.includes(g));
+const related = [...named, ...sameSection, ...others.filter((g) => !named.includes(g) && !sameSection.includes(g))].slice(0, 2);
 const d = guide.data;
 const live = isLive(guide);
 const section = sections[d.section as SectionId];
@@ -98,8 +108,9 @@ const schema: object[] = [
         </p>
       )}
     </header>
+    {d.shortAnswer.length > 0 && <ShortAnswer points={d.shortAnswer} section={d.section} />}
+    <CrisisBox compact />
     {d.image && <Photo image={d.image} ratio={2.2} maxWidth={760} eager class="photo guide-photo" />}
-    <CrisisBox />
     {mentionsSerenity(guide) && <EmployerNote />}
     {toc.length > 2 && (
       <nav class="toc" aria-label="On this page">
@@ -110,7 +121,17 @@ const schema: object[] = [
     <div class="prose">
       <Content />
     </div>
+    {d.faq.length > 0 && <GuideFaq items={d.faq} />}
     {d.serenityCta && <SerenityCTA service={d.serenityCta} campaign={guide.id} />}
+    <NextStep guides={related} />
+    <AuthorBox
+      published={d.published}
+      updated={d.updated}
+      medical={d.medical}
+      reviewer={reviewer}
+      reviewDate={d.review.date}
+      reviewed={live && d.review.status === 'reviewed'}
+    />
     <p class="disclaimer-line">
       This guide is general information, not medical advice. Results vary from person to person.
       Talk with a licensed clinician about your own care. <a href="/medical-disclaimer/">Medical disclaimer</a>.

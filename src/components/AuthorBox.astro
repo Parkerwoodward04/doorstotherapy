@@ -1,0 +1,38 @@
+---
+/**
+ * Who wrote the guide and how it was checked. Shows author.photo when set (a real photo of Parker only,
+ * never a stock face), otherwise his initial. The reviewer line names a clinician only after a real review.
+ */
+import { author } from '../site.config';
+import { formatDate } from '../lib/guides';
+
+interface Props {
+  published?: Date;
+  updated: Date;
+  medical: boolean;
+  reviewer?: { name: string; credential: string };
+  reviewDate?: Date;
+  reviewed: boolean;
+}
+const { published, updated, medical, reviewer, reviewDate, reviewed } = Astro.props;
+const role = author.role.replace(/ at .*$/, '');
+---
+<aside class="author-box" aria-labelledby="author-h">
+  {author.photo ? (
+    <img class="author-photo" src={author.photo} alt={`Photo of ${author.name}`} width="72" height="72" loading="lazy" decoding="async" />
+  ) : (
+    <span class="author-photo author-initial" aria-hidden="true">{author.name.charAt(0)}</span>
+  )}
+  <div>
+    <p id="author-h" class="author-name">Written by <a href={author.url}>{author.name}</a>, {role}</p>
+    <p class="small">{author.bio}</p>
+    <p class="small author-history">
+      {published && <>First published <time datetime={published.toISOString()}>{formatDate(published)}</time>. </>}
+      Last updated <time datetime={updated.toISOString()}>{formatDate(updated)}</time>.
+      {medical && (reviewed && reviewer && reviewDate
+        ? <> Medically reviewed by <a href="/medical-review/">{reviewer.name}, {reviewer.credential}</a> on <time datetime={reviewDate.toISOString()}>{formatDate(reviewDate)}</time>.</>
+        : <> Medical review: pending. A clinician checks every medical guide before it goes live.</>)}
+    </p>
+    <p class="small"><a href="/about/">About me</a> · <a href="/disclosure/">Disclosure</a> · <a href="/editorial-policy/">How guides are written and checked</a></p>
+  </div>
+</aside>

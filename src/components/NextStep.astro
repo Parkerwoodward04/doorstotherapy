@@ -1,0 +1,15 @@
+---
+/** "Read next" block at the end of a guide: related guides plus the directory. */
+import GuideCard from './GuideCard.astro';
+import type { Guide } from '../lib/guides';
+interface Props { guides: Guide[] }
+const { guides } = Astro.props;
+---
+<section class="next-step" aria-labelledby="next-h">
+  <h2 id="next-h">Read next</h2>
+  {guides.length > 0 && <div class="card-grid">{guides.map((g) => <GuideCard guide={g} />)}</div>}
+  <p class="next-directory">
+    <strong>Ready to look for care?</strong> The <a href="/find-care/phoenix/">Phoenix-area clinic directory</a> lists
+    TMS clinics and Spravato centers, each checked against two sources.
+  </p>
+</section>

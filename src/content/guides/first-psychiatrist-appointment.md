@@ -29,6 +29,20 @@ sources:
     verified: true
   - title: "Sun et al., Low availability, long wait times, and high geographic disparity of psychiatric outpatient care in the US (2023)"
     url: "https://pubmed.ncbi.nlm.nih.gov/37290263/"
+shortAnswer:
+  - "The booking call is short and practical: your details, your insurance, a short reason for the visit and times that work."
+  - "The first visit is mostly a conversation about what's going on, your health and anything you've tried before."
+  - "Nobody can make you start a medication. You can ask questions, take time to think or try something else first."
+faq:
+  - q: "How long is the wait for a first psychiatrist appointment?"
+    a: "It varies a lot. In a 2022 study of 948 psychiatrists in five states, the median wait was 67 days in person and 43 days by video. Ask for a cancellation list and call a few places the same day."
+  - q: "Do I need the right words when I call?"
+    a: "No. \"I haven't felt like myself for a while\" is a perfectly good place to start. The person on the phone isn't diagnosing you."
+  - q: "Are follow-up visits as long as the first one?"
+    a: "Usually not. Follow-ups are often shorter than the first visit."
+related:
+  - therapy-vs-psychiatry-vs-tms
+  - antidepressants-not-working
 ---
 
 Booking a first psychiatrist appointment can feel like a big step, and a lot of people put it off because they don't know what will happen. I lead a team that answers those calls, and the nerves usually sound the same: "What will they ask me? Do I have to take medication? What if I say the wrong thing?"
@@ -57,7 +71,7 @@ If the first place you call is booked out, ask to be put on a cancellation list,
 
 ## What happens at the first appointment?
 
-The first visit is usually called a psychiatric evaluation. It's mostly a conversation. A psychiatrist is a medical doctor, which means they can diagnose conditions and prescribe medication. Expect to talk about:
+The first visit is usually called a psychiatric evaluation. It's mostly a conversation. A psychiatrist is a medical doctor, which means they can diagnose conditions and prescribe medication. (Not sure you need one? See [therapy vs. psychiatry vs. TMS](/compare/therapy-vs-psychiatry-vs-tms/).) Expect to talk about:
 
 - What's going on now, and how long it's been happening
 - How it affects your sleep, appetite, energy, work and relationships
@@ -81,7 +95,7 @@ NAMI suggests gathering your medical history, your past diagnoses, symptoms and 
 
 - Your insurance card and a photo ID
 - A list of every medication you take now, with doses
-- A list of mental health medications you've tried before, with roughly how long and why you stopped
+- A list of mental health medications you've tried before, with roughly how long and why you stopped ([here's a simple table to fill in](/when-meds-dont-work/antidepressants-not-working/))
 - A few notes on what you've been feeling and what you want to get out of care
 - Your questions, written down so you don't forget them in the moment
 

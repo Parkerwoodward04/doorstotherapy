@@ -1,0 +1,14 @@
+---
+/** Follow-up questions, shown as plain text (not a click-to-open list) so every answer is visible. */
+interface Props { items: { q: string; a: string }[] }
+const { items } = Astro.props;
+---
+<section class="faq" aria-labelledby="faq-h">
+  <h2 id="faq-h">Other questions people ask</h2>
+  {items.map((i) => (
+    <div class="faq-item">
+      <h3>{i.q}</h3>
+      <p>{i.a}</p>
+    </div>
+  ))}
+</section>

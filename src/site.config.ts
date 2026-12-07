@@ -31,6 +31,12 @@ export const author = {
   role: 'Patient Care Team Lead at Serenity Mental Health Centers',
   isClinician: false,
   url: '/about/',
+  // Shown in the author box at the end of each guide. Keep it free of Serenity's name:
+  // the disclosure appears wherever Serenity itself is mentioned.
+  bio: "I lead a team that answers the phone for people trying to start psychiatric care. I write down the questions I hear most and answer them in plain words. I'm not a clinician, so medical guides are checked by one before they go live.",
+  // A real photo of Parker only (never a stock face). Put the file in public/ and set e.g. '/parker.jpg'.
+  // While empty, the author box shows his initial.
+  photo: '',
 };
 
 /**

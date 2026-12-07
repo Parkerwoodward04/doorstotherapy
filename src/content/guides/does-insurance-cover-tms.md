@@ -29,9 +29,23 @@ sources:
     verified: true
   - title: "UCSF Department of Psychiatry: TMS insurance checklist"
     url: "https://psych.ucsf.edu/sites/psych.ucsf.edu/files/TMS%20insurance%20checklist.pdf"
+shortAnswer:
+  - "Most major plans and Medicare cover TMS for adults with major depression once you meet their rules."
+  - "Those rules usually include antidepressants that didn't work, a psychiatrist's diagnosis and approval before you start, called prior authorization."
+  - "For OCD, anxiety or PTSD, coverage is much less common, so ask your plan but plan for a no."
+faq:
+  - q: "How many TMS sessions does insurance usually cover?"
+    a: "It depends on the plan. Aetna, for example, covers up to 30 sessions plus 6 tapering sessions and reviews anything beyond 36."
+  - q: "Who sends the prior authorization request?"
+    a: "The clinic usually sends it for you, with your diagnosis, your medication history and notes from your psychiatrist."
+  - q: "What should I do if my plan says no to TMS?"
+    a: "Ask why, in writing, and ask about an appeal. Missing paperwork, like a medication trial that wasn't written down, is a common reason. Your psychiatrist's office can tell you what's missing."
+related:
+  - what-does-tms-help-with
+  - antidepressants-not-working
 ---
 
-When people ask me about TMS, the very next question is usually about money: "Does insurance cover TMS?" It's the right question to ask early. A full course is often 30 to 36 sessions, and nobody wants to find out about the bill halfway through.
+When people ask me about TMS, the very next question is usually about money: "Does insurance cover TMS?" It's the right question to ask early. A full course is often [30 to 36 sessions](/tms/does-tms-hurt/), and nobody wants to find out about the bill halfway through.
 
 Here's the short answer. Most major plans and Medicare do cover TMS for adults with major depression, but only after you've met their rules. Those rules almost always include antidepressants that didn't work, a diagnosis from a psychiatrist, and an approval before you start, called prior authorization. For other conditions, coverage is much less common.
 
@@ -65,7 +79,7 @@ Insurance approves TMS on paperwork, so your paperwork has to tell the whole sto
 
 ## How do I get my medication history ready?
 
-Your medication list is the most valuable piece of paper in a TMS approval. Plans want to see names, doses, how long you took each one, and why you stopped.
+Your medication list is the most valuable piece of paper in a TMS approval. (If your antidepressants aren't helping, start with [what to do next](/when-meds-dont-work/antidepressants-not-working/).) Plans want to see names, doses, how long you took each one, and why you stopped.
 
 Make a simple table before your first appointment:
 

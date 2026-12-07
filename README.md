@@ -115,11 +115,20 @@ review:
   reviewerId: jdoe      # must match a reviewer in site.config.ts
   date: 2026-12-09
 serenityCta: TMS        # optional; shows the Serenity box with "my employer"
+shortAnswer:            # 2 to 4 bullets in "The short answer" box at the top (clinician reviews these too)
+  - "For most people TMS feels uncomfortable more than painful."
+faq:                    # optional follow-up questions, shown as plain text near the end
+  - q: "Can I drive myself home after TMS?"
+    a: "Usually, yes..."
+related:                # optional: 2 guide file names (without .md) for the "Read next" block
+  - what-does-tms-help-with
 sources:
   - title: "Source name"
     url: "https://..."
     verified: true
 ```
+
+Every guide also gets a "Read next" block and an author box automatically. The author box shows `author.photo` from `site.config.ts` once you add a real photo of yourself to `public/` (it shows your initial until then).
 
 A guide goes live only when **both** are true: `draft: false`, and (for medical guides) `review.status: reviewed` with a listed reviewer and a date.
 The "Medically reviewed by" line, the noindex tag and the sitemap all follow these settings automatically.

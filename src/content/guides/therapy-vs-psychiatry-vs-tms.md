@@ -31,6 +31,20 @@ sources:
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
     verified: true
+shortAnswer:
+  - "Talk therapy helps you work on patterns, stress and relationships, usually in regular conversations."
+  - "A psychiatrist is a medical doctor who can diagnose and prescribe. See one when symptoms get in the way of daily life or medication hasn't helped."
+  - "TMS usually comes after medications haven't worked, and a psychiatrist orders it."
+faq:
+  - q: "Can I see a therapist and a psychiatrist at the same time?"
+    a: "Yes, and many people do. NIMH notes that therapy can be used alongside medication, and that it can help with specific issues even when medication relieves symptoms."
+  - q: "Can a therapist prescribe medication?"
+    a: "No. Psychologists and counselors don't prescribe. Psychiatrists and psychiatric nurse practitioners do."
+  - q: "Is TMS ever the first step?"
+    a: "Rarely. It usually comes up after antidepressants haven't helped, and insurance plans like Aetna and Medicare ask for medication trials before they cover it."
+related:
+  - first-psychiatrist-appointment
+  - what-does-tms-help-with
 ---
 
 Most pages that compare therapy, psychiatry and TMS are written by a clinic that sells one of them. I'll be upfront too: I work at Serenity Mental Health Centers (my employer), which offers psychiatry and TMS. So read this knowing I'm not neutral, and check what I say against the sources at the bottom.
@@ -43,7 +57,7 @@ The question I hear most is simple: "Which one do I actually need?" Here's how t
 
 **Psychiatry** is care from a psychiatrist, a medical doctor who can diagnose mental health conditions and prescribe medication and other medical treatments. Psychiatric nurse practitioners also prescribe. Psychologists and counselors don't prescribe.
 
-**TMS (transcranial magnetic stimulation)** is a medical treatment that uses magnetic pulses on the head, done in a clinic, usually five days a week for four to six weeks. It's ordered by a psychiatrist. It's mostly used for depression that hasn't improved with medication.
+**TMS (transcranial magnetic stimulation)** is a medical treatment that uses magnetic pulses on the head, done in a clinic, usually five days a week for four to six weeks. It's ordered by a psychiatrist. It's mostly used for depression that hasn't improved with medication. Here's [what TMS is FDA-cleared to treat](/tms/what-does-tms-help-with/).
 
 | | Talk therapy | Psychiatry | TMS |
 | --- | --- | --- | --- |
@@ -72,7 +86,7 @@ Cleveland Clinic points out that your primary care provider is often a good firs
 
 ## When is TMS an option?
 
-TMS usually comes up after medications haven't worked. Insurance policies reflect that. Medicare in Arizona and much of the West, for example, asks for severe depression, medications that didn't work or couldn't be tolerated, and a trial of talk therapy before it covers TMS. Aetna asks for several medication trials too.
+TMS usually comes up after medications haven't worked. Insurance policies reflect that (more in the [TMS insurance guide](/insurance/does-insurance-cover-tms/)). Medicare in Arizona and much of the West, for example, asks for severe depression, medications that didn't work or couldn't be tolerated, and a trial of talk therapy before it covers TMS. Aetna asks for several medication trials too.
 
 So TMS is rarely the first door. If you've tried two or more antidepressants and still don't feel like yourself, it's worth asking a psychiatrist whether you'd be a candidate.
 
@@ -80,7 +94,7 @@ So TMS is rarely the first door. If you've tried two or more antidepressants and
 
 - **If you're not sure what's going on:** start with your primary care doctor or a psychiatric evaluation.
 - **If you mostly want someone to talk things through with:** start with a therapist.
-- **If medication hasn't helped:** see a psychiatrist and ask about next steps, including TMS.
+- **If medication hasn't helped:** see a psychiatrist and ask about next steps, including TMS. Start with [what to do when antidepressants stop working](/when-meds-dont-work/antidepressants-not-working/).
 - **If you're in crisis:** call or text 988, or call 911 in an emergency.
 
 You don't have to pick the perfect door. You have to pick one, and a good provider will point you to the next.

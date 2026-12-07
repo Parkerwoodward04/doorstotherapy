@@ -5,6 +5,7 @@ import CrisisBox from '../../../components/CrisisBox.astro';
 import Photo from '../../../components/Photo.astro';
 import EmployerNote from '../../../components/EmployerNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
+import AtAGlance from '../../../components/AtAGlance.astro';
 import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
 import { site } from '../../../site.config';
 
@@ -23,12 +24,16 @@ const orgs = new Set(clinics.map((c) => c.organization)).size;
       {clinics.length} locations from {orgs} practices that list TMS (transcranial magnetic stimulation) for depression and other conditions.
       Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}.
     </p>
-    <Photo image="phoenix" ratio={3.2} maxWidth={760} eager class="photo banner-photo narrow" />
-    <CrisisBox />
+    <AtAGlance clinics={clinics} focus="tms" />
+    <CrisisBox compact />
     <EmployerNote />
+    <p class="small jump-line">New to this? <a href="#before-you-call">Questions to ask before you call</a> are below the list.</p>
 
+    <ClinicList clinics={clinics} focus="tms" campaign="directory-phoenix-tms" />
+
+    <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />
     <div class="prose">
-      <h2>Before you call a TMS clinic</h2>
+      <h2 id="before-you-call">Before you call a TMS clinic</h2>
       <p>
         Most insurance plans cover TMS for depression only after you've tried antidepressants that didn't work, and only
         with prior approval. Have your medication history handy when you call. These questions help you compare clinics:
@@ -44,8 +49,6 @@ const orgs = new Set(clinics.map((c) => c.organization)).size;
         and <a href="/insurance/does-insurance-cover-tms/">how insurance coverage works</a>.
       </p>
     </div>
-
-    <ClinicList clinics={clinics} focus="tms" campaign="directory-phoenix-tms" />
 
     <p class="small directory-foot">
       Listings show what each clinic says on its own website, checked on the date shown. Call the clinic to confirm before you go.

@@ -91,6 +91,43 @@ export function mentionsMedicare(c: Clinic): boolean {
   return /medicare/i.test(c.insuranceNote ?? '');
 }
 
+/**
+ * Insurers the clinic itself names on its website (from insuranceNote), for the insurance filter.
+ * Words after "except" or "does not accept" are dropped so a plan a clinic turns away never matches.
+ */
+export const insurers = [
+  { id: 'aetna', label: 'Aetna', re: /aetna/i },
+  { id: 'bcbs', label: 'Blue Cross Blue Shield', re: /blue cross|bcbs|anthem/i },
+  { id: 'cigna', label: 'Cigna', re: /cigna/i },
+  { id: 'humana', label: 'Humana', re: /humana/i },
+  { id: 'medicare', label: 'Medicare', re: /medicare/i },
+  { id: 'tricare', label: 'TRICARE', re: /tricare|triwest/i },
+  { id: 'uhc', label: 'UnitedHealthcare', re: /unitedhealthcare|\buhc\b|optum/i },
+] as const;
+
+export function insurersNamed(c: Clinic): string[] {
+  const note = (c.insuranceNote ?? '')
+    .split(/;/)
+    .map((part) => part.replace(/\b(except|does not accept|doesn't accept|does not cover|not accepted)\b.*$/i, ''))
+    .join(';');
+  return insurers.filter((i) => i.re.test(note)).map((i) => i.id);
+}
+
+/** Counts for the "at a glance" panel at the top of a directory page. */
+export function glance(list: Clinic[]) {
+  const cities = new Map<string, number>();
+  for (const c of list) cities.set(c.city, (cities.get(c.city) ?? 0) + 1);
+  return {
+    locations: list.length,
+    practices: new Set(list.map((c) => c.organization)).size,
+    cities: [...cities.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
+    deepTms: list.filter(isDeepTms).length,
+    medicare: list.filter((c) => insurersNamed(c).includes('medicare')).length,
+    namesInsurers: list.filter((c) => insurersNamed(c).length > 0).length,
+    lastCheck: latestCheck(list),
+  };
+}
+
 export function isDeepTms(c: Clinic): boolean {
   return c.tmsDevices.some((d) => /deep|brainsway/i.test(d)) || c.tmsProtocols.some((p) => /deep/i.test(p));
 }

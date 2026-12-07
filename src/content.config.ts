@@ -31,6 +31,13 @@ const guides = defineCollection({
     image: z.enum(imageKeys).optional(),
     // Two or three lines from the guide that work on their own as Instagram quote cards.
     quoteCards: z.array(z.string()).default([]),
+    // Two to four bullets shown in a box at the top: the answer for people who only skim.
+    // Medical claims here go through clinical review like the rest of the guide.
+    shortAnswer: z.array(z.string()).max(4).default([]),
+    // Follow-up questions callers ask, shown as plain text near the end of the guide.
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    // Guide ids (file names without .md) to suggest in the "Read next" block.
+    related: z.array(z.string()).default([]),
     sources: z
       .array(z.object({ title: z.string(), url: z.string().url(), verified: z.boolean().default(false) }))
       .default([]),

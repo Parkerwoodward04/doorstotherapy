@@ -1,0 +1,21 @@
+---
+/** Numbers panel at the top of a directory page. Built from the listings, so it never drifts from them. */
+import { glance, formatCheck, type Clinic } from '../lib/directory';
+interface Props { clinics: Clinic[]; focus: 'tms' | 'spravato' }
+const { clinics, focus } = Astro.props;
+const g = glance(clinics);
+---
+<section class="glance" aria-labelledby="glance-h">
+  <h2 id="glance-h" class="glance-h">At a glance</h2>
+  <dl>
+    <div><dt>Locations</dt><dd>{g.locations}</dd></div>
+    <div><dt>Practices</dt><dd>{g.practices}</dd></div>
+    <div><dt>Cities</dt><dd>{g.cities.length}</dd></div>
+    {focus === 'tms' && <div><dt>List Deep TMS</dt><dd>{g.deepTms}</dd></div>}
+    <div><dt>Name Medicare</dt><dd>{g.medicare}</dd></div>
+  </dl>
+  <p class="small">
+    Most locations: {g.cities.slice(0, 3).map(([city, n]) => `${city} (${n})`).join(', ')}.
+    Last checked {formatCheck(g.lastCheck)}. Counts come from what each clinic says on its own website.
+  </p>
+</section>

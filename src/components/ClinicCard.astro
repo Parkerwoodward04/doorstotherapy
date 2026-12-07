@@ -1,5 +1,5 @@
 ---
-import { clinicWebsite, mapLink, telLink, mentionsMedicare, isDeepTms, formatCheck, type Clinic } from '../lib/directory';
+import { clinicWebsite, mapLink, telLink, insurersNamed, isDeepTms, formatCheck, type Clinic } from '../lib/directory';
 
 interface Props {
   clinic: Clinic;
@@ -27,7 +27,7 @@ const name = c.featured ? `${c.organization} (my employer)` : c.organization;
   data-deep={isDeepTms(c) ? '1' : '0'}
   data-spravato={c.services.spravato ? '1' : '0'}
   data-ketamine={c.services.ivKetamine ? '1' : '0'}
-  data-medicare={mentionsMedicare(c) ? '1' : '0'}
+  data-insurers={insurersNamed(c).join(' ')}
 >
   {c.featured && <p class="clinic-badge">Featured: the site owner's employer</p>}
   <h3>{name}<span class="clinic-loc">, {c.locationName}</span></h3>

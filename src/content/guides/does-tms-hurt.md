@@ -29,6 +29,20 @@ sources:
   - title: "BrainsWay: conditions Deep TMS is FDA-cleared to treat"
     url: "https://www.brainsway.com/professionals-faqs/what-mental-health-conditions-is-deep-tms-fda-cleared-to-treat/"
     verified: true
+shortAnswer:
+  - "For most people TMS feels uncomfortable more than painful: strong tapping on one spot of the head and loud clicking."
+  - "Headache and scalp discomfort are the most common side effects, and they tend to fade as you have more sessions."
+  - "You're awake the whole time, and you can ask the team to pause or adjust the strength."
+faq:
+  - q: "Can I drive myself home after TMS?"
+    a: "Usually, yes. TMS doesn't need anesthesia, so most people can work and drive between sessions. Your provider may suggest a ride to your very first appointment, so ask ahead."
+  - q: "Does TMS cause memory loss?"
+    a: "Mayo Clinic notes that, unlike ECT, repetitive TMS doesn't cause memory loss and doesn't require anesthesia."
+  - q: "How many TMS sessions will I need?"
+    a: "A common schedule is five days a week for four to six weeks. For depression, that's often about 30 to 36 sessions."
+related:
+  - what-does-tms-help-with
+  - does-insurance-cover-tms
 ---
 
 "Does TMS hurt?" is one of the first questions people ask once they hear the word TMS. A lot of the time it comes right after "Is that like shock therapy?" Both are fair questions. Nobody wants to commit to six weeks of something they're scared of.
@@ -47,7 +61,7 @@ Most people find the first few sessions are the hardest. Your scalp is getting u
 
 ## Is TMS the same as shock therapy?
 
-No. Shock therapy usually means ECT (electroconvulsive therapy), which uses electric current under anesthesia. Mayo Clinic notes that unlike ECT, repetitive TMS doesn't cause seizures or memory loss and doesn't require anesthesia.
+No. Shock therapy usually means ECT (electroconvulsive therapy, one of the [options when medications haven't worked](/when-meds-dont-work/antidepressants-not-working/)), which uses electric current under anesthesia. Mayo Clinic notes that unlike ECT, repetitive TMS doesn't cause seizures or memory loss and doesn't require anesthesia.
 
 That's also why you can usually work and drive between TMS sessions. Cleveland Clinic says your provider may still suggest having someone drive you to your very first appointment, so ask ahead of time.
 
@@ -67,7 +81,7 @@ It depends on the type of TMS:
 - **Theta burst stimulation:** a faster pattern, about 3 to 10 minutes.
 - **Deep TMS:** uses a helmet-like coil that reaches deeper brain areas. Session length depends on the protocol your clinic uses.
 
-A common schedule is five days a week for four to six weeks. For depression, that's often about 30 to 36 sessions.
+A common schedule is five days a week for four to six weeks. For depression, that's often about 30 to 36 sessions, which is why it's worth checking [how insurance covers TMS](/insurance/does-insurance-cover-tms/) before you start.
 
 ## What are the side effects of TMS?
 
@@ -101,7 +115,7 @@ Things worth asking your TMS team:
 
 ## Questions to ask a TMS clinic before you start
 
-- Which TMS device do you use, and is it FDA-cleared for my condition?
+- Which TMS device do you use, and is it FDA-cleared for my condition? ([What TMS is cleared for](/tms/what-does-tms-help-with/).)
 - How long will each session be with the protocol you'd use for me?
 - What happens at the mapping visit, and can I drive myself home?
 - What do most people feel in the first week?

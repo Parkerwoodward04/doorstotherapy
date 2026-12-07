@@ -1,6 +1,6 @@
 ---
 import ClinicCard from './ClinicCard.astro';
-import type { Clinic } from '../lib/directory';
+import { insurers, insurersNamed, type Clinic } from '../lib/directory';
 
 interface Props {
   clinics: Clinic[];
@@ -8,11 +8,26 @@ interface Props {
   campaign: string;
 }
 const { clinics, focus, campaign } = Astro.props;
-const cities = [...new Set(clinics.map((c) => c.city))].sort();
+const cityCounts = new Map<string, number>();
+for (const c of clinics) cityCounts.set(c.city, (cityCounts.get(c.city) ?? 0) + 1);
+const cities = [...cityCounts.keys()].sort();
+const byCount = [...cityCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+// Only offer insurers at least one listed clinic names.
+const named = new Set(clinics.flatMap(insurersNamed));
+const insurerOptions = insurers.filter((i) => named.has(i.id));
 const featured = clinics.filter((c) => c.featured);
 const others = clinics.filter((c) => !c.featured);
 ---
-<form class="filters" aria-label="Filter clinics" data-clinic-filters>
+<nav class="city-jump" aria-label="Clinics by city">
+  <span>By city:</span>
+  <ul>
+    {byCount.map(([city, n]) => (
+      <li><a href={`?city=${encodeURIComponent(city)}#clinics`} data-city-link={city}>{city} ({n})</a></li>
+    ))}
+  </ul>
+</nav>
+
+<form class="filters" id="clinics" aria-label="Filter clinics" data-clinic-filters>
   <label>
     City
     <select name="city">
@@ -20,12 +35,22 @@ const others = clinics.filter((c) => !c.featured);
       {cities.map((c) => <option value={c}>{c}</option>)}
     </select>
   </label>
+  <label>
+    Insurance the clinic names
+    <select name="insurance">
+      <option value="">Any insurance</option>
+      {insurerOptions.map((i) => <option value={i.id}>{i.label}</option>)}
+    </select>
+  </label>
   {focus === 'tms' && <label class="check"><input type="checkbox" name="deep" /> Deep TMS</label>}
   {focus === 'tms' && <label class="check"><input type="checkbox" name="spravato" /> Also lists Spravato</label>}
   <label class="check"><input type="checkbox" name="ketamine" /> Also lists IV ketamine</label>
-  <label class="check"><input type="checkbox" name="medicare" /> Mentions Medicare</label>
   <p class="filter-count" aria-live="polite" data-count>{clinics.length} locations</p>
 </form>
+<p class="filter-note small">
+    The insurance filter only matches plans a clinic names on its own website. Many clinics say they take
+    "most major plans" without naming them, so call to check yours.
+</p>
 
 {featured.length > 0 && (
   <section aria-labelledby="featured-h" data-group>
@@ -51,18 +76,21 @@ const others = clinics.filter((c) => !c.featured);
     const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
     const count = form.querySelector<HTMLElement>('[data-count]');
     const empty = document.querySelector<HTMLElement>('[data-empty]');
+    const citySelect = form.querySelector<HTMLSelectElement>('select[name="city"]');
+    const insSelect = form.querySelector<HTMLSelectElement>('select[name="insurance"]');
     const apply = () => {
       const fd = new FormData(form);
       const city = String(fd.get('city') ?? '');
+      const ins = String(fd.get('insurance') ?? '');
       let shown = 0;
       for (const card of cards) {
         const d = card.dataset;
         const ok =
           (!city || d.city === city) &&
+          (!ins || (d.insurers ?? '').split(' ').includes(ins)) &&
           (!fd.get('deep') || d.deep === '1') &&
           (!fd.get('spravato') || d.spravato === '1') &&
-          (!fd.get('ketamine') || d.ketamine === '1') &&
-          (!fd.get('medicare') || d.medicare === '1');
+          (!fd.get('ketamine') || d.ketamine === '1');
         card.hidden = !ok;
         if (ok) shown++;
       }
@@ -70,7 +98,24 @@ const others = clinics.filter((c) => !c.featured);
       if (count) count.textContent = `${shown} location${shown === 1 ? '' : 's'}`;
       if (empty) empty.hidden = shown > 0;
     };
+    // Let links like ?city=Gilbert or ?insurance=medicare open the list already filtered.
+    const params = new URLSearchParams(location.search);
+    const setSelect = (sel: HTMLSelectElement | null, value: string | null) => {
+      if (sel && value && [...sel.options].some((o) => o.value === value)) sel.value = value;
+    };
+    setSelect(citySelect, params.get('city'));
+    setSelect(insSelect, params.get('insurance'));
+    for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-city-link]')) {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        setSelect(citySelect, a.dataset.cityLink ?? null);
+        apply();
+        history.replaceState(null, '', `?city=${encodeURIComponent(a.dataset.cityLink ?? '')}#clinics`);
+        form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
     form.addEventListener('change', apply);
     form.addEventListener('submit', (e) => e.preventDefault());
+    apply();
   }
 </script>
