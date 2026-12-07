@@ -404,3 +404,10 @@ main:focus { outline: none; }
 .loc-actions { display: inline-flex; align-items: center; gap: 0.8rem; }
 .loc .btn-call { min-height: 36px; padding: 0 0.8rem; font-size: 0.92rem; }
 .directory > .glance { margin-top: 1.5rem; }
+.practice .clinic { background: none; border: 0; border-radius: 0; padding: 0; box-shadow: none; display: block; }
+.practice .loc { border-top: 1px solid var(--line); padding: 0.5rem 0 0.1rem; }
+.practice .loc:first-child { border-top: 0; }
+.practice-locs > summary { list-style: none; gap: 0.4rem; }
+.practice-locs > summary::-webkit-details-marker { display: none; }
+.practice-locs > summary::after { content: "▾"; font-size: 0.9em; transition: transform 0.15s; }
+.practice-locs[open] > summary::after { transform: rotate(180deg); }

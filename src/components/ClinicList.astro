@@ -99,7 +99,7 @@ const others = practices.filter((p) => !p[0].featured).sort((a, b) => a[0].organ
         const label = p.querySelector<HTMLElement>('[data-locs-label]');
         if (box && label) {
           const where = city ? ` in ${city}` : '';
-          label.textContent = n === locs.length ? `Show ${n} locations` : `Show ${n} matching location${n === 1 ? '' : 's'}${where}`;
+          label.textContent = n === locs.length ? `See all ${n} locations` : `${n} matching location${n === 1 ? '' : 's'}${where}`;
           box.open = filtering && n > 0 && n <= 3;
         }
       }
