@@ -22,14 +22,14 @@ const orgs = new Set(clinics.map((c) => c.organization)).size;
     <h1>{title}</h1>
     <p class="lede">
       {clinics.length} locations from {orgs} practices that list TMS (transcranial magnetic stimulation) for depression and other conditions.
-      Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}.
+      Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}. <a href="#before-you-call">What to ask before you call</a>.
     </p>
-    <AtAGlance clinics={clinics} focus="tms" />
     <CrisisBox compact />
-    <EmployerNote />
-    <p class="small jump-line">New to this? <a href="#before-you-call">Questions to ask before you call</a> are below the list.</p>
 
     <ClinicList clinics={clinics} focus="tms" campaign="directory-phoenix-tms" />
+
+    <EmployerNote />
+    <AtAGlance clinics={clinics} focus="tms" />
 
     <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />
     <div class="prose">

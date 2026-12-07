@@ -1,5 +1,10 @@
 ---
-import ClinicCard from './ClinicCard.astro';
+/**
+ * The directory list: one filter bar (city, insurance, a few toggle chips), then one card per practice.
+ * Layout modeled on Zocdoc (short cards) and Psychology Today (one filter row). No ratings, reviews or paid placement.
+ * Practices are A to Z after the featured (disclosed) employer card.
+ */
+import PracticeCard from './PracticeCard.astro';
 import { insurers, insurersNamed, type Clinic } from '../lib/directory';
 
 interface Props {
@@ -8,72 +13,64 @@ interface Props {
   campaign: string;
 }
 const { clinics, focus, campaign } = Astro.props;
-const cityCounts = new Map<string, number>();
-for (const c of clinics) cityCounts.set(c.city, (cityCounts.get(c.city) ?? 0) + 1);
-const cities = [...cityCounts.keys()].sort();
-const byCount = [...cityCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const cities = [...new Set(clinics.map((c) => c.city))].sort();
 // Only offer insurers at least one listed clinic names.
 const named = new Set(clinics.flatMap(insurersNamed));
 const insurerOptions = insurers.filter((i) => named.has(i.id));
-const featured = clinics.filter((c) => c.featured);
-const others = clinics.filter((c) => !c.featured);
----
-<nav class="city-jump" aria-label="Clinics by city">
-  <span>By city:</span>
-  <ul>
-    {byCount.map(([city, n]) => (
-      <li><a href={`?city=${encodeURIComponent(city)}#clinics`} data-city-link={city}>{city} ({n})</a></li>
-    ))}
-  </ul>
-</nav>
 
+const byPractice = new Map<string, Clinic[]>();
+for (const c of clinics) byPractice.set(c.organization, [...(byPractice.get(c.organization) ?? []), c]);
+const practices = [...byPractice.values()];
+const featured = practices.filter((p) => p[0].featured);
+const others = practices.filter((p) => !p[0].featured).sort((a, b) => a[0].organization.localeCompare(b[0].organization));
+---
 <form class="filters" id="clinics" aria-label="Filter clinics" data-clinic-filters>
-  <label>
-    City
-    <select name="city">
-      <option value="">All cities</option>
-      {cities.map((c) => <option value={c}>{c}</option>)}
-    </select>
-  </label>
-  <label>
-    Insurance the clinic names
-    <select name="insurance">
-      <option value="">Any insurance</option>
-      {insurerOptions.map((i) => <option value={i.id}>{i.label}</option>)}
-    </select>
-  </label>
-  {focus === 'tms' && <label class="check"><input type="checkbox" name="deep" /> Deep TMS</label>}
-  {focus === 'tms' && <label class="check"><input type="checkbox" name="ketamine" /> Also lists IV ketamine</label>}
-  {focus === 'ketamine' && <label class="check"><input type="checkbox" name="tms" /> Also lists TMS</label>}
-  <p class="filter-count" aria-live="polite" data-count>{clinics.length} locations</p>
+  <div class="filter-row">
+    <label class="sel">
+      <span class="sr-only">City</span>
+      <select name="city" aria-label="City">
+        <option value="">All cities</option>
+        {cities.map((c) => <option value={c}>{c}</option>)}
+      </select>
+    </label>
+    <label class="sel">
+      <span class="sr-only">Insurance</span>
+      <select name="insurance" aria-label="Insurance the clinic names">
+        <option value="">Any insurance</option>
+        {insurerOptions.map((i) => <option value={i.id}>{i.label}</option>)}
+      </select>
+    </label>
+  </div>
+  <div class="filter-row chips-row">
+    {focus === 'tms' && <label class="toggle"><input type="checkbox" name="deep" /><span>Deep TMS</span></label>}
+    {focus === 'tms' && <label class="toggle"><input type="checkbox" name="ketamine" /><span>Also IV ketamine</span></label>}
+    {focus === 'ketamine' && <label class="toggle"><input type="checkbox" name="tms" /><span>Also TMS</span></label>}
+    <p class="filter-count" aria-live="polite" data-count>{clinics.length} locations</p>
+  </div>
 </form>
 <p class="filter-note small">
-    The insurance filter only matches plans a clinic names on its own website. Many clinics say they take
-    "most major plans" without naming them, so call to check yours.
-    {focus === 'ketamine' && ' For IV ketamine, a plan a clinic names may cover its other services but not the infusions, which are often self-pay.'}
+  Insurance shows only plans a clinic names on its own site, so call to check yours.{focus === 'ketamine' && ' IV ketamine infusions are often self-pay even when a plan is named.'}
 </p>
 
 {featured.length > 0 && (
-  <section aria-labelledby="featured-h" data-group>
-    <h2 id="featured-h">Featured: my employer's clinics</h2>
-    <p class="small">
-      I work at Serenity Mental Health Centers (my employer), so its clinics are featured and labeled.
-      They were checked the same way as every other listing.
+  <section class="practice-group" aria-label="My employer's clinics" data-group>
+    {featured.map((p) => <PracticeCard locations={p} focus={focus} campaign={campaign} />)}
+    <p class="small featured-note">
+      I work at Serenity Mental Health Centers (my employer), so it's featured and labeled. Its listings were checked the same way as every other clinic.
     </p>
-    <div class="clinic-grid">{featured.map((c) => <ClinicCard clinic={c} focus={focus} campaign={campaign} />)}</div>
   </section>
 )}
 
-<section aria-labelledby="all-h" data-group>
-  <h2 id="all-h">{featured.length ? 'Other clinics' : 'Clinics'}, by city</h2>
-  <div class="clinic-grid">{others.map((c) => <ClinicCard clinic={c} focus={focus} campaign={campaign} />)}</div>
+<section class="practice-group" aria-labelledby="all-h" data-group>
+  <h2 id="all-h" class="list-h">{featured.length ? 'Other practices' : 'Practices'}, A to Z</h2>
+  <div class="clinic-grid">{others.map((p) => <PracticeCard locations={p} focus={focus} campaign={campaign} />)}</div>
 </section>
 <p class="empty-note" data-empty hidden>No clinics match those filters. Try fewer filters or another city.</p>
 
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-clinic-filters]');
   if (form) {
-    const cards = [...document.querySelectorAll<HTMLElement>('.clinic')];
+    const practices = [...document.querySelectorAll<HTMLElement>('[data-practice]')];
     const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
     const count = form.querySelector<HTMLElement>('[data-count]');
     const empty = document.querySelector<HTMLElement>('[data-empty]');
@@ -83,39 +80,56 @@ const others = clinics.filter((c) => !c.featured);
       const fd = new FormData(form);
       const city = String(fd.get('city') ?? '');
       const ins = String(fd.get('insurance') ?? '');
-      let shown = 0;
-      for (const card of cards) {
-        const d = card.dataset;
-        const ok =
-          (!city || d.city === city) &&
-          (!ins || (d.insurers ?? '').split(' ').includes(ins)) &&
-          (!fd.get('deep') || d.deep === '1') &&
-          (!fd.get('ketamine') || d.ketamine === '1') &&
-          (!fd.get('tms') || d.tms === '1');
-        card.hidden = !ok;
-        if (ok) shown++;
+      const filtering = Boolean(city || ins || fd.get('deep') || fd.get('ketamine') || fd.get('tms'));
+      let shownLocs = 0;
+      let shownPractices = 0;
+      for (const p of practices) {
+        const locs = [...p.querySelectorAll<HTMLElement>('.clinic')];
+        let n = 0;
+        for (const loc of locs) {
+          const d = loc.dataset;
+          const ok =
+            (!city || d.city === city) &&
+            (!ins || (d.insurers ?? '').split(' ').includes(ins)) &&
+            (!fd.get('deep') || d.deep === '1') &&
+            (!fd.get('ketamine') || d.ketamine === '1') &&
+            (!fd.get('tms') || d.tms === '1');
+          loc.hidden = !ok;
+          if (ok) n++;
+        }
+        p.hidden = n === 0;
+        if (n) shownPractices++;
+        shownLocs += n;
+        // Multi-location practices: say how many match, and open the list when a filter narrows it.
+        const box = p.querySelector<HTMLDetailsElement>('[data-locs]');
+        const label = p.querySelector<HTMLElement>('[data-locs-label]');
+        if (box && label) {
+          const where = city ? ` in ${city}` : '';
+          label.textContent = n === locs.length ? `Show ${n} locations` : `Show ${n} matching location${n === 1 ? '' : 's'}${where}`;
+          box.open = filtering && n > 0 && n <= 3;
+        }
       }
-      for (const g of groups) g.hidden = !g.querySelector('.clinic:not([hidden])');
-      if (count) count.textContent = `${shown} location${shown === 1 ? '' : 's'}`;
-      if (empty) empty.hidden = shown > 0;
+      for (const g of groups) g.hidden = !g.querySelector('[data-practice]:not([hidden])');
+      if (count) {
+        count.textContent = `${shownLocs} location${shownLocs === 1 ? '' : 's'}, ${shownPractices} practice${shownPractices === 1 ? '' : 's'}`;
+      }
+      if (empty) empty.hidden = shownLocs > 0;
     };
-    // Let links like ?city=Gilbert or ?insurance=medicare open the list already filtered.
+    // Links like ?city=Gilbert or ?insurance=medicare open the list already filtered.
     const params = new URLSearchParams(location.search);
     const setSelect = (sel: HTMLSelectElement | null, value: string | null) => {
       if (sel && value && [...sel.options].some((o) => o.value === value)) sel.value = value;
     };
     setSelect(citySelect, params.get('city'));
     setSelect(insSelect, params.get('insurance'));
-    for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-city-link]')) {
-      a.addEventListener('click', (e) => {
-        e.preventDefault();
-        setSelect(citySelect, a.dataset.cityLink ?? null);
-        apply();
-        history.replaceState(null, '', `?city=${encodeURIComponent(a.dataset.cityLink ?? '')}#clinics`);
-        form.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-    }
-    form.addEventListener('change', apply);
+    form.addEventListener('change', () => {
+      apply();
+      const fd = new FormData(form);
+      const q = new URLSearchParams();
+      if (fd.get('city')) q.set('city', String(fd.get('city')));
+      if (fd.get('insurance')) q.set('insurance', String(fd.get('insurance')));
+      history.replaceState(null, '', q.toString() ? `?${q}` : location.pathname);
+    });
     form.addEventListener('submit', (e) => e.preventDefault());
     apply();
   }

@@ -1,0 +1,130 @@
+---
+/**
+ * One card per practice (Zocdoc-style short card). The headline facts sit on the card;
+ * each location's address, device, conditions, full insurance wording and sources sit behind "Details".
+ * Every location keeps its own .clinic element and data attributes, so the filters work per location.
+ */
+import { clinicWebsite, mapLink, telLink, insurers, insurersNamed, isDeepTms, formatCheck, type Clinic } from '../lib/directory';
+
+interface Props {
+  locations: Clinic[];
+  focus: 'tms' | 'ketamine';
+  campaign: string;
+}
+const { locations, focus, campaign } = Astro.props;
+const first = locations[0];
+const multi = locations.length > 1;
+const name = first.featured ? `${first.organization} (my employer)` : first.organization;
+const cities = [...new Set(locations.map((c) => c.city))].sort();
+
+// "all" when every location has it, "some" when only some do.
+const share = (test: (c: Clinic) => boolean) => {
+  const n = locations.filter(test).length;
+  return n === 0 ? null : n === locations.length ? 'all' : 'some';
+};
+const tags: string[] = [];
+const atSome = (label: string, s: string | null) => s && tags.push(s === 'all' || !multi ? label : `${label} at some locations`);
+if (focus === 'tms') {
+  atSome('Deep TMS', share(isDeepTms));
+  atSome('Also IV ketamine', share((c) => !!c.services.ivKetamine));
+} else {
+  atSome('Also TMS', share((c) => !!c.services.tms));
+}
+atSome('Medication management', share((c) => !!(c.services.medicationManagement || c.services.psychiatry)));
+atSome('Telehealth', share((c) => !!c.services.telehealth));
+
+// Insurance the practice names on its own site, across its locations: "Aetna, Cigna, Medicare +3".
+const named = new Set(locations.flatMap(insurersNamed));
+const plans = insurers.filter((i) => named.has(i.id)).map((i) => (i.id === 'bcbs' ? 'BCBS' : i.label));
+const shown = plans.slice(0, 3);
+const insuranceLine = plans.length
+  ? `${shown.join(', ')}${plans.length > shown.length ? ` +${plans.length - shown.length}` : ''}`
+  : null;
+const selfPayNote = focus === 'ketamine';
+---
+<article class:list={['practice', { 'practice--featured': first.featured, 'practice--multi': multi }]} data-practice>
+  {first.featured && <p class="clinic-badge">Featured: the site owner's employer</p>}
+  <h3 class="practice-name">{name}</h3>
+  <p class="practice-where">
+    {multi
+      ? <><strong>{locations.length} locations</strong>: {cities.join(', ')}</>
+      : <>{first.locationName === first.city ? first.city : `${first.locationName}, ${first.city}`}</>}
+  </p>
+  {tags.length > 0 && <p class="practice-tags">{tags.join(' · ')}</p>}
+  <p class="practice-ins">
+    <span class="label">Insurance named:</span>
+    {insuranceLine ?? 'none on their site, call to ask'}
+    {selfPayNote && insuranceLine && <span class="muted"> (infusions are often self-pay)</span>}
+  </p>
+
+  {multi ? (
+    <details class="practice-locs" data-locs>
+      <summary><span data-locs-label>Show {locations.length} locations</span></summary>
+      <ul class="loc-list">
+        {locations.map((c) => (
+          <li
+            class="clinic loc"
+            id={c.id}
+            data-city={c.city}
+            data-deep={isDeepTms(c) ? '1' : '0'}
+            data-ketamine={c.services.ivKetamine ? '1' : '0'}
+            data-tms={c.services.tms ? '1' : '0'}
+            data-insurers={insurersNamed(c).join(' ')}
+          >
+            <div class="loc-head">
+              <span class="loc-name">{c.locationName === c.city ? c.city : `${c.locationName}, ${c.city}`}</span>
+              <span class="loc-actions">
+                {c.phone && <a class="btn-call" href={telLink(c.phone)}>Call</a>}
+                <a href={mapLink(c)} rel="noopener nofollow">Map</a>
+              </span>
+            </div>
+            <details class="loc-details">
+              <summary>Details</summary>
+              <dl class="clinic-facts">
+                <dt>Address</dt><dd>{c.address}, {c.city}, {c.state} {c.zip}</dd>
+                {c.phone && (<><dt>Phone</dt><dd><a href={telLink(c.phone)}>{c.phone}</a></dd></>)}
+                <dt>Website</dt><dd><a href={clinicWebsite(c, campaign)} rel="noopener nofollow">{new URL(c.website).hostname.replace(/^www\./, '')}</a></dd>
+                {focus === 'tms' && (<><dt>TMS device</dt><dd>{c.tmsDevices.length ? c.tmsDevices.join(', ') : 'Not named on the clinic\'s site'}</dd></>)}
+                {focus === 'tms' && c.tmsProtocols.length > 0 && (<><dt>TMS types listed</dt><dd>{c.tmsProtocols.join(', ')}</dd></>)}
+                {c.conditionsListed.length > 0 && (focus === 'tms' || !c.services.tms) && (<><dt>Conditions listed</dt><dd>{c.conditionsListed.join(', ')}</dd></>)}
+                {c.insuranceNote && (<><dt>Insurance (clinic says)</dt><dd>{c.insuranceNote}</dd></>)}
+                {c.ages && (<><dt>Ages</dt><dd>{c.ages}</dd></>)}
+              </dl>
+              <p class="clinic-sources">Last checked {formatCheck(c.lastVerified)}. Sources:</p>
+              <ul class="source-list">{c.sources.map((s) => <li><a href={s.url} rel="noopener nofollow">{s.title}</a>: {s.what}</li>)}</ul>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </details>
+  ) : (
+    <div
+      class="clinic solo"
+      id={first.id}
+      data-city={first.city}
+      data-deep={isDeepTms(first) ? '1' : '0'}
+      data-ketamine={first.services.ivKetamine ? '1' : '0'}
+      data-tms={first.services.tms ? '1' : '0'}
+      data-insurers={insurersNamed(first).join(' ')}
+    >
+      <p class="practice-actions">
+        {first.phone && <a class="btn-call" href={telLink(first.phone)}>Call {first.phone}</a>}
+        <a href={clinicWebsite(first, campaign)} rel="noopener nofollow">Website</a>
+        <a href={mapLink(first)} rel="noopener nofollow">Map</a>
+      </p>
+      <details class="loc-details">
+        <summary>Details</summary>
+        <dl class="clinic-facts">
+          <dt>Address</dt><dd>{first.address}, {first.city}, {first.state} {first.zip}</dd>
+          {focus === 'tms' && (<><dt>TMS device</dt><dd>{first.tmsDevices.length ? first.tmsDevices.join(', ') : 'Not named on the clinic\'s site'}</dd></>)}
+          {focus === 'tms' && first.tmsProtocols.length > 0 && (<><dt>TMS types listed</dt><dd>{first.tmsProtocols.join(', ')}</dd></>)}
+          {first.conditionsListed.length > 0 && (focus === 'tms' || !first.services.tms) && (<><dt>Conditions listed</dt><dd>{first.conditionsListed.join(', ')}</dd></>)}
+          {first.insuranceNote && (<><dt>Insurance (clinic says)</dt><dd>{first.insuranceNote}</dd></>)}
+          {first.ages && (<><dt>Ages</dt><dd>{first.ages}</dd></>)}
+        </dl>
+        <p class="clinic-sources">Last checked {formatCheck(first.lastVerified)}. Sources:</p>
+        <ul class="source-list">{first.sources.map((s) => <li><a href={s.url} rel="noopener nofollow">{s.title}</a>: {s.what}</li>)}</ul>
+      </details>
+    </div>
+  )}
+</article>

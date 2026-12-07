@@ -336,8 +336,6 @@ main:focus { outline: none; }
 .glance dd { margin: 0; font-family: var(--font-head); font-size: 1.6rem; font-weight: 600; color: var(--night-900); line-height: 1.1; }
 .glance p { margin: 0; }
 .jump-line { margin: 0.5rem 0; }
-.city-jump { display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: baseline; margin: 1.25rem 0 0.5rem; font-size: 0.95rem; }
-.city-jump ul { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; list-style: none; margin: 0; padding: 0; }
 .filter-note { margin: 0 0 1rem; }
 
 /* Home page doors: a row you move with the arrows or by swiping. No autoplay. */
@@ -363,3 +361,47 @@ main:focus { outline: none; }
 @media (max-width: 52rem) { .doors-carousel > li { flex-basis: calc((100% - 1rem) / 2); } }
 @media (max-width: 34rem) { .doors-carousel > li { flex-basis: 82%; } }
 @media (prefers-reduced-motion: reduce) { .doors.doors-carousel { scroll-behavior: auto; } }
+
+/* Directory, Dec 2026 rework: one filter bar, short practice cards, details behind a tap. */
+.filters { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.7rem 0.9rem; margin: 1.25rem 0 0.4rem; }
+.filter-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.filters .sel { flex: 1 1 12rem; min-height: 0; }
+.filters .sel select { width: 100%; min-height: 44px; font-weight: 600; }
+.toggle { position: relative; min-height: 0 !important; }
+.toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.toggle span { display: inline-flex; align-items: center; min-height: 40px; padding: 0 0.9rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+.toggle input:checked + span { background: var(--night-800); border-color: var(--night-800); color: #fff; }
+.toggle input:checked + span::before { content: "✓"; margin-right: 0.35rem; }
+.toggle input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
+.filter-count { font-weight: 600; }
+.filter-note { margin: 0 0 1rem; color: var(--muted); }
+.practice-group { margin: 0 0 1.5rem; }
+.list-h { font-size: 1.2rem; margin: 1.5rem 0 0.75rem; }
+.featured-note { margin: 0.5rem 0 0; color: var(--muted); }
+.practice { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1.05rem; display: flex; flex-direction: column; gap: 0.25rem; }
+.practice[hidden], .clinic[hidden] { display: none; }
+.practice--featured { border: 2px solid var(--gold); box-shadow: 0 4px 14px rgba(138, 90, 0, 0.12); }
+.practice-name { margin: 0; font-size: 1.15rem; line-height: 1.25; }
+.practice-where, .practice-tags, .practice-ins, .practice-actions { margin: 0; font-size: 0.95rem; }
+.practice-where { color: var(--ink); }
+.practice-tags { color: var(--night-700); font-weight: 600; font-size: 0.9rem; }
+.practice-ins .label { color: var(--muted); }
+.practice .muted { color: var(--muted); }
+.practice-actions { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; align-items: center; margin-top: 0.45rem; }
+.btn-call { display: inline-flex; align-items: center; min-height: 40px; padding: 0 0.95rem; border-radius: 999px; background: var(--night-800); color: #fff !important; font-weight: 700; text-decoration: none; }
+.btn-call:hover { background: var(--night-900); }
+.loc-details summary, .practice-locs > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--night-700); }
+.loc-details { font-size: 0.93rem; }
+.loc-details .clinic-facts { margin: 0.2rem 0 0.4rem; }
+.source-list { padding-left: 1.1rem; margin: 0.2rem 0 0.4rem; color: var(--muted); font-size: 0.88rem; }
+.source-list a { word-break: break-word; }
+.loc-details .clinic-sources { margin: 0; }
+.practice-locs { margin-top: 0.3rem; border-top: 1px solid var(--line); }
+.loc-list { list-style: none; margin: 0; padding: 0; }
+.loc { border-top: 1px solid var(--line); padding: 0.5rem 0 0.1rem; }
+.loc:first-child { border-top: 0; }
+.loc-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; }
+.loc-name { font-weight: 600; }
+.loc-actions { display: inline-flex; align-items: center; gap: 0.8rem; }
+.loc .btn-call { min-height: 36px; padding: 0 0.8rem; font-size: 0.92rem; }
+.directory > .glance { margin-top: 1.5rem; }
