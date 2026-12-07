@@ -10,7 +10,6 @@ import { serenityLink } from '../site.config';
 
 export type Services = {
   tms: boolean | null;
-  spravato: boolean | null;
   ivKetamine: boolean | null;
   psychiatry: boolean | null;
   medicationManagement: boolean | null;
@@ -35,7 +34,6 @@ export type Clinic = {
   ages: string | null;
   insuranceNote: string | null;
   freeConsult: boolean | null;
-  spravatoConfirmedBy: string | null;
   npi: string | null;
   verification: 'two-source' | 'single-source';
   sources: { title: string; url: string; what: string }[];

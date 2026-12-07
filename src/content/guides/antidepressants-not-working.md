@@ -28,7 +28,7 @@ sources:
 shortAnswer:
   - "Don't stop your medication on your own. Talk with whoever prescribed it first."
   - "A medication that isn't working usually means it's time for a new plan: a dose change, a switch, an add-on or therapy."
-  - "If two or more antidepressants haven't helped, ask a psychiatrist about options like TMS, Spravato or ECT."
+  - "If two or more antidepressants haven't helped, ask a psychiatrist about options like TMS, IV ketamine or ECT."
 faq:
   - q: "How long should I give an antidepressant before deciding it isn't working?"
     a: "Many antidepressants take several weeks to reach their full effect. Ask your prescriber whether yours has had a fair trial at the right dose before you change anything."
@@ -87,7 +87,6 @@ None of these is a failure. Finding the right fit often takes more than one try.
 When depression hasn't improved after trying at least two antidepressants at a good dose for long enough, clinicians often call it **treatment-resistant depression**. That name sounds scary, but it mostly opens the door to more options:
 
 - **TMS (transcranial magnetic stimulation):** a non-medication treatment ([what TMS helps with](/tms/what-does-tms-help-with/)) that uses magnetic pulses, done in a clinic while you're awake. The FDA has cleared several TMS devices for depression; who qualifies depends on the device and your insurance.
-- **Spravato (esketamine):** a nasal spray that's FDA-approved for treatment-resistant depression. It's given only at certified treatment centers, and you're monitored for at least two hours afterward, so you'll need a ride home.
 - **IV ketamine:** not FDA-approved for depression. Some clinics offer it off-label, so it's worth asking about the evidence, safety and cost.
 - **ECT (electroconvulsive therapy):** one of the longest-studied treatments for severe depression, done under anesthesia.
 

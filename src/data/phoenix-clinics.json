@@ -12,7 +12,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/biltmore/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -34,7 +33,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1710492095",
     "verification": "two-source",
     "sources": [
@@ -85,7 +83,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/chandler/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -107,7 +104,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1710492095",
     "verification": "two-source",
     "sources": [
@@ -158,7 +154,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/desert-ridge/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -180,7 +175,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1710492095",
     "verification": "two-source",
     "sources": [
@@ -231,7 +225,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/estrella/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -253,7 +246,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1710492095",
     "verification": "two-source",
     "sources": [
@@ -304,7 +296,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/gilbert/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -326,7 +317,6 @@
     "ages": "Location page says its psychiatrists treat 'patients of all ages, including children, adolescents, and adults'",
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1710492095",
     "verification": "two-source",
     "sources": [
@@ -377,7 +367,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/mesa/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -399,7 +388,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": null,
     "verification": "two-source",
     "sources": [
@@ -445,7 +433,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/san-tan-valley/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -467,7 +454,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1710492095",
     "verification": "two-source",
     "sources": [
@@ -518,7 +504,6 @@
     "website": "https://serenitymentalhealthcenters.com/arizona-psychiatry-clinics/south-gilbert/",
     "services": {
       "tms": true,
-      "spravato": false,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -540,7 +525,6 @@
     "ages": null,
     "insuranceNote": "Says it is in-network with most major insurance plans; lists Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare/TriWest, UnitedHealthcare among others",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": null,
     "verification": "two-source",
     "sources": [
@@ -586,7 +570,6 @@
     "website": "https://camelbackintegratedhealth.com/transcranial-magnetic-stimulation-phoenix-az/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -609,7 +592,6 @@
     "ages": "Psychiatric care for patients age 6 and older; Deep TMS for adults, and ages 15-21 as add-on for depression",
     "insuranceNote": "Says it accepts most major insurance plans; names UnitedHealthcare, Aetna, Cigna, Blue Cross Blue Shield; CareCredit financing",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1700637196",
     "verification": "two-source",
     "sources": [
@@ -650,7 +632,6 @@
     "website": "https://corahealthsolutions.com/services/transcranial-magnetic-stimulation/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": null,
@@ -666,31 +647,23 @@
       "treatment-resistant depression",
       "anxious depression",
       "OCD",
-      "smoking cessation",
-      "Spravato: treatment-resistant depression",
-      "Spravato: MDD with suicidal thoughts or actions"
+      "smoking cessation"
     ],
-    "ages": "Site says it serves adolescents and adults; TMS and Spravato pages refer to adults",
-    "insuranceNote": "TMS page: many major carriers cover TMS for treatment-resistant depression when criteria are met; Spravato page: many plans cover it, often with prior authorization",
+    "ages": "Site says it serves adolescents and adults; TMS page refers to adults",
+    "insuranceNote": "TMS page: many major carriers cover TMS for treatment-resistant depression when criteria are met",
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1184319493",
     "verification": "two-source",
     "sources": [
       {
         "title": "Clinic homepage",
         "url": "https://corahealthsolutions.com/",
-        "what": "Address, phone, services list incl. TMS and Spravato Treatment Center"
+        "what": "Address, phone, services list incl. TMS"
       },
       {
         "title": "Clinic TMS page",
         "url": "https://corahealthsolutions.com/services/transcranial-magnetic-stimulation/",
         "what": "'Our clinic uses BrainsWay Deep TMS technology'; conditions"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://corahealthsolutions.com/services/spravato-treatment-center/",
-        "what": "'every dose is given in our office with close monitoring'"
       },
       {
         "title": "BrainsWay provider locator",
@@ -719,7 +692,6 @@
     "website": "https://integritymentalhealth.com/tms/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -740,7 +712,6 @@
     "ages": "Site says it serves adults and teens",
     "insuranceNote": "Says most insurance plans cover TMS; no plans named",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1669983433",
     "verification": "two-source",
     "sources": [
@@ -781,7 +752,6 @@
     "website": "https://neurostimtms.com/gilbert-office/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -798,7 +768,6 @@
     "ages": null,
     "insuranceNote": "Says many plans including Medicare cover TMS for depression when criteria are met; does not accept AHCCCS",
     "freeConsult": true,
-    "spravatoConfirmedBy": null,
     "npi": null,
     "verification": "single-source",
     "sources": [
@@ -824,7 +793,6 @@
     "website": "https://neurostimtms.com/scottsdale-office/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -841,7 +809,6 @@
     "ages": null,
     "insuranceNote": "Says many plans cover TMS for depression, including Medicare and most major providers; does not accept AHCCCS",
     "freeConsult": true,
-    "spravatoConfirmedBy": null,
     "npi": null,
     "verification": "single-source",
     "sources": [
@@ -867,7 +834,6 @@
     "website": "https://fccwellbeing.com/tms-mesa-az/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -886,7 +852,6 @@
     "ages": null,
     "insuranceNote": "Says TMS is covered by most major insurance; lists Aetna, Anthem BCBS, Cigna, Medicare, UnitedHealthcare, VA, TRICARE; also accepts out-of-network and self-pay",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1598535288",
     "verification": "two-source",
     "sources": [
@@ -922,7 +887,6 @@
     "website": "https://fccwellbeing.com/clinic-locations/arizona/peoria-clinic/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -941,7 +905,6 @@
     "ages": null,
     "insuranceNote": "Says TMS is covered by most major insurance; lists Aetna, Anthem BCBS, Cigna, Medicare, UnitedHealthcare, VA, TRICARE; also accepts out-of-network and self-pay",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": null,
     "verification": "single-source",
     "sources": [
@@ -972,7 +935,6 @@
     "website": "https://fccwellbeing.com/clinic-locations/arizona/goodyear-clinic/",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -987,7 +949,6 @@
     "ages": "Clinic page lists adult, child and geriatric psychiatric care (not TMS-specific)",
     "insuranceNote": null,
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": null,
     "verification": "single-source",
     "sources": [
@@ -1018,7 +979,6 @@
     "website": "https://www.sswaz.com/tms-therapy-scottsdale",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1032,30 +992,23 @@
     ],
     "conditionsListed": [
       "major depressive disorder",
-      "OCD (adjunct)",
-      "Spravato: treatment-resistant depression"
+      "OCD (adjunct)"
     ],
-    "ages": "TMS and Spravato pages refer to adults; separate teen/adolescent TMS page exists (not read)",
+    "ages": "TMS page refers to adults; separate teen/adolescent TMS page exists (not read)",
     "insuranceNote": "Says in-network with Cigna, BCBS, UHC, Aetna, TRICARE, VA-CCN, CHAMPVA and more; TMS page also lists Medicare; Cherry financing",
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1427757541",
     "verification": "two-source",
     "sources": [
       {
         "title": "Clinic homepage",
         "url": "https://www.sswaz.com",
-        "what": "Address, phone, NeuroStar TMS and Spravato, telehealth, insurance"
+        "what": "Address, phone, NeuroStar TMS, telehealth, insurance"
       },
       {
         "title": "Clinic TMS page",
         "url": "https://www.sswaz.com/tms-therapy-scottsdale",
         "what": "NeuroStar, 36 sessions, conditions"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://www.sswaz.com/spravato-scottsdale",
-        "what": "'administered in our certified Scottsdale office under direct medical supervision'"
       },
       {
         "title": "NeuroStar provider locator",
@@ -1084,7 +1037,6 @@
     "website": "https://drhjimschulte.com/neurostar-advanced-tms-therapy/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1100,31 +1052,23 @@
       "major depressive disorder",
       "depression with comorbid anxiety",
       "OCD",
-      "adolescent MDD (15+)",
-      "Spravato: treatment-resistant depression",
-      "Spravato: MDD with acute suicidal thoughts or behaviors"
+      "adolescent MDD (15+)"
     ],
-    "ages": "TMS for adults and adolescents 15+ (page also says 15-21 for adolescents); Spravato for adults",
+    "ages": "TMS for adults and adolescents 15+ (page also says 15-21 for adolescents)",
     "insuranceNote": "Says most major plans cover NeuroStar TMS when criteria are met; names BCBS, Aetna, UnitedHealthcare/Optum, Cigna, Tricare; prior authorization required",
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1730815408",
     "verification": "two-source",
     "sources": [
       {
         "title": "Clinic homepage",
         "url": "https://www.drhjimschulte.com",
-        "what": "Address, phone, psychiatry, medication management, TMS with NeuroStar, Spravato"
+        "what": "Address, phone, psychiatry, medication management, TMS with NeuroStar"
       },
       {
         "title": "Clinic TMS page",
         "url": "https://drhjimschulte.com/neurostar-advanced-tms-therapy/",
         "what": "NeuroStar device, 36 sessions, conditions, insurance"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://drhjimschulte.com/spravato-esketamine/",
-        "what": "Given in Scottsdale office; REMS certified"
       },
       {
         "title": "NeuroStar provider locator",
@@ -1153,7 +1097,6 @@
     "website": "https://www.coreself.org/tms-therapy-gilbert",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": null,
       "medicationManagement": true,
@@ -1173,7 +1116,6 @@
     "ages": "Separate 'Teen TMS for Depression Ages 15+' page listed in site navigation",
     "insuranceNote": "Says insurance plans incl. Medicare and Tricare cover NeuroStar (coverage varies); cash-pay and financing options",
     "freeConsult": null,
-    "spravatoConfirmedBy": null,
     "npi": "1629811674",
     "verification": "two-source",
     "sources": [
@@ -1209,7 +1151,6 @@
     "website": "https://bellavidatms.com/glendale/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1229,14 +1170,13 @@
     "ages": null,
     "insuranceNote": "Says it accepts most major insurance; logos for TRICARE, Medicare, Humana, Cigna, UnitedHealthcare, Blue Cross, GEHA, Aetna",
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1215700943",
     "verification": "two-source",
     "sources": [
       {
         "title": "Bella Vida Glendale page",
         "url": "https://bellavidatms.com/glendale/",
-        "what": "Address, phone, 'We offer TMS therapy, Spravato/esketamine, ketamine treatment, and medication management'"
+        "what": "Address, phone, TMS, ketamine treatment, medication management"
       },
       {
         "title": "Bella Vida homepage",
@@ -1265,7 +1205,6 @@
     "website": "https://bellavidatms.com/gilbert/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1285,14 +1224,13 @@
     "ages": null,
     "insuranceNote": "Says it accepts most major insurance; logos for TRICARE, Medicare, Humana, Cigna, UnitedHealthcare, Blue Cross, GEHA, Aetna; Gilbert page says insurance does not cover anxiety treatment",
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1215700943",
     "verification": "two-source",
     "sources": [
       {
         "title": "Bella Vida Gilbert page",
         "url": "https://bellavidatms.com/gilbert/",
-        "what": "Address, phone, TMS, Spravato, ketamine, medication management"
+        "what": "Address, phone, TMS, ketamine, medication management"
       },
       {
         "title": "Bella Vida homepage",
@@ -1321,7 +1259,6 @@
     "website": "https://americantmsclinics.com",
     "services": {
       "tms": true,
-      "spravato": null,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1344,7 +1281,6 @@
     "ages": null,
     "insuranceNote": "Says most major insurance plans and all forms of Medicare are accepted; does not accept AHCCCS; self-pay for non-covered conditions",
     "freeConsult": true,
-    "spravatoConfirmedBy": null,
     "npi": "1972364149",
     "verification": "two-source",
     "sources": [
@@ -1375,7 +1311,6 @@
     "website": "https://scottsdaletmstherapy.com",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1391,25 +1326,18 @@
       "anxiety disorders",
       "OCD",
       "late-life depression",
-      "nicotine dependence",
-      "Spravato: treatment-resistant depression"
+      "nicotine dependence"
     ],
     "ages": "Site says care is for adults 18 and older",
     "insuranceNote": "Says in-network with all BCBS plans and nearly all major insurance plans, except the UHC AHCCCS plan",
     "freeConsult": false,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1588496772",
     "verification": "two-source",
     "sources": [
       {
         "title": "Clinic homepage",
         "url": "https://scottsdaletmstherapy.com",
-        "what": "Address, phone, TMS conditions, Spravato, insurance, $200 private-pay initial consultation"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://scottsdaletmstherapy.com/spravato-scottsdale/",
-        "what": "\"Every dose is given in-clinic, under direct medical supervision, as part of a REMS-certified program\""
+        "what": "Address, phone, TMS conditions, insurance, $200 private-pay initial consultation"
       },
       {
         "title": "NPI Registry: Scottsdale TMS LLC",
@@ -1433,7 +1361,6 @@
     "website": "https://www.unchainedwc.com/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": true,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1441,26 +1368,17 @@
     },
     "tmsDevices": [],
     "tmsProtocols": [],
-    "conditionsListed": [
-      "Spravato: treatment-resistant depression",
-      "Spravato: MDD with suicidal ideation"
-    ],
+    "conditionsListed": [],
     "ages": null,
-    "insuranceNote": "Says TMS and Spravato are covered by most major plans incl. UHC, Aetna, Cigna, BCBS, Medicare; Spravato page adds Tricare, TriWest; IV ketamine typically self-pay",
+    "insuranceNote": "Says TMS is covered by most major plans incl. UHC, Aetna, Cigna, BCBS, Medicare; IV ketamine typically self-pay",
     "freeConsult": true,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1578274346",
     "verification": "two-source",
     "sources": [
       {
         "title": "Clinic homepage",
         "url": "https://www.unchainedwc.com/",
-        "what": "Address, phone, TMS, Spravato, IV ketamine, psychiatry, free consultation, insurance"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://www.unchainedwc.com/spravato/",
-        "what": "'administered in-office by our REMS-certified clinical team'"
+        "what": "Address, phone, TMS, IV ketamine, psychiatry, free consultation, insurance"
       },
       {
         "title": "NPI Registry: Unchained-Gilbert LLC",
@@ -1484,7 +1402,6 @@
     "website": "https://lighthousepsychiatry.com/gilbert-arizona/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1496,14 +1413,13 @@
     "ages": null,
     "insuranceNote": null,
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": "1326596719",
     "verification": "two-source",
     "sources": [
       {
         "title": "Lighthouse Gilbert location page",
         "url": "https://lighthousepsychiatry.com/gilbert-arizona/",
-        "what": "Address, TMS, Spravato, ketamine, medication management, in-person and telehealth"
+        "what": "Address, TMS, ketamine, medication management, in-person and telehealth"
       },
       {
         "title": "Lighthouse homepage",
@@ -1532,7 +1448,6 @@
     "website": "https://lighthousepsychiatry.com/scottsdale-arizona/",
     "services": {
       "tms": true,
-      "spravato": true,
       "ivKetamine": null,
       "psychiatry": true,
       "medicationManagement": true,
@@ -1544,14 +1459,13 @@
     "ages": null,
     "insuranceNote": null,
     "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
     "npi": null,
     "verification": "single-source",
     "sources": [
       {
         "title": "Lighthouse Scottsdale location page",
         "url": "https://lighthousepsychiatry.com/scottsdale-arizona/",
-        "what": "Address, TMS, EEG-guided TMS, Spravato, ketamine, medication management, in-person and telehealth"
+        "what": "Address, TMS, EEG-guided TMS, ketamine, medication management, in-person and telehealth"
       },
       {
         "title": "Lighthouse homepage",
@@ -1561,155 +1475,5 @@
     ],
     "lastVerified": "2026-12-07",
     "published": false
-  },
-  {
-    "id": "phoenix-pointe-psychiatry-tempe",
-    "organization": "Phoenix Pointe Psychiatry",
-    "locationName": "Tempe",
-    "featured": false,
-    "address": "1845 E Broadway Rd, Suite 113",
-    "city": "Tempe",
-    "state": "AZ",
-    "zip": "85282",
-    "phone": "(480) 378-6323",
-    "website": "https://www.phoenixpointepsychiatry.com/service/spravato-esketamine",
-    "services": {
-      "tms": null,
-      "spravato": true,
-      "ivKetamine": null,
-      "psychiatry": true,
-      "medicationManagement": true,
-      "telehealth": true
-    },
-    "tmsDevices": [],
-    "tmsProtocols": [],
-    "conditionsListed": [
-      "treatment-resistant depression",
-      "MDD with acute suicidal ideation or behavior"
-    ],
-    "ages": "Practice says it cares for children, adolescents and adults; Spravato for adults",
-    "insuranceNote": "Says it accepts most commercial insurance; may be out-of-network for some plans; cash pay available",
-    "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
-    "npi": "1063125664",
-    "verification": "two-source",
-    "sources": [
-      {
-        "title": "Clinic homepage",
-        "url": "https://phoenixpointepsychiatry.com",
-        "what": "Tempe and Gilbert addresses, phone, psychiatry, medication management, telehealth throughout Arizona, insurance"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://www.phoenixpointepsychiatry.com/service/spravato-esketamine",
-        "what": "Spravato administered in a safe environment; REMS; conditions"
-      },
-      {
-        "title": "NPI Registry: Phoenix Pointe Psychiatry LLC",
-        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=PHOENIX%20POINTE*&state=AZ&limit=50",
-        "what": "NPI 1063125664 at 1845 E Broadway Rd Ste 113"
-      }
-    ],
-    "lastVerified": "2026-12-07",
-    "published": true
-  },
-  {
-    "id": "alevea-mental-health-tempe",
-    "organization": "Alevea Mental Health",
-    "locationName": "Tempe",
-    "featured": false,
-    "address": "2034 E Southern Ave, Units D, E, F",
-    "city": "Tempe",
-    "state": "AZ",
-    "zip": "85282",
-    "phone": "(480) 923-6200",
-    "website": "https://www.aleveamentalhealth.com/spravato",
-    "services": {
-      "tms": null,
-      "spravato": true,
-      "ivKetamine": true,
-      "psychiatry": true,
-      "medicationManagement": true,
-      "telehealth": true
-    },
-    "tmsDevices": [],
-    "tmsProtocols": [],
-    "conditionsListed": [],
-    "ages": "Spravato for eligible adults",
-    "insuranceNote": "Says most major insurance plans accepted; Spravato page names UnitedHealthcare, BCBS of Arizona, Aetna, Cigna (prior authorization typical); self-pay and student discounts",
-    "freeConsult": null,
-    "spravatoConfirmedBy": "clinic website only",
-    "npi": "1619482478",
-    "verification": "two-source",
-    "sources": [
-      {
-        "title": "Clinic homepage",
-        "url": "https://www.aleveamentalhealth.com",
-        "what": "'Alevea provides medically supervised Spravato treatment and IV ketamine therapy for eligible adults at our Tempe clinic'; address, phone, telehealth"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://www.aleveamentalhealth.com/spravato",
-        "what": "In-office Spravato at Tempe clinic; REMS certified; names UHC, BCBS of Arizona, Aetna, Cigna"
-      },
-      {
-        "title": "NPI Registry: Alevea Mental Health LLC",
-        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=ALEVEA*&state=AZ&limit=50",
-        "what": "NPI 1619482478 at 2034 E Southern Ave"
-      }
-    ],
-    "lastVerified": "2026-12-07",
-    "published": true
-  },
-  {
-    "id": "kadelyx-health-phoenix",
-    "organization": "Kadelyx Health",
-    "locationName": "Phoenix",
-    "featured": false,
-    "address": "3601 N 44th St",
-    "city": "Phoenix",
-    "state": "AZ",
-    "zip": "85018",
-    "phone": "(602) 206-4980",
-    "website": "https://kadelyx.com/spravato/",
-    "services": {
-      "tms": false,
-      "spravato": true,
-      "ivKetamine": true,
-      "psychiatry": null,
-      "medicationManagement": null,
-      "telehealth": null
-    },
-    "tmsDevices": [],
-    "tmsProtocols": [],
-    "conditionsListed": [
-      "treatment-resistant depression",
-      "MDD with suicidal thoughts"
-    ],
-    "ages": null,
-    "insuranceNote": "Spravato page lists BCBS of Arizona, UnitedHealthcare, Aetna; ketamine treatments self-pay; CareCredit",
-    "freeConsult": true,
-    "spravatoConfirmedBy": "clinic website only",
-    "npi": "1366247298",
-    "verification": "two-source",
-    "sources": [
-      {
-        "title": "Clinic homepage",
-        "url": "https://kadelyx.com",
-        "what": "Address, phone, IV ketamine, Spravato, free consultation"
-      },
-      {
-        "title": "Clinic Spravato page",
-        "url": "https://kadelyx.com/spravato/",
-        "what": "'Every Spravato session is conducted in a calm, monitored setting'; insurance"
-      },
-      {
-        "title": "NPI Registry: Kadelyx Health LLC",
-        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=KADELYX*&state=AZ&limit=50",
-        "what": "NPI 1366247298, same address"
-      }
-    ],
-    "lastVerified": "2026-12-07",
-    "published": true
   }
 ]

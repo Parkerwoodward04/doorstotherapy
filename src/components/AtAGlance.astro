@@ -1,7 +1,7 @@
 ---
 /** Numbers panel at the top of a directory page. Built from the listings, so it never drifts from them. */
 import { glance, formatCheck, type Clinic } from '../lib/directory';
-interface Props { clinics: Clinic[]; focus: 'tms' | 'spravato' }
+interface Props { clinics: Clinic[]; focus: 'tms' }
 const { clinics, focus } = Astro.props;
 const g = glance(clinics);
 ---

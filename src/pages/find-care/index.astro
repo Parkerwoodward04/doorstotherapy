@@ -7,12 +7,12 @@ import { metros, publishedClinics } from '../../lib/directory';
 
 const count = publishedClinics('phoenix', () => true).length;
 ---
-<BaseLayout title="Find care: a hand-checked clinic directory" description="A small, hand-checked directory of TMS clinics and Spravato treatment centers, starting with the Phoenix metro. No paid listings, no reviews.">
+<BaseLayout title="Find care: a hand-checked clinic directory" description="A small, hand-checked directory of TMS clinics, starting with the Phoenix metro. No paid listings, no reviews.">
   <div class="page directory">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }]} />
     <h1>Find care</h1>
     <p class="lede">
-      A small directory of clinics that offer TMS and Spravato, checked by hand. It starts with one area so every listing
+      A small directory of clinics that offer TMS, checked by hand. It starts with one area so every listing
       can be checked properly.
     </p>
     <Photo image="phoenix" ratio={2.6} maxWidth={760} eager class="photo banner-photo narrow" />
@@ -21,7 +21,7 @@ const count = publishedClinics('phoenix', () => true).length;
       <li>
         <a class="door" href="/find-care/phoenix/">
           <span class="door-title">{metros.phoenix.name}</span>
-          <span class="door-blurb">TMS clinics and Spravato treatment centers in Phoenix, Scottsdale, Tempe, Mesa, Gilbert and nearby.</span>
+          <span class="door-blurb">TMS clinics in Phoenix, Scottsdale, Mesa, Gilbert and nearby.</span>
           <span class="door-more">{count} locations<span aria-hidden="true"> →</span></span>
         </a>
       </li>

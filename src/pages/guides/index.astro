@@ -8,7 +8,7 @@ import { sections, sectionIds } from '../../site.config';
 const guides = await getGuides();
 const groups = sectionIds.map((id) => ({ id, ...sections[id], guides: guidesInSection(guides, id) })).filter((g) => g.guides.length);
 ---
-<BaseLayout title="All guides" description="Every Doors to Therapy guide, grouped by where you are: getting care, when meds don't work, TMS, ketamine, Spravato and insurance.">
+<BaseLayout title="All guides" description="Every Doors to Therapy guide, grouped by where you are: getting care, when meds don't work, TMS, ketamine and insurance.">
   <div class="page">
     <h1>All guides</h1>
     <p class="lede">Plain-language answers to the questions people ask when they're looking for mental health care.</p>

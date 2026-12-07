@@ -37,6 +37,11 @@ if (bad.length) {
   throw new Error(`Guide "${guide.id}": every Serenity mention needs "(my employer)" right after it. Fix: ${bad.join(' | ')}`);
 }
 
+// Parker asked to keep Spravato off the site (Dec 7, 2026). Serenity doesn't offer it.
+if (/spravato|esketamine/i.test(JSON.stringify(d) + (guide.body ?? ''))) {
+  throw new Error(`Guide "${guide.id}" mentions Spravato or esketamine. Leave it off the site.`);
+}
+
 const { Content, headings } = await render(guide);
 const toc = headings.filter((h) => h.depth === 2);
 const url = new URL(guideUrl(guide), site.url).href;

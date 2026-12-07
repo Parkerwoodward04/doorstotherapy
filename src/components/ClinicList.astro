@@ -4,7 +4,7 @@ import { insurers, insurersNamed, type Clinic } from '../lib/directory';
 
 interface Props {
   clinics: Clinic[];
-  focus: 'tms' | 'spravato';
+  focus: 'tms';
   campaign: string;
 }
 const { clinics, focus, campaign } = Astro.props;
@@ -43,7 +43,6 @@ const others = clinics.filter((c) => !c.featured);
     </select>
   </label>
   {focus === 'tms' && <label class="check"><input type="checkbox" name="deep" /> Deep TMS</label>}
-  {focus === 'tms' && <label class="check"><input type="checkbox" name="spravato" /> Also lists Spravato</label>}
   <label class="check"><input type="checkbox" name="ketamine" /> Also lists IV ketamine</label>
   <p class="filter-count" aria-live="polite" data-count>{clinics.length} locations</p>
 </form>
@@ -89,7 +88,6 @@ const others = clinics.filter((c) => !c.featured);
           (!city || d.city === city) &&
           (!ins || (d.insurers ?? '').split(' ').includes(ins)) &&
           (!fd.get('deep') || d.deep === '1') &&
-          (!fd.get('spravato') || d.spravato === '1') &&
           (!fd.get('ketamine') || d.ketamine === '1');
         card.hidden = !ok;
         if (ok) shown++;

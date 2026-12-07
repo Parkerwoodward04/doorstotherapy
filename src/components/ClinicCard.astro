@@ -4,14 +4,13 @@ import { clinicWebsite, mapLink, telLink, insurersNamed, isDeepTms, formatCheck,
 interface Props {
   clinic: Clinic;
   /** Which directory page this card is on: changes which details lead. */
-  focus: 'tms' | 'spravato';
+  focus: 'tms';
   campaign: string;
 }
 const { clinic: c, focus, campaign } = Astro.props;
 
 const offers: string[] = [];
 if (c.services.tms) offers.push('TMS');
-if (c.services.spravato) offers.push('Spravato');
 if (c.services.ivKetamine) offers.push('IV ketamine');
 if (c.services.psychiatry) offers.push('Psychiatry');
 if (c.services.medicationManagement) offers.push('Medication management');
@@ -25,7 +24,6 @@ const name = c.featured ? `${c.organization} (my employer)` : c.organization;
   id={c.id}
   data-city={c.city}
   data-deep={isDeepTms(c) ? '1' : '0'}
-  data-spravato={c.services.spravato ? '1' : '0'}
   data-ketamine={c.services.ivKetamine ? '1' : '0'}
   data-insurers={insurersNamed(c).join(' ')}
 >
@@ -49,14 +47,6 @@ const name = c.featured ? `${c.organization} (my employer)` : c.organization;
         <dt>TMS device</dt>
         <dd>{c.tmsDevices.length ? c.tmsDevices.join(', ') : 'Not named on the clinic\'s site'}</dd>
         {c.tmsProtocols.length > 0 && (<><dt>TMS types listed</dt><dd>{c.tmsProtocols.join(', ')}</dd></>)}
-      </>
-    )}
-    {focus === 'spravato' && (
-      <>
-        <dt>Spravato</dt>
-        <dd>
-          Listed on the clinic's website. Certification not yet confirmed with the clinic or the Spravato locator.
-        </dd>
       </>
     )}
     {c.conditionsListed.length > 0 && (<><dt>Conditions the clinic lists</dt><dd>{c.conditionsListed.join(', ')}</dd></>)}

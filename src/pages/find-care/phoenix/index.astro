@@ -6,13 +6,12 @@ import Photo from '../../../components/Photo.astro';
 import { publishedClinics } from '../../../lib/directory';
 
 const tms = publishedClinics('phoenix', (c) => c.services.tms === true);
-const spravato = publishedClinics('phoenix', (c) => c.services.spravato === true);
-const cities = [...new Set([...tms, ...spravato].map((c) => c.city))].sort();
+const cities = [...new Set(tms.map((c) => c.city))].sort();
 ---
-<BaseLayout title="Find TMS and Spravato care in the Phoenix area" description="A hand-checked directory of TMS clinics and Spravato treatment centers across the Phoenix metro, with what to ask before you call.">
+<BaseLayout title="Find TMS care in the Phoenix area" description="A hand-checked directory of TMS clinics across the Phoenix metro, with what to ask before you call.">
   <div class="page directory">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }]} />
-    <h1>Find TMS and Spravato care in the Phoenix area</h1>
+    <h1>Find TMS care in the Phoenix area</h1>
     <p class="lede">
       For when your medication hasn't worked and you want to know who nearby offers the next options.
       Every listing was checked by hand, and nobody pays to be here.
@@ -28,19 +27,12 @@ const cities = [...new Set([...tms, ...spravato].map((c) => c.city))].sort();
           <span class="door-more">{tms.length} locations<span aria-hidden="true"> →</span></span>
         </a>
       </li>
-      <li>
-        <a class="door" href="/find-care/phoenix/spravato/">
-          <span class="door-title">Spravato treatment centers</span>
-          <span class="door-blurb">Esketamine nasal spray, given and monitored in a certified clinic.</span>
-          <span class="door-more">{spravato.length} locations<span aria-hidden="true"> →</span></span>
-        </a>
-      </li>
     </ul>
 
     <div class="prose">
-      <h2>Which one should I look at?</h2>
+      <h2>Before you look</h2>
       <p>
-        TMS and Spravato are both used for depression that hasn't improved with antidepressants, and both usually need
+        TMS is usually for depression that hasn't improved with antidepressants, and it usually needs
         a psychiatrist's order and your insurance's approval first. If you haven't seen a psychiatrist yet, start with
         <a href="/getting-care/first-psychiatrist-appointment/">what happens at a first psychiatry appointment</a>, or read
         <a href="/compare/therapy-vs-psychiatry-vs-tms/">therapy vs. psychiatry vs. TMS</a>.

@@ -104,11 +104,6 @@ export const sections = {
     door: 'I want to understand ketamine',
     blurb: 'IV ketamine for depression: what it is, what it is not, and the questions to ask.',
   },
-  spravato: {
-    title: 'Spravato',
-    door: 'I want to understand Spravato',
-    blurb: 'Esketamine nasal spray: how treatment days work, safety rules and cost.',
-  },
   insurance: {
     title: 'Insurance',
     door: 'I have insurance questions',

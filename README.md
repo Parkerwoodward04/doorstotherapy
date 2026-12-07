@@ -105,7 +105,7 @@ Each guide is a Markdown file in `src/content/guides/`. The top of the file hold
 ```yaml
 title: "Does TMS hurt? What it feels like, session by session"
 description: "140 to 160 characters for Google's search results."
-section: tms            # getting-care, when-meds-dont-work, tms, ketamine, spravato, insurance or compare
+section: tms            # getting-care, when-meds-dont-work, tms, ketamine, insurance or compare
 targetKeyword: does tms hurt
 updated: 2026-12-10
 draft: true             # stays off the live site until you set it to false
@@ -145,7 +145,8 @@ Every page gets the 988 crisis box, the medical disclaimer and a Disclosure link
 
 ### Writing rules (from the research doc's compliance checklist)
 
-- Say "FDA-cleared" for TMS devices and name the device; say "FDA-approved" for Spravato.
+- Say "FDA-cleared" for TMS devices and name the device.
+- Leave Spravato off the site: no guides, listings or filters for it (Parker, Dec 7, 2026). The build stops if a guide mentions it.
 - Call IV ketamine for depression off-label.
 - Never write cure, guaranteed, painless, no side effects or works for everyone, and never quote a success rate without a source.
 - Never use anything from real patient calls. Patient stories only with written consent.
