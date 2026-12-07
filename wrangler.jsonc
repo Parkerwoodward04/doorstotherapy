@@ -1,0 +1,15 @@
+// Cloudflare settings for doorstotherapy.com.
+// The site is fully static: Astro builds it into dist/, and Cloudflare serves those files as they are.
+// Keeping this file in the repo stops Cloudflare from adding its own server setup on each build.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "doorstotherapy",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  // Keeps the free preview address (doorstotherapy.<account>.workers.dev) on.
+  "workers_dev": true
+}
