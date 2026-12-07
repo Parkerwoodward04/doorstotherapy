@@ -30,7 +30,7 @@ if (focus === 'tms') {
 } else {
   atSome('Also TMS', share((c) => !!c.services.tms));
 }
-atSome('Medication management', share((c) => !!(c.services.medicationManagement || c.services.psychiatry)));
+atSome('Medication management', share((c) => !!c.services.medicationManagement));
 atSome('Telehealth', share((c) => !!c.services.telehealth));
 
 // Insurance the practice names on its own site, across its locations: "Aetna, Cigna, Medicare +3".

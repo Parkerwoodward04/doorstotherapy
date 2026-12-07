@@ -365,8 +365,7 @@ main:focus { outline: none; }
 /* Directory, Dec 2026 rework: one filter bar, short practice cards, details behind a tap. */
 .filters { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.7rem 0.9rem; margin: 1.25rem 0 0.4rem; }
 .filter-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
-.filters .sel { flex: 1 1 12rem; min-height: 0; }
-.filters .sel select { width: 100%; min-height: 44px; font-weight: 600; }
+.filters select.sel { flex: 1 1 10rem; min-width: 0; min-height: 44px; font-weight: 600; }
 .toggle { position: relative; min-height: 0 !important; }
 .toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .toggle span { display: inline-flex; align-items: center; min-height: 40px; padding: 0 0.9rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-weight: 600; font-size: 0.92rem; cursor: pointer; }

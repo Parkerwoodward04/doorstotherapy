@@ -26,20 +26,14 @@ const others = practices.filter((p) => !p[0].featured).sort((a, b) => a[0].organ
 ---
 <form class="filters" id="clinics" aria-label="Filter clinics" data-clinic-filters>
   <div class="filter-row">
-    <label class="sel">
-      <span class="sr-only">City</span>
-      <select name="city" aria-label="City">
+    <select class="sel" name="city" aria-label="City">
         <option value="">All cities</option>
         {cities.map((c) => <option value={c}>{c}</option>)}
-      </select>
-    </label>
-    <label class="sel">
-      <span class="sr-only">Insurance</span>
-      <select name="insurance" aria-label="Insurance the clinic names">
+    </select>
+    <select class="sel" name="insurance" aria-label="Insurance the clinic names">
         <option value="">Any insurance</option>
         {insurerOptions.map((i) => <option value={i.id}>{i.label}</option>)}
-      </select>
-    </label>
+    </select>
   </div>
   <div class="filter-row chips-row">
     {focus === 'tms' && <label class="toggle"><input type="checkbox" name="deep" /><span>Deep TMS</span></label>}
