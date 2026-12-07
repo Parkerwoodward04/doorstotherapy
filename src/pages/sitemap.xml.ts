@@ -3,7 +3,7 @@ import { getGuides, guideUrl, guidesInSection } from '../lib/guides';
 import { site, sectionIds } from '../site.config';
 
 // Only live pages go in the sitemap: drafts and pages waiting for review are left out.
-const staticPages = ['/', '/guides/', '/newsletter/', '/about/', '/editorial-policy/', '/medical-review/', '/disclosure/', '/medical-disclaimer/', '/privacy/', '/find-care/', '/find-care/phoenix/', '/find-care/phoenix/tms/', '/find-care/how-it-works/'];
+const staticPages = ['/', '/guides/', '/newsletter/', '/about/', '/editorial-policy/', '/medical-review/', '/disclosure/', '/medical-disclaimer/', '/privacy/', '/find-care/', '/find-care/phoenix/', '/find-care/phoenix/tms/', '/find-care/phoenix/ketamine/', '/find-care/how-it-works/'];
 
 export const GET: APIRoute = async () => {
   const guides = await getGuides({ includeDrafts: false });

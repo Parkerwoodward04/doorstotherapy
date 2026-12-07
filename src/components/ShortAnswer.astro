@@ -3,13 +3,13 @@
 interface Props { points: string[]; section: string }
 const { points, section } = Astro.props;
 
-// The directory covers Phoenix-area TMS clinics only, so point each section at the closest page.
+// The directory covers Phoenix-area TMS and IV ketamine clinics only, so point each section at the closest page.
 const directory: Record<string, { href: string; text: string }> = {
   tms: { href: '/find-care/phoenix/tms/', text: 'Looking for TMS near Phoenix? See the checked clinic list' },
   insurance: { href: '/find-care/phoenix/tms/', text: 'Near Phoenix? See what each TMS clinic says about insurance' },
-  'when-meds-dont-work': { href: '/find-care/phoenix/tms/', text: 'Near Phoenix? See checked TMS clinics' },
+  'when-meds-dont-work': { href: '/find-care/phoenix/', text: 'Near Phoenix? See checked TMS and IV ketamine clinics' },
   compare: { href: '/find-care/phoenix/tms/', text: 'Near Phoenix? See checked TMS clinics' },
-  ketamine: { href: '/find-care/phoenix/', text: 'Near Phoenix? See checked clinics' },
+  ketamine: { href: '/find-care/phoenix/ketamine/', text: 'Looking for IV ketamine near Phoenix? See the checked clinic list' },
   'getting-care': { href: '/find-care/phoenix/', text: 'Near Phoenix? See checked clinics, most of which also list psychiatry' },
 };
 const link = directory[section] ?? { href: '/find-care/', text: 'Find care near you' };

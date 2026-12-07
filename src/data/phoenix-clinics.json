@@ -1475,5 +1475,308 @@
     ],
     "lastVerified": "2026-12-07",
     "published": false
+  },
+  {
+    "id": "kadelyx-health-phoenix",
+    "organization": "Kadelyx Health",
+    "locationName": "Phoenix",
+    "featured": false,
+    "address": "3601 N 44th St",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85018",
+    "phone": "(602) 206-4980",
+    "website": "https://kadelyx.com",
+    "services": {
+      "tms": false,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "anxiety",
+      "PTSD",
+      "OCD",
+      "postpartum depression",
+      "chronic pain"
+    ],
+    "ages": null,
+    "insuranceNote": "Says ketamine treatments are self-pay for now; CareCredit accepted",
+    "freeConsult": true,
+    "npi": "1366247298",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://kadelyx.com",
+        "what": "Address, phone, IV ketamine infusions, conditions, self-pay, free consultation"
+      },
+      {
+        "title": "NPI Registry: Kadelyx Health LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=KADELYX*&state=AZ&limit=50",
+        "what": "NPI 1366247298, same address and phone"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "alevea-mental-health-tempe",
+    "organization": "Alevea Mental Health",
+    "locationName": "Tempe",
+    "featured": false,
+    "address": "2034 E Southern Ave, Units D, E, F",
+    "city": "Tempe",
+    "state": "AZ",
+    "zip": "85282",
+    "phone": "(480) 923-6200",
+    "website": "https://www.aleveamentalhealth.com/ketamine",
+    "services": {
+      "tms": null,
+      "ivKetamine": true,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression"
+    ],
+    "ages": "IV ketamine page says it is for screened adults",
+    "insuranceNote": "Says IV ketamine for psychiatric care is often self-pay; insurance may cover the psychiatric evaluation",
+    "freeConsult": null,
+    "npi": "1619482478",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://www.aleveamentalhealth.com",
+        "what": "Address, phone, IV ketamine at the Tempe clinic, psychiatry, medication management, telehealth"
+      },
+      {
+        "title": "Clinic IV ketamine page",
+        "url": "https://www.aleveamentalhealth.com/ketamine",
+        "what": "IV ketamine infusions at the Tempe clinic, screened adults, often self-pay"
+      },
+      {
+        "title": "NPI Registry: Alevea Mental Health LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=ALEVEA*&state=AZ&limit=50",
+        "what": "NPI 1619482478 at 2034 E Southern Ave, Tempe"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "advanced-wellness-pain-scottsdale",
+    "organization": "Advanced Wellness and Pain",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "5111 N Scottsdale Rd, Suite 105",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85250",
+    "phone": "(480) 253-9710",
+    "website": "https://advancedwellnessandpain.com/ketamine-treatments/",
+    "services": {
+      "tms": null,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "anxiety",
+      "PTSD",
+      "chronic pain"
+    ],
+    "ages": null,
+    "insuranceNote": "Says it gives a superbill you may be able to submit to your insurer; no plans named",
+    "freeConsult": true,
+    "npi": "1457022063",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://advancedwellnessandpain.com",
+        "what": "Address, phone, ketamine infusions given by anesthesiologists, conditions, superbill, free phone consultation"
+      },
+      {
+        "title": "NPI Registry: Advanced Wellness and Pain",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=ADVANCED%20WELLNESS*&state=AZ&limit=50",
+        "what": "NPI 1457022063 at 5111 N Scottsdale Rd, Suite 105"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "advanced-wellness-pain-gilbert",
+    "organization": "Advanced Wellness and Pain",
+    "locationName": "Gilbert",
+    "featured": false,
+    "address": "2730 S Val Vista Dr, Building 8N, Suite 143",
+    "city": "Gilbert",
+    "state": "AZ",
+    "zip": "85295",
+    "phone": "(480) 256-9322",
+    "website": "https://advancedwellnessandpain.com/ketamine-treatment-gilbert/",
+    "services": {
+      "tms": null,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression",
+      "anxiety",
+      "PTSD",
+      "chronic pain"
+    ],
+    "ages": null,
+    "insuranceNote": null,
+    "freeConsult": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://advancedwellnessandpain.com",
+        "what": "Gilbert address and phone"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false,
+    "notes": "No NPI record or other second source found for the Gilbert address yet."
+  },
+  {
+    "id": "arizona-ketamine-specialists-glendale",
+    "organization": "Arizona Ketamine Specialists",
+    "locationName": "Glendale",
+    "featured": false,
+    "address": "18205 N 51st Ave, Suite 105",
+    "city": "Glendale",
+    "state": "AZ",
+    "zip": "85308",
+    "phone": "(623) 688-8531",
+    "website": "https://arizonaketaminespecialists.com",
+    "services": {
+      "tms": null,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "treatment-resistant depression",
+      "anxiety",
+      "mood disorders"
+    ],
+    "ages": null,
+    "insuranceNote": null,
+    "freeConsult": true,
+    "npi": "1255937439",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://arizonaketaminespecialists.com",
+        "what": "Address, phone, ketamine infusion therapy, conditions, free consultation"
+      },
+      {
+        "title": "NPI Registry: Arizona Ketamine Specialists LLC",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=ARIZONA%20KETAMINE*&state=AZ&limit=50",
+        "what": "NPI 1255937439, same address and phone, listed as an infusion therapy clinic"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": true
+  },
+  {
+    "id": "scottsdale-ketamine-clinic-scottsdale",
+    "organization": "Scottsdale Ketamine Clinic",
+    "locationName": "Scottsdale",
+    "featured": false,
+    "address": "3301 N Miller Rd, Unit 170",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85251",
+    "phone": "(480) 613-3226",
+    "website": "https://scottsdaleketamineclinic.com",
+    "services": {
+      "tms": null,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [],
+    "ages": null,
+    "insuranceNote": null,
+    "freeConsult": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://scottsdaleketamineclinic.com",
+        "what": "Address, phone, ketamine infusion therapy"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false,
+    "notes": "No NPI record found under this name yet."
+  },
+  {
+    "id": "scottsdale-ketamine-clinic-ahwatukee",
+    "organization": "Scottsdale Ketamine Clinic",
+    "locationName": "Ahwatukee",
+    "featured": false,
+    "address": "16515 S 40th St, Suite 109",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85048",
+    "phone": "(480) 613-3226",
+    "website": "https://scottsdaleketamineclinic.com",
+    "services": {
+      "tms": null,
+      "ivKetamine": true,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [],
+    "tmsProtocols": [],
+    "conditionsListed": [],
+    "ages": null,
+    "insuranceNote": null,
+    "freeConsult": null,
+    "npi": null,
+    "verification": "single-source",
+    "sources": [
+      {
+        "title": "Clinic homepage",
+        "url": "https://scottsdaleketamineclinic.com",
+        "what": "Address, phone, ketamine infusion therapy"
+      }
+    ],
+    "lastVerified": "2026-12-07",
+    "published": false,
+    "notes": "No NPI record found under this name yet."
   }
 ]

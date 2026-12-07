@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import CrisisBox from '../../../components/CrisisBox.astro';
+import Photo from '../../../components/Photo.astro';
+import EmployerNote from '../../../components/EmployerNote.astro';
+import ClinicList from '../../../components/ClinicList.astro';
+import AtAGlance from '../../../components/AtAGlance.astro';
+import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
+import { site } from '../../../site.config';
+
+const clinics = publishedClinics('phoenix', (c) => c.services.ivKetamine === true);
+const waiting = waitingClinics('phoenix', (c) => c.services.ivKetamine === true);
+const title = 'IV ketamine clinics in the Phoenix area';
+const description = `${clinics.length} clinic locations across Phoenix, Scottsdale, Tempe, Mesa, Gilbert and nearby that list IV ketamine infusions, each checked against two sources, with what to ask before you call.`;
+const url = new URL('/find-care/phoenix/ketamine/', site.url).href;
+const orgs = new Set(clinics.map((c) => c.organization)).size;
+---
+<BaseLayout title={title} description={description} schema={[clinicListSchema(title, url, clinics)]}>
+  <div class="page directory">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }, { name: 'IV ketamine', href: '/find-care/phoenix/ketamine/' }]} />
+    <h1>{title}</h1>
+    <p class="lede">
+      {clinics.length} locations from {orgs} practices that list IV ketamine infusions on their own websites.
+      Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}.
+    </p>
+    <AtAGlance clinics={clinics} focus="ketamine" />
+    <CrisisBox compact />
+    <EmployerNote />
+    <p class="small jump-line">New to this? <a href="#before-you-call">Questions to ask before you call</a> are below the list.</p>
+
+    <ClinicList clinics={clinics} focus="ketamine" campaign="directory-phoenix-ketamine" />
+
+    <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />
+    <div class="prose">
+      <h2 id="before-you-call">Before you call an IV ketamine clinic</h2>
+      <p>
+        IV ketamine isn't FDA-approved for depression. Clinics that offer it for mental health use it off-label, and it's often
+        self-pay, so ask about the full cost up front. These questions help you compare clinics:
+      </p>
+      <ul>
+        <li>Who decides whether I'm a good fit, and what does the screening involve?</li>
+        <li>Who gives the infusion, and who watches me during and after it?</li>
+        <li>What does a full series cost, and what's included? Do you give a superbill for my insurance?</li>
+        <li>Will you work with my psychiatrist or therapist?</li>
+        <li>Will I need someone to drive me home?</li>
+      </ul>
+      <p>
+        Still deciding where to start? Read <a href="/when-meds-dont-work/antidepressants-not-working/">what to do when antidepressants stop working</a>
+        or <a href="/getting-care/first-psychiatrist-appointment/">what happens at a first psychiatry appointment</a>.
+      </p>
+    </div>
+
+    <p class="small directory-foot">
+      Listings show what each clinic says on its own website, checked on the date shown. Call the clinic to confirm before you go.
+      {waiting > 0 && ` ${waiting} more locations are waiting for a second source before they're added.`}
+      No one pays to be listed or to rank higher. <a href="/find-care/how-it-works/">How this directory works</a>.
+    </p>
+  </div>
+</BaseLayout>

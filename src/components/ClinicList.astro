@@ -4,7 +4,7 @@ import { insurers, insurersNamed, type Clinic } from '../lib/directory';
 
 interface Props {
   clinics: Clinic[];
-  focus: 'tms';
+  focus: 'tms' | 'ketamine';
   campaign: string;
 }
 const { clinics, focus, campaign } = Astro.props;
@@ -43,12 +43,14 @@ const others = clinics.filter((c) => !c.featured);
     </select>
   </label>
   {focus === 'tms' && <label class="check"><input type="checkbox" name="deep" /> Deep TMS</label>}
-  <label class="check"><input type="checkbox" name="ketamine" /> Also lists IV ketamine</label>
+  {focus === 'tms' && <label class="check"><input type="checkbox" name="ketamine" /> Also lists IV ketamine</label>}
+  {focus === 'ketamine' && <label class="check"><input type="checkbox" name="tms" /> Also lists TMS</label>}
   <p class="filter-count" aria-live="polite" data-count>{clinics.length} locations</p>
 </form>
 <p class="filter-note small">
     The insurance filter only matches plans a clinic names on its own website. Many clinics say they take
     "most major plans" without naming them, so call to check yours.
+    {focus === 'ketamine' && ' For IV ketamine, a plan a clinic names may cover its other services but not the infusions, which are often self-pay.'}
 </p>
 
 {featured.length > 0 && (
@@ -88,7 +90,8 @@ const others = clinics.filter((c) => !c.featured);
           (!city || d.city === city) &&
           (!ins || (d.insurers ?? '').split(' ').includes(ins)) &&
           (!fd.get('deep') || d.deep === '1') &&
-          (!fd.get('ketamine') || d.ketamine === '1');
+          (!fd.get('ketamine') || d.ketamine === '1') &&
+          (!fd.get('tms') || d.tms === '1');
         card.hidden = !ok;
         if (ok) shown++;
       }

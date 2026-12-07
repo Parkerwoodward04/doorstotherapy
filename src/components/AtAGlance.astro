@@ -1,7 +1,7 @@
 ---
 /** Numbers panel at the top of a directory page. Built from the listings, so it never drifts from them. */
 import { glance, formatCheck, type Clinic } from '../lib/directory';
-interface Props { clinics: Clinic[]; focus: 'tms' }
+interface Props { clinics: Clinic[]; focus: 'tms' | 'ketamine' }
 const { clinics, focus } = Astro.props;
 const g = glance(clinics);
 ---
@@ -12,7 +12,8 @@ const g = glance(clinics);
     <div><dt>Practices</dt><dd>{g.practices}</dd></div>
     <div><dt>Cities</dt><dd>{g.cities.length}</dd></div>
     {focus === 'tms' && <div><dt>List Deep TMS</dt><dd>{g.deepTms}</dd></div>}
-    <div><dt>Name Medicare</dt><dd>{g.medicare}</dd></div>
+    {focus === 'tms' && <div><dt>Name Medicare</dt><dd>{g.medicare}</dd></div>}
+    {focus === 'ketamine' && <div><dt>Also list TMS</dt><dd>{clinics.filter((c) => c.services.tms).length}</dd></div>}
   </dl>
   <p class="small">
     Most locations: {g.cities.slice(0, 3).map(([city, n]) => `${city} (${n})`).join(', ')}.
