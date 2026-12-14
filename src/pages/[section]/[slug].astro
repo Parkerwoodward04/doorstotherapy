@@ -89,9 +89,12 @@ const schema: object[] = [
   <div class="page guide">
     {!live && (
       <div class="draft-banner" role="note">
-        <strong>{d.medical && d.review.status !== 'reviewed' ? 'Draft, pending clinical review.' : 'Draft for review.'}</strong>
-        {' '}A clinician hasn't checked this page yet, so don't use it to make decisions about your care.
-        It is hidden from search engines.
+        {d.medical ? (
+          <><strong>Draft, pending clinical review.</strong>{' '}A clinician hasn't checked this page yet, so don't use it to make decisions about your care.</>
+        ) : (
+          <><strong>Draft for Parker's review.</strong>{' '}This page isn't published yet.</>
+        )}
+        {' '}It is hidden from search engines.
       </div>
     )}
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: section.title, href: `/${d.section}/` }, { name: d.title, href: guideUrl(guide) }]} />

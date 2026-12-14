@@ -1,0 +1,28 @@
+---
+/**
+ * A sentence of links to guides, e.g. "New to TMS? Read A, B and C."
+ * Only guides that are shown in this build are linked, so a hidden draft never gets a link.
+ * If none are shown, nothing is rendered.
+ */
+import { getGuides, guideUrl } from '../lib/guides';
+
+interface Props {
+  intro: string;
+  items: { id: string; label: string }[];
+  joiner?: string;
+}
+const { intro, items, joiner = 'and' } = Astro.props;
+const shown = await getGuides();
+const links = items
+  .map((i) => ({ ...i, guide: shown.find((g) => g.id === i.id) }))
+  .filter((i) => !!i.guide)
+  .map((i) => ({ href: guideUrl(i.guide!), label: i.label }));
+---
+{links.length > 0 && (
+  <p>
+    {intro}{' '}
+    {links.map((l, n) => (
+      <>{n > 0 && (n === links.length - 1 ? ` ${joiner} ` : ', ')}<a href={l.href}>{l.label}</a></>
+    ))}.
+  </p>
+)}

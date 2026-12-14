@@ -15,6 +15,7 @@ const title = 'TMS clinics in the Phoenix area';
 const description = `${clinics.length} TMS clinic locations across Phoenix, Scottsdale, Mesa, Gilbert and nearby, each checked against two sources, with the device each one uses.`;
 const url = new URL('/find-care/phoenix/tms/', site.url).href;
 const orgs = new Set(clinics.map((c) => c.organization)).size;
+import GuideLinks from '../../../components/GuideLinks.astro';
 ---
 <BaseLayout title={title} description={description} schema={[clinicListSchema(title, url, clinics)]}>
   <div class="page directory">
@@ -44,10 +45,13 @@ const orgs = new Set(clinics.map((c) => c.organization)).size;
         <li>How long is each session, and how many weeks would I come in?</li>
         <li>How soon could I start, and do I need a referral?</li>
       </ul>
-      <p>
-        New to TMS? Read <a href="/tms/does-tms-hurt/">what TMS feels like</a>, <a href="/tms/what-does-tms-help-with/">what it's cleared to treat</a>
-        and <a href="/insurance/does-insurance-cover-tms/">how insurance coverage works</a>.
-      </p>
+      <GuideLinks intro="Before you call, read" items={[
+        { id: 'questions-to-ask-tms-ketamine-clinic', label: 'the questions to ask a TMS clinic' },
+        { id: 'does-tms-hurt', label: 'what TMS feels like' },
+        { id: 'what-does-tms-help-with', label: "what it's cleared to treat" },
+        { id: 'does-insurance-cover-tms', label: 'how insurance coverage works' },
+        { id: 'deductible-resets-january-insurance-checklist', label: 'what to check with your insurance before January' },
+      ]} />
     </div>
 
     <p class="small directory-foot">

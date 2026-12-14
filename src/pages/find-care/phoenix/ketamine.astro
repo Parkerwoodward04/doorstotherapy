@@ -15,6 +15,7 @@ const title = 'IV ketamine clinics in the Phoenix area';
 const description = `${clinics.length} clinic locations across Phoenix, Scottsdale, Tempe, Mesa, Gilbert and nearby that list IV ketamine infusions, each checked against two sources, with what to ask before you call.`;
 const url = new URL('/find-care/phoenix/ketamine/', site.url).href;
 const orgs = new Set(clinics.map((c) => c.organization)).size;
+import GuideLinks from '../../../components/GuideLinks.astro';
 ---
 <BaseLayout title={title} description={description} schema={[clinicListSchema(title, url, clinics)]}>
   <div class="page directory">
@@ -45,10 +46,11 @@ const orgs = new Set(clinics.map((c) => c.organization)).size;
         <li>Will you work with my psychiatrist or therapist?</li>
         <li>Will I need someone to drive me home?</li>
       </ul>
-      <p>
-        Still deciding where to start? Read <a href="/when-meds-dont-work/antidepressants-not-working/">what to do when antidepressants stop working</a>
-        or <a href="/getting-care/first-psychiatrist-appointment/">what happens at a first psychiatry appointment</a>.
-      </p>
+      <GuideLinks intro="Before you call, read" joiner="or" items={[
+        { id: 'questions-to-ask-tms-ketamine-clinic', label: 'the questions to ask an IV ketamine clinic' },
+        { id: 'antidepressants-not-working', label: 'what to do when antidepressants stop working' },
+        { id: 'first-psychiatrist-appointment', label: 'what happens at a first psychiatry appointment' },
+      ]} />
     </div>
 
     <p class="small directory-foot">

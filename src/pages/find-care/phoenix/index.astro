@@ -8,6 +8,7 @@ import { publishedClinics } from '../../../lib/directory';
 const tms = publishedClinics('phoenix', (c) => c.services.tms === true);
 const ketamine = publishedClinics('phoenix', (c) => c.services.ivKetamine === true);
 const cities = [...new Set([...tms, ...ketamine].map((c) => c.city))].sort();
+import GuideLinks from '../../../components/GuideLinks.astro';
 ---
 <BaseLayout title="Find TMS and IV ketamine care in the Phoenix area" description="A hand-checked directory of TMS clinics and IV ketamine clinics across the Phoenix metro, with what to ask before you call.">
   <div class="page directory">
@@ -42,10 +43,14 @@ const cities = [...new Set([...tms, ...ketamine].map((c) => c.city))].sort();
       <p>
         TMS is usually for depression that hasn't improved with antidepressants, and it usually needs
         a psychiatrist's order and your insurance's approval first. IV ketamine isn't FDA-approved for depression,
-        clinics offer it off-label, and it's often self-pay. If you haven't seen a psychiatrist yet, start with
-        <a href="/getting-care/first-psychiatrist-appointment/">what happens at a first psychiatry appointment</a>, or read
-        <a href="/compare/therapy-vs-psychiatry-vs-tms/">therapy vs. psychiatry vs. TMS</a>.
+        clinics offer it off-label, and it's often self-pay.
       </p>
+      <GuideLinks intro="If you haven't called a clinic before, start with" joiner="or" items={[
+        { id: 'first-call-to-a-psychiatry-clinic', label: 'what happens when you call a clinic for the first time' },
+        { id: 'first-psychiatrist-appointment', label: 'what happens at a first psychiatry appointment' },
+        { id: 'therapy-vs-psychiatry-vs-tms', label: 'therapy vs. psychiatry vs. TMS' },
+        { id: 'questions-to-ask-tms-ketamine-clinic', label: 'the questions to ask before you book' },
+      ]} />
       <h2>Areas covered</h2>
       <p>{cities.join(', ')}.</p>
       <p>
