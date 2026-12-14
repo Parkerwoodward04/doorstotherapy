@@ -21,7 +21,8 @@ export const site = {
  * Parker chose this on Dec 7, 2026. Set enabled to false before attaching doorstotherapy.com.
  */
 export const preview = {
-  enabled: true,
+  // Turned off Dec 14, 2026 when Parker said yes to publishing the first three guides.
+  enabled: false,
   note: 'Preview site. Not public yet: articles marked as drafts are waiting for clinical review.',
 };
 

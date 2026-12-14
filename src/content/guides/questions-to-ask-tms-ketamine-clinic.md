@@ -3,11 +3,12 @@ title: "Questions to ask a TMS or IV ketamine clinic before you book"
 description: "The questions to ask a TMS clinic or an IV ketamine clinic before you book: cost, insurance, scheduling and who you'll see. A checklist to take to the call."
 section: tms
 targetKeyword: questions to ask a TMS clinic
+published: 2026-12-14
 updated: 2026-12-14
 image: armchair
-# DRAFT FOR PARKER'S REVIEW. Logistics only: no claims about who qualifies, how well a treatment works or side effects.
+# Published Dec 14, 2026 with Parker's yes. Logistics only: no claims about who qualifies, how well a treatment works or side effects.
 # Nothing here comes from a real patient's call.
-draft: true
+draft: false
 medical: false
 serenityCta: TMS
 quoteCards:

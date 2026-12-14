@@ -3,11 +3,12 @@ title: "What happens when you call a psychiatry or TMS clinic for the first time
 description: "Calling a psychiatry clinic for the first time? What the intake call is like, what they'll ask, what to have ready and what happens after you hang up."
 section: getting-care
 targetKeyword: calling a psychiatry clinic for the first time
+published: 2026-12-14
 updated: 2026-12-14
 image: notebook
-# DRAFT FOR PARKER'S REVIEW. Written from Parker's role as a Patient Care Team Lead, as general practice.
+# Published Dec 14, 2026 with Parker's yes. Written from Parker's role as a Patient Care Team Lead, as general practice.
 # Nothing here comes from a real patient's call. Parker: please check it against how intake calls really go.
-draft: true
+draft: false
 medical: false
 serenityCta: psychiatry
 quoteCards:

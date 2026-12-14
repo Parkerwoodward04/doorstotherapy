@@ -3,11 +3,12 @@ title: "Your deductible may reset in January: what to check with your insurance 
 description: "If your deductible resets in January, a few calls now can save you money and delays. What to check with your insurance before the new plan year starts."
 section: insurance
 targetKeyword: deductible resets January
+published: 2026-12-14
 updated: 2026-12-14
 image: paperwork
-# DRAFT FOR PARKER'S REVIEW. Logistics only: what to ask and when. No claims about who qualifies for a treatment or how well it works.
+# Published Dec 14, 2026 with Parker's yes. Logistics only: what to ask and when. No claims about who qualifies for a treatment or how well it works.
 # Before publishing in a later year, recheck the dates and the HealthCare.gov definitions.
-draft: true
+draft: false
 medical: false
 serenityCta: psychiatry
 quoteCards:
