@@ -6,7 +6,7 @@
   "description": "doorstotherapy.com: plain-language guides for people looking for mental health care.",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/check-guides.mjs && astro build",
     "build:drafts": "SHOW_DRAFTS=true astro build",
     "preview": "astro preview"
   },
