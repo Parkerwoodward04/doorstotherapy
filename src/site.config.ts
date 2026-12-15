@@ -65,9 +65,10 @@ export const newsletter = {
   pitch: 'One short email when a new guide goes up, plus honest notes on mental health and ambition. No spam, unsubscribe anytime.',
   // Your public Beehiiv page, e.g. https://secretsoftherapy.beehiiv.com/ (used as a fallback link).
   publicUrl: 'https://secretsoftherapy.beehiiv.com/',
+  // Beehiiv subscribe form "New subscribe form", created Dec 15, 2026 (used in both places).
   embeds: {
-    newsletterPage: ``,
-    articleEnd: ``,
+    newsletterPage: `<script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="42e8aa13-c5c0-42ae-8670-51f2b5b7fa8c"></script>`,
+    articleEnd: `<script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="42e8aa13-c5c0-42ae-8670-51f2b5b7fa8c"></script>`,
   },
 };
 
