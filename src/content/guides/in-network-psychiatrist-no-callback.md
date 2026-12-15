@@ -85,7 +85,7 @@ If you only call one office and wait, you're waiting on the slowest answer. Call
 2. **Ask for the answer in writing.** Employer and private plans have to answer questions about whether a provider is in network within one business day of your call. Having it in writing also protects you on cost (more on that below).
 3. **Call the offices the same morning.** Mornings give the office time to call you back that day.
 4. **Ask for anyone, not just the name on the list.** Ask for the next opening with any prescriber in the practice, not just the person on your list. In the study, a good share of the appointments people got were with someone else in the same office.
-5. **Ask about video visits.** Some clinics can see you sooner by video. Ask whether that's an option for a first visit.
+5. **Ask about video visits.** Some clinics can see you sooner by video. Ask whether that's an option for a first visit. If you take ADHD or anxiety medication by video, read [what the new DEA telehealth rules change](/getting-care/dea-telehealth-prescribing-rules-2027/).
 6. **Book the soonest opening, then ask for the cancellation list.** Cancellations happen every week.
 7. **Keep a simple log.** Write down who you called, when, what they said and any reference number.
 
@@ -130,4 +130,4 @@ Don't wait for a callback. Call or text 988, or call 911. A long wait for a firs
 - Is there anything I can send ahead to speed things up?
 - If I can't make it, how much notice do you need?
 
-If you're near Phoenix, the [Phoenix-area clinic directory](/find-care/phoenix/) lists clinics with what each says about the insurance it takes. Before you start dialing, read [what happens when you call a psychiatry clinic for the first time](/getting-care/first-call-to-a-psychiatry-clinic/).
+If you're near Phoenix, the [Phoenix-area clinic directory](/find-care/phoenix/) lists clinics with what each says about the insurance it takes. Before you start dialing, read [what happens when you call a psychiatry clinic for the first time](/getting-care/first-call-to-a-psychiatry-clinic/). If you're calling about TMS or IV ketamine, bring these [questions to ask a TMS or IV ketamine clinic](/tms/questions-to-ask-tms-ketamine-clinic/).

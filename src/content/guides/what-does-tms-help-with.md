@@ -9,6 +9,7 @@ image: sunlitRoom
 # Reviewer: please check every clearance date against the FDA 510(k) database and the device labels,
 # and the insurance summary against current payer policies. Sources marked "to verify" were researched
 # on Nov 30, 2026 but not reopened for this draft.
+# Before publishing: replace the BrainsWay FAQ and HCPLive sources with the FDA 510(k)/De Novo records for each clearance (accessdata.fda.gov). Added Dec 14, 2026.
 draft: true
 medical: true
 review:

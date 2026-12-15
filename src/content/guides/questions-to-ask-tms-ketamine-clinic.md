@@ -60,7 +60,7 @@ Start here, because cost is where the surprises usually are.
 
 - Are you in network with my insurance plan?
 - Do you check my benefits for me, and when will you tell me what I'd owe?
-- Does my plan need prior authorization first, and does your office submit it? (Prior authorization is your plan's approval before you get a service.)
+- Does my plan need prior authorization first, and does your office submit it? (Prior authorization is your plan's approval before you get a service. Here's [how it works for TMS](/insurance/prior-authorization-for-tms/).)
 - What would I pay per visit, and for the whole course of treatment?
 - What's included in that price, and what costs extra?
 - Is there a fee for the first consultation?
@@ -78,7 +78,7 @@ This applies to any clinic, for TMS or IV ketamine, whenever you're not using in
 
 ## What should I ask about scheduling and time?
 
-If treatment means a series of visits, it has to fit into your life, so ask how it works before you commit.
+If treatment means a series of visits, it has to fit into your life, so ask how it works before you commit. For TMS, here's [how to fit sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/).
 
 - How many visits would I need, and how often?
 - How long does each visit take, from check-in to leaving?

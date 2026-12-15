@@ -71,6 +71,9 @@ export const analytics = {
 
 export const newsletter = {
   name: 'Secrets of Therapy',
+  // Turn the "New guides in your inbox" box on the homepage, guides list and end of guides on or off.
+  // Off (Dec 14, 2026) until there's a signup form that submits directly on doorstotherapy.com.
+  showSignupBoxes: false,
   pitch: 'One short email when a new guide goes up, plus honest notes on mental health and ambition. No spam, unsubscribe anytime.',
   // Your public Beehiiv page, e.g. https://secretsoftherapy.beehiiv.com/ (used as a fallback link).
   publicUrl: 'https://secretsoftherapy.beehiiv.com/',
