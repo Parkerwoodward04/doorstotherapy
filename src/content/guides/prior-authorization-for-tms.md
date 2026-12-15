@@ -66,6 +66,8 @@ Prior authorization is your plan saying yes before you start, so you're not stuc
 
 In most cases, the clinic sends it for you. You'll usually meet with a psychiatrist or psychiatric provider first, and their office sends the request with your records.
 
+Some clinics have a team that does nothing but this. At Serenity Mental Health Centers (my employer), a dedicated prior authorization team contacts your insurance company, explains why TMS is needed for you, and works to get as much of your treatment covered as your plan allows. If your clinic has a team like this, ask who it is and how they'll update you.
+
 Your part is helping your records tell the whole story. Plans write their own rules, but TMS policies commonly ask about your diagnosis, the medications you've tried and therapy you've had. Before your first appointment, write down:
 
 - Every medication you've taken for your symptoms, with the highest dose, when you started and stopped, and why you stopped.
