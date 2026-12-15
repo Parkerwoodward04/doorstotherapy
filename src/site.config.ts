@@ -60,6 +60,15 @@ export const serenity = {
  * Make one form per placement so Beehiiv shows where each subscriber came from,
  * then paste each form's full embed code between the backticks below.
  */
+/**
+ * Analytics. Rampify is cookie-free (sessionStorage only) and records page visits, their source
+ * and clicks on links marked with data-conversion. Set rampifySiteId to '' to switch it off.
+ * The privacy page describes it: update that page first if you change or add analytics.
+ */
+export const analytics = {
+  rampifySiteId: '3df4a366-d7e3-43d0-9b7f-a9bef2624c42',
+};
+
 export const newsletter = {
   name: 'Secrets of Therapy',
   pitch: 'One short email when a new guide goes up, plus honest notes on mental health and ambition. No spam, unsubscribe anytime.',
