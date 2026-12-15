@@ -89,7 +89,7 @@ Write down the date, the name of the person you spoke with and any reference num
 
 ## What happens to an approval that crosses into the new year?
 
-Prior authorization is your plan's approval before you get a service. An approval can come with a start date, an end date or a set number of visits. If your care continues into January, ask your insurance and your clinic both:
+[Prior authorization](/insurance/prior-authorization-for-tms/) is your plan's approval before you get a service. An approval can come with a start date, an end date or a set number of visits. If your care continues into January, ask your insurance and your clinic both:
 
 1. When does my current approval end?
 2. Does a new plan year, or a change of plan, mean we need a new approval?
@@ -99,7 +99,7 @@ An approval with an end date is only half an answer. Ask when it runs out.
 
 ## What if I'm changing insurance in January?
 
-Tell your clinic as soon as you know. Bring them your new card, ask whether they're in network with the new plan, and ask whether any approval needs to be redone. A new plan usually means a new deductible too, starting from zero.
+Tell your clinic as soon as you know. Bring them your new card, ask whether they're in network with the new plan, and ask whether any approval needs to be redone. A new plan usually means a new deductible too, starting from zero. If a plan says no to care you need, you can usually [appeal the decision](/insurance/insurance-denied-tms-ketamine-appeal/).
 
 ## What if the costs still don't make sense?
 

@@ -7,6 +7,7 @@ updated: 2026-12-07
 image: conversation
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the "who it's usually for" lines and the table.
+# Before publishing: replace the Headspace help page source with a primary source (e.g., NIMH or APA). Added Dec 14, 2026.
 draft: true
 medical: true
 review:

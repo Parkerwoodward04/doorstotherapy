@@ -22,10 +22,11 @@ if (!serenity.services.some((s) => s.toLowerCase() === service.toLowerCase())) {
 }
 ---
 <aside class="serenity-cta" aria-label="Where I work">
-  <p>
+  <p class="cta-kicker">Where I work</p>
+  <p class="cta-lead">
     <strong>{serenity.name} (my employer)</strong> offers {service} in several states.
-    If you'd like to talk with their team, you can find a clinic and contact them on
-    <a href={serenityLink(serenity.url, campaign)} target="_blank" rel="noopener" data-conversion="serenity_click">Serenity's website</a>.
+    If you'd like to talk with their team, you can find a clinic and contact them on their website.
   </p>
+  <a class="cta-button" href={serenityLink(serenity.url, campaign)} target="_blank" rel="noopener" data-conversion="serenity_click">Visit Serenity's website</a>
   <p class="small">I work there, so I'm not neutral. Compare your options, and choose the care that fits you. <a href="/find-care/">See other clinics in the directory</a>.</p>
 </aside>
