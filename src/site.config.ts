@@ -64,7 +64,7 @@ export const newsletter = {
   name: 'Secrets of Therapy',
   pitch: 'One short email when a new guide goes up, plus honest notes on mental health and ambition. No spam, unsubscribe anytime.',
   // Your public Beehiiv page, e.g. https://secretsoftherapy.beehiiv.com/ (used as a fallback link).
-  publicUrl: '',
+  publicUrl: 'https://secretsoftherapy.beehiiv.com/',
   embeds: {
     newsletterPage: ``,
     articleEnd: ``,
