@@ -6,23 +6,32 @@ import Photo from '../../../components/Photo.astro';
 import EmployerNote from '../../../components/EmployerNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
 import AtAGlance from '../../../components/AtAGlance.astro';
-import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
+import GuideLinks from '../../../components/GuideLinks.astro';
+import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck, glance } from '../../../lib/directory';
 import { site } from '../../../site.config';
 
 const clinics = publishedClinics('phoenix', (c) => c.services.tms === true);
 const waiting = waitingClinics('phoenix', (c) => c.services.tms === true);
-const title = 'TMS clinics in the Phoenix area';
-const description = `${clinics.length} TMS clinic locations across Phoenix, Scottsdale, Mesa, Gilbert and nearby, each checked against two sources, with the device each one uses.`;
+// Search results title (gets " | Doors to Therapy" added) and the on-page heading.
+const title = 'TMS clinics in Phoenix, Scottsdale and Mesa';
+const h1 = 'TMS therapy clinics in Phoenix, Scottsdale, Mesa and nearby';
+const description = `${clinics.length} TMS therapy clinic locations in Phoenix, Scottsdale, Mesa, Gilbert and nearby, each hand-checked against two sources, with the device each one uses.`;
 const url = new URL('/find-care/phoenix/tms/', site.url).href;
 const orgs = new Set(clinics.map((c) => c.organization)).size;
-import GuideLinks from '../../../components/GuideLinks.astro';
+const g = glance(clinics);
+// "Phoenix (7), Gilbert (7), ... and San Tan Valley (1)", built from the listings so it never drifts.
+const cityParts = g.cities.map(([city, n]) => `${city} (${n})`);
+const cityList = cityParts.length > 1 ? `${cityParts.slice(0, -1).join(', ')} and ${cityParts.at(-1)}` : cityParts.join('');
+const devices = (name: string) => clinics.filter((c) => c.tmsDevices.some((d) => d.includes(name))).length;
+const neurostar = devices('NeuroStar');
+const accelerated = clinics.filter((c) => c.tmsProtocols.some((p) => /accelerated|SAINT/i.test(p))).length;
 ---
-<BaseLayout title={title} description={description} schema={[clinicListSchema(title, url, clinics)]}>
+<BaseLayout title={title} description={description} schema={[clinicListSchema(h1, url, clinics)]}>
   <div class="page directory">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }, { name: 'TMS', href: '/find-care/phoenix/tms/' }]} />
-    <h1>{title}</h1>
+    <h1>{h1}</h1>
     <p class="lede">
-      {clinics.length} locations from {orgs} practices that list TMS (transcranial magnetic stimulation) for depression and other conditions.
+      {clinics.length} locations from {orgs} practices across the Phoenix metro that list TMS therapy (transcranial magnetic stimulation) for depression and other conditions.
       Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}. <a href="#before-you-call">What to ask before you call</a>.
     </p>
     <CrisisBox compact />
@@ -34,6 +43,24 @@ import GuideLinks from '../../../components/GuideLinks.astro';
 
     <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />
     <div class="prose">
+      <h2 id="near-me">Where can I get TMS therapy near me in the Phoenix area?</h2>
+      <p>
+        The {clinics.length} locations above are in {cityList}. Use the city filter at the top of the list to see only the
+        ones near you. Each listing has the clinic's address with a map link, and its phone number.
+      </p>
+      <p>
+        Distance matters more for TMS than for most appointments. A common schedule is five days a week for several weeks,
+        so a clinic near home or work is easier to keep up with than one across the Valley.
+      </p>
+      <GuideLinks intro="For help planning the drive and the time off, read" items={[
+        { id: 'fitting-tms-sessions-around-work-and-family', label: 'how to fit TMS sessions around work and family' },
+      ]} />
+      <p>
+        This directory covers only the Phoenix metro for now. If you're looking for TMS therapy elsewhere in Arizona, such as
+        Tucson or Flagstaff, ask your insurance plan for its list of in-network TMS providers near you, then use the
+        questions below when you call.
+      </p>
+
       <h2 id="before-you-call">Before you call a TMS clinic</h2>
       <p>
         Most insurance plans cover TMS for depression only after you've tried antidepressants that didn't work, and only
@@ -41,16 +68,45 @@ import GuideLinks from '../../../components/GuideLinks.astro';
       </p>
       <ul>
         <li>Which TMS device do you use, and is it FDA-cleared for my condition?</li>
-        <li>Are you in network with my plan, and do you handle the prior authorization?</li>
+        <li>Are you in network with my plan, and do you handle the prior authorization? If you have AHCCCS or Medicare, ask about it by name.</li>
         <li>How long is each session, and how many weeks would I come in?</li>
+        <li>Do you offer a standard schedule, an accelerated one, or both, and which does my plan pay for?</li>
         <li>How soon could I start, and do I need a referral?</li>
       </ul>
       <GuideLinks intro="Before you call, read" items={[
-        { id: 'questions-to-ask-tms-ketamine-clinic', label: 'the questions to ask a TMS clinic' },
+        { id: 'questions-to-ask-tms-ketamine-clinic', label: 'the full list of questions to ask a TMS clinic' },
+        { id: 'first-call-to-a-psychiatry-clinic', label: 'what the first call to a clinic is like' },
         { id: 'does-tms-hurt', label: 'what TMS feels like' },
         { id: 'what-does-tms-help-with', label: "what it's cleared to treat" },
+      ]} />
+
+      <h2 id="choosing">How do I choose a TMS clinic in Phoenix?</h2>
+      <p>
+        Start with two things: clinics that are in network with your plan, and clinics close enough to reach on most weekdays.
+        The insurance filter above shows the clinics whose own websites name your plan. Treat that as a starting point and
+        confirm it when you call.
+      </p>
+      <p>
+        Then compare what the listings show. Here, {g.deepTms} of the {clinics.length} locations list Deep TMS, {neurostar} name the NeuroStar device, and
+        {accelerated} list an accelerated schedule. Call two or three clinics and ask each one the same questions,
+        so you're comparing answers side by side.
+      </p>
+
+      <h2 id="insurance-cost">Does insurance cover TMS in Arizona, and what does it cost?</h2>
+      <p>
+        It depends on your plan. Most plans need to approve TMS before you start, a step called prior authorization, and
+        the clinic usually sends that request for you. What you pay after that depends on your deductible, copay or coinsurance, and on whether the
+        clinic is in network.
+      </p>
+      <GuideLinks intro="For the details, read" items={[
+        { id: 'tms-cost-phoenix', label: 'what TMS costs in the Phoenix area' },
+        { id: 'prior-authorization-for-tms', label: 'how prior authorization for TMS works' },
         { id: 'does-insurance-cover-tms', label: 'how insurance coverage works' },
-        { id: 'deductible-resets-january-insurance-checklist', label: 'what to check with your insurance before January' },
+        { id: 'deductible-resets-january-insurance-checklist', label: 'what to check before your deductible resets in January' },
+        { id: 'insurance-denied-tms-ketamine-appeal', label: 'how to appeal if your plan says no' },
+      ]} />
+      <GuideLinks intro="If the clinics your plan lists as in network don't call back, read" items={[
+        { id: 'in-network-psychiatrist-no-callback', label: 'how to get an appointment when the list is wrong' },
       ]} />
     </div>
 
