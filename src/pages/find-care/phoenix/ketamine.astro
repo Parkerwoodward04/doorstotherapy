@@ -12,7 +12,7 @@ import { site } from '../../../site.config';
 const clinics = publishedClinics('phoenix', (c) => c.services.ivKetamine === true);
 const waiting = waitingClinics('phoenix', (c) => c.services.ivKetamine === true);
 const title = 'IV ketamine clinics in the Phoenix area';
-const description = `${clinics.length} clinic locations across Phoenix, Scottsdale, Tempe, Mesa, Gilbert and nearby that list IV ketamine infusions, each checked against two sources, with what to ask before you call.`;
+const description = `${clinics.length} clinic locations in Phoenix, Scottsdale, Tempe, Mesa, Gilbert and nearby that list IV ketamine infusions, each checked against two sources.`;
 const url = new URL('/find-care/phoenix/ketamine/', site.url).href;
 const orgs = new Set(clinics.map((c) => c.organization)).size;
 import GuideLinks from '../../../components/GuideLinks.astro';
