@@ -1,6 +1,6 @@
 ---
-title: "TMS cost in Phoenix: insurance, Medicare and self-pay"
-description: "TMS cost in the Phoenix area, in plain numbers: what you pay with private insurance or Medicare, posted self-pay prices, and what to ask before you book."
+title: "TMS cost in Phoenix: insurance and self-pay"
+description: "TMS cost in the Phoenix area, in plain numbers: what you pay with private insurance, posted self-pay prices, and what to ask before you book."
 section: tms
 targetKeyword: tms cost
 published: 2026-12-15
@@ -17,8 +17,7 @@ quoteCards:
   - "Ask for the price in writing before session one, not after session ten."
 shortAnswer:
   - "With private insurance, most people pay their deductible first, then a copay or a percentage of each session until they hit their plan's out-of-pocket limit."
-  - "With Original Medicare, you pay the Part B deductible ($283 in 2026, $292 in 2027), then usually 20% of the Medicare-approved amount for each visit."
-  - "Without insurance, the Phoenix-area clinics we found that post a price list $350 a session at one and $2,500 for a full course at another. Ask what's included."
+  - "Without insurance, of the Phoenix-area clinics we found that post a price, one lists $350 a session and another $2,500 for a full course. Ask what's included."
 faq:
   - q: "Is the mapping visit priced differently from the other sessions?"
     a: "Often, yes. The first session, where the clinic finds the right spot and strength, is billed under its own code (90867), and later sessions are billed under a different code. Ask your clinic and your plan about both."
@@ -37,15 +36,6 @@ related:
 sources:
   - title: "HealthCare.gov: Summary of Benefits and Coverage glossary"
     url: "https://www.healthcare.gov/SBC-GLOSSARY/"
-    verified: true
-  - title: "Medicare.gov: Mental health care (outpatient)"
-    url: "https://www.medicare.gov/coverage/mental-health-care-outpatient"
-    verified: true
-  - title: "CMS fact sheet: 2026 Medicare Parts A and B premiums and deductibles"
-    url: "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles"
-    verified: true
-  - title: "CMS notice CMS-8094-N: Medicare Part B premium and deductible for 2027 (Federal Register public inspection)"
-    url: "https://public-inspection.federalregister.gov/2026-23601.pdf"
     verified: true
   - title: "IRS Publication 502 (2025): Medical and Dental Expenses"
     url: "https://www.irs.gov/pub/irs-prior/p502--2025.pdf"
@@ -82,7 +72,7 @@ A standard course is a lot of visits. Aetna's TMS policy, for example, covers up
 
 On top of that, three things change your total:
 
-- **Your coverage:** private plan, Medicare, another plan or no insurance.
+- **Your coverage:** your insurance plan or no insurance.
 - **Where you are in your plan year:** how much of your deductible you've already met.
 - **What the clinic bundles in:** some prices include the evaluation and the first mapping visit, and some don't.
 
@@ -101,19 +91,6 @@ If your clinic is in your plan's network, it generally can't bill you the differ
 Many plans, Aetna among them, need [prior authorization for TMS](/insurance/prior-authorization-for-tms/) before they'll pay. Without it, you can owe the full cost.
 
 A lot of callers with Blue Cross Blue Shield of Arizona, Aetna, UnitedHealthcare or Cigna ask whether Serenity (my employer) is in network, and with those plans it typically is. Still, confirm it for your specific plan. Even within one insurance company, what you pay varies a lot, mostly based on how high your deductible is. If you want a real number, ask the clinic for the billing codes it uses for TMS, then call your insurance and ask what you'd owe for each one.
-
-## What does TMS cost with Medicare in Arizona?
-
-With Original Medicare, outpatient mental health care falls under Part B. After you meet the Part B deductible, you pay 20% of the Medicare-approved amount for each visit. If the clinic is part of a hospital outpatient department, you may also owe the hospital a separate copay.
-
-- The Part B deductible is **$283 in 2026**.
-- CMS has announced it will be **$292 in 2027**.
-
-If you have a Medicare Advantage plan instead, your plan sets its own copays and rules. Call the number on your card and ask what you pay per TMS session.
-
-[Parker: Is there a common surprise for Medicare Advantage callers, such as a per-visit specialist copay that adds up over 36 visits? General terms only.]
-
-If you also have a Medigap or other supplemental plan, ask whether it picks up the 20%.
 
 ## How much does TMS therapy cost without insurance in Phoenix?
 
