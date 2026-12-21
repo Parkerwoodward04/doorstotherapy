@@ -123,7 +123,7 @@ The wait for approval is a good time to get ready for the weeks ahead:
 
 - **Write down your medication history.** List every medication you've taken for your symptoms, the highest dose, when you started and stopped, and why you stopped. Your pharmacy and patient portal can fill in dates.
 - **Gather past providers' names.** The clinic may want records from earlier prescribers or therapists.
-- **Pick your time slot.** [Parker: a general line on choosing a clinic near home or work, given daily drives across the Valley.] Our guide to [fitting 36 TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) helps you choose one you can keep every weekday.
+- **Pick your time slot.** Pick a time that works best for you, because consistency matters. Some clinics will work around a complex or changing work schedule. If you need time away from work for treatment, ask whether the clinic's provider can approve a work accommodation for you. At Serenity (my employer), we've occasionally helped people set that up so they can come in during the workweek. Our guide to [fitting 36 TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) helps you choose one you can keep every weekday.
 - **Talk to work early.** If you'll need a schedule change or leave, start that conversation before your start date.
 - **Check your deductible.** If your course will run past January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/).
 - **Answer calls from unknown numbers.** Your clinic or plan may call with a question, and a quick answer keeps the clock moving.
