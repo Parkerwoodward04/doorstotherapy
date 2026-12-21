@@ -128,7 +128,7 @@ The wait for approval is a good time to get ready for the weeks ahead:
 - **Check your deductible.** If your course will run past January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/).
 - **Answer calls from unknown numbers.** Your clinic or plan may call with a question, and a quick answer keeps the clock moving.
 
-[Parker: What's the one thing you'd tell a caller to do this week while they wait? A line in your own words here would help.]
+The most important thing to work on while you wait is you. Think about what you most want to improve, and write down the struggles that weigh on you most day to day. Bring that to your provider and TMS team, so your treatment plan starts from what matters most to you.
 
 ## What makes the TMS timeline longer?
 
