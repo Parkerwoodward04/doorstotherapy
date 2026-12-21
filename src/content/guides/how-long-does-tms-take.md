@@ -86,7 +86,7 @@ These are the usual steps for someone using insurance. If you're paying yourself
 5. **You book your first TMS visit.** This one is longer than the rest, because the team measures your head and finds where to place the coil.
 6. **Daily sessions begin.** From here, the calendar is mostly set.
 
-[Parker: Which of these steps do callers most often not know about before they call? If there's one that surprises people, say so here in general terms.]
+Something many callers don't know: you don't always have to wait for insurance approval to start. Some clinics can start TMS and work on the approval in the background. If cost matters to you, though, confirm the price before you start, because if your plan says no, you could owe the full cost.
 
 ## How long does insurance approval for TMS take in Arizona?
 
