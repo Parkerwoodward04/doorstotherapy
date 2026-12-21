@@ -56,7 +56,7 @@ How long does TMS take? There are really two answers. The course itself is usual
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. The steps and questions here work at any clinic.
 
-[Parker: In your experience on the phones, what do callers usually picture when they ask "how long does TMS take"? Do most mean the daily session, the whole course, or how soon they can start? One or two general sentences here would make the opening yours.]
+On the phones, this question usually has two parts. The first is how many times you have to come in, which for a full course is usually 36 to 40 sessions. The second is how long each session is and how fast you can finish them all: sessions often run about 30 minutes, and most people come in five days a week, though the schedule is flexible.
 
 ## How long does TMS take from start to finish?
 
