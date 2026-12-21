@@ -116,7 +116,7 @@ When you compare self-pay prices, ask whether the price includes:
 
 The first visit is an evaluation, where a provider decides whether to order TMS for you. It helps make sure TMS is the right fit, and insurance typically requires it before it will approve TMS. Insurance usually covers this visit, but ask what your copay or deductible will be for it.
 
-[Parker: Serenity (my employer) doesn't post a self-pay TMS price on its site that I could find. If Serenity (my employer) is OK with it, would you add what a self-pay caller should expect when they ask? Otherwise delete this note.]
+If you're paying for TMS yourself, always check the full-course price with the clinic you're working with. Some clinics charge up to $10,000 for a course.
 
 [Parker: Are you comfortable citing other clinics' posted prices here, even without their names in the text? They're listed in the sources. If not, replace the table with the national ranges only.]
 
