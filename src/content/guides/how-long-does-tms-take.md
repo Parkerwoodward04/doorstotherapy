@@ -7,8 +7,8 @@ published: 2026-12-17
 updated: 2026-12-17
 image: path
 # Drafted Dec 17, 2026 for Parker's review. Timeline and logistics only: no claims about how well TMS works or how soon anyone feels different.
-# Facts checked December 17, 2026 against Cleveland Clinic, BrainsWay, Serenity's "What to expect during TMS" page, Aetna CPB 0469, A.R.S. 20-3404 and the CMS prior authorization rule fact sheet.
-# Medicaid plans are left out on purpose (content plan, Dec 17, 2026).
+# Facts checked December 17, 2026 against Cleveland Clinic, BrainsWay, Serenity's "What to expect during TMS" page, Aetna CPB 0469 and A.R.S. 20-3404.
+# Medicare and Medicaid plans are left out on purpose (Parker, Dec 21, 2026).
 draft: false
 medical: false
 serenityCta: TMS
@@ -50,9 +50,6 @@ sources:
   - title: "Arizona Revised Statutes 20-3404: Prior authorization requirement timelines"
     url: "https://www.azleg.gov/ars/20/03404.htm"
     verified: true
-  - title: "CMS fact sheet: Interoperability and Prior Authorization Final Rule (CMS-0057-F)"
-    url: "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f"
-    verified: true
 ---
 
 How long does TMS take? There are really two answers. The course itself is usually a set number of weeks. The part people don't expect is the time before it starts, when you're waiting on an evaluation and your insurance. Below are both, step by step, for someone in Arizona, so you can plan your calendar from the first phone call to the last session.
@@ -69,7 +66,7 @@ Here's the whole timeline at a glance. Your clinic and your plan set the real nu
 | --- | --- | --- |
 | First call and insurance check | Varies by clinic | Ask the clinic |
 | Evaluation with a psychiatric provider | At least one visit | Cleveland Clinic: a screening and exam before treatment |
-| Prior authorization | Up to 14 days once an Arizona-regulated plan has everything; 7 calendar days for Medicare Advantage | A.R.S. 20-3404; CMS rule |
+| Prior authorization | Up to 14 days once an Arizona-regulated plan has everything | A.R.S. 20-3404 |
 | First TMS visit (mapping) | About an hour | Serenity (my employer) |
 | Daily sessions | 20 to 40 minutes, five days a week, four to six weeks | Cleveland Clinic; Serenity (my employer) |
 | Tapering sessions, if your plan includes them | Six sessions over three weeks | Aetna's TMS policy |
@@ -96,7 +93,6 @@ These are the usual steps for someone using insurance. If you're paying yourself
 It depends on the kind of plan you have, and the clock usually starts only when the plan has all the information it needs.
 
 - **Plans regulated by the state of Arizona:** state law gives the plan 14 days to decide a non-urgent request and 5 days for an urgent one, counted from when it receives all the information it needs. If the plan misses that deadline, the law treats the request as approved.
-- **Medicare Advantage plans:** since January 1, 2026, a federal rule requires a decision within 7 calendar days for standard requests and 72 hours for urgent ones.
 - **Other plans:** Arizona's timeline applies to plans the state regulates. Many large employer plans aren't, so ask your plan for its timeline.
 
 If the plan asks for more records, Arizona's law gives it a new 14 days (or 5, if urgent) after the extra information arrives. That's why a complete medication history at the start often saves more time than anything else you can do.
