@@ -3,8 +3,8 @@ title: "How long does TMS take? From first call to finish in Arizona"
 description: "How long does TMS take in Arizona? Each step from first call to last session: evaluation, insurance approval, the mapping visit, daily sessions and tapering."
 section: tms
 targetKeyword: how long does tms take
-published: 2026-12-17
-updated: 2026-12-17
+published: 2026-12-21
+updated: 2026-12-21
 image: path
 # Drafted Dec 17, 2026 for Parker's review. Timeline and logistics only: no claims about how well TMS works or how soon anyone feels different.
 # Facts checked December 17, 2026 against Cleveland Clinic, BrainsWay, Serenity's "What to expect during TMS" page, Aetna CPB 0469 and A.R.S. 20-3404.
@@ -23,7 +23,7 @@ shortAnswer:
   - "The fastest way to shorten the wait is a complete medication history and quick replies when the clinic or your plan asks for something."
 faq:
   - q: "Can I start TMS the same week I call?"
-    a: "Ask. If you're paying yourself, it depends on the clinic's openings and your evaluation. If you're using insurance, most plans want to approve TMS first, so ask the clinic how long approvals usually take for your plan."
+    a: "Ask. It depends on the clinic's openings and your evaluation. Some clinics can start TMS while they work on your insurance approval, but confirm your cost first, because if your plan says no, you could owe the full cost."
   - q: "Do I have to go every day?"
     a: "A common schedule is five days a week, usually weekdays. Your clinic will give you your exact plan, and it may change near the end if your course includes tapering sessions."
   - q: "What if I need to stop for a week in the middle?"
@@ -31,6 +31,7 @@ faq:
   - q: "Is accelerated TMS faster?"
     a: "Accelerated schedules pack more than one session into a day, and Cleveland Clinic describes some that run over about five days. Ask whether a clinic offers one and whether your plan covers it before you count on it."
 related:
+  - tms-cost-phoenix
   - prior-authorization-for-tms
   - fitting-tms-sessions-around-work-and-family
   - questions-to-ask-tms-ketamine-clinic
@@ -126,12 +127,14 @@ The wait for approval is a good time to get ready for the weeks ahead:
 
 - **Write down your medication history.** List every medication you've taken for your symptoms, the highest dose, when you started and stopped, and why you stopped. Your pharmacy and patient portal can fill in dates.
 - **Gather past providers' names.** The clinic may want records from earlier prescribers or therapists.
-- **Pick your time slot.** Pick a time that works best for you, because consistency matters. Some clinics will work around a complex or changing work schedule. If you need time away from work for treatment, ask whether the clinic's provider can approve a work accommodation for you. At Serenity (my employer), we've occasionally helped people set that up so they can come in during the workweek. Our guide to [fitting 36 TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) helps you choose one you can keep every weekday.
-- **Talk to work early.** If you'll need a schedule change or leave, start that conversation before your start date.
+- **Pick your time slot.** Choose a time that works best for you, because consistency matters. Some clinics will work around a complex or changing work schedule. Our guide to [fitting 36 TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) helps you choose one you can keep every weekday.
+- **Talk to work early.** If you'll need a schedule change or leave, start that conversation before your start date. Ask whether the clinic's provider can approve a work accommodation for you. At Serenity (my employer), we've occasionally helped people set that up so they can come in during the workweek.
 - **Check your deductible.** If your course will run past January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/).
 - **Answer calls from unknown numbers.** Your clinic or plan may call with a question, and a quick answer keeps the clock moving.
 
-The most important thing to work on while you wait is you. Think about what you most want to improve, and write down the struggles that weigh on you most day to day. Setting a goal and bringing it to your provider and TMS team helps you get the most out of treatment once you start. TMS devices are FDA-cleared for depression, and some are also cleared for OCD and for helping adults quit smoking. Some clinics offer TMS for other concerns, such as anxiety or PTSD, but that's off-label, which means using a cleared device for a use it isn't cleared for, and the research there is still early. To play it safe, always check with your insurance about which specific treatments it covers. A good TMS team will work to get your treatment covered. I'm not a clinician, so your provider decides what's right for you.
+The most important thing to work on while you wait is you. Think about what you most want to improve, and write down the struggles that weigh on you most day to day. Setting a goal and bringing it to your provider and TMS team helps you get the most out of treatment once you start.
+
+TMS devices are FDA-cleared for depression, and some are also cleared for OCD and for helping adults quit smoking. Some clinics offer TMS for other concerns, such as anxiety or PTSD, but that's off-label, which means using a cleared device for a use it isn't cleared for, and the research there is still early. I'm not a clinician, so your provider decides what's right for you. To play it safe, always check with your insurance about which specific treatments it covers. A good TMS team will work to get your treatment covered.
 
 ## What makes the TMS timeline longer?
 
