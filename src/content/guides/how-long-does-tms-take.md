@@ -35,6 +35,9 @@ related:
   - fitting-tms-sessions-around-work-and-family
   - questions-to-ask-tms-ketamine-clinic
 sources:
+  - title: "BrainsWay: conditions Deep TMS is FDA-cleared to treat"
+    url: "https://www.brainsway.com/professionals-faqs/what-mental-health-conditions-is-deep-tms-fda-cleared-to-treat/"
+    verified: true
   - title: "Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)"
     url: "https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms"
     verified: true
@@ -128,7 +131,7 @@ The wait for approval is a good time to get ready for the weeks ahead:
 - **Check your deductible.** If your course will run past January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/).
 - **Answer calls from unknown numbers.** Your clinic or plan may call with a question, and a quick answer keeps the clock moving.
 
-The most important thing to work on while you wait is you. Think about what you most want to improve, and write down the struggles that weigh on you most day to day. Bring that to your provider and TMS team, so your treatment plan starts from what matters most to you.
+The most important thing to work on while you wait is you. Think about what you most want to improve, and write down the struggles that weigh on you most day to day. Setting a goal and bringing it to your provider and TMS team helps you get the most out of treatment once you start. TMS devices are FDA-cleared for depression, and some are also cleared for OCD and for helping adults quit smoking. Some clinics offer TMS for other concerns, such as anxiety or PTSD, but that's off-label, which means using a cleared device for a use it isn't cleared for, and the research there is still early. Insurance usually covers TMS only for depression, so ask your provider and your plan before you count on anything else. I'm not a clinician, so your provider decides what's right for you.
 
 ## What makes the TMS timeline longer?
 
