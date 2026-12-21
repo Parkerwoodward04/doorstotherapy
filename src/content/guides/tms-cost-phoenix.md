@@ -114,7 +114,7 @@ When you compare self-pay prices, ask whether the price includes:
 - Tapering sessions at the end.
 - Follow-up visits with your prescriber.
 
-[Parker: Is the first evaluation usually billed as a regular psychiatry visit, separate from TMS? What do callers not expect to be billed for?]
+The first visit is an evaluation, where a provider decides whether to order TMS for you. It helps make sure TMS is the right fit, and insurance typically requires it before it will approve TMS. Insurance usually covers this visit, but ask what your copay or deductible will be for it.
 
 [Parker: Serenity (my employer) doesn't post a self-pay TMS price on its site that I could find. If Serenity (my employer) is OK with it, would you add what a self-pay caller should expect when they ask? Otherwise delete this note.]
 
