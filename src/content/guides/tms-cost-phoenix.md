@@ -74,7 +74,7 @@ TMS cost is one of the first things people ask about on the phone, usually right
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. This guide is about how costs work in general, and the questions work at any clinic.
 
-[Parker: What do callers most often get wrong about TMS cost? For example, do people hear "copay" and think it's for the whole course? One or two sentences in your own words, no caller details.]
+TMS prices change, and the first number you hear usually isn't what you end up paying. The difference is making sure the clinic you work with has a team dedicated to lowering your cost with insurance. Most of that work is [prior authorization](/insurance/prior-authorization-for-tms/), a request to your insurance explaining why TMS is the right next step for you. Most plans want to see that you've already tried two or three medications first, so have that list ready, with names and dates.
 
 ## Why is TMS cost so hard to pin down?
 
