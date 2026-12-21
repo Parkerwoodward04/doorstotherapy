@@ -111,7 +111,7 @@ Not every clinic offers the same options. At Serenity Mental Health Centers (my 
 
 1. **Call your plan.** The member services number is on your card. Ask the plan questions below.
 2. **Find your deductible left.** Your plan's app or member portal shows how much you've met this year.
-3. **Ask the clinic for a benefits check.** Many clinics will check your coverage before your first session. [Parker: Does a clinic usually check benefits before the first visit, and how long does that take? General terms only.]
+3. **Ask the clinic for a benefits check.** Many clinics will check your coverage before your first session. For TMS, this can take a while, because insurance companies are sometimes slow to get back to clinics. Calling your insurance yourself first usually speeds things up, since they will always answer you as the member.
 4. **Get the numbers in writing.** Deductible left, copay or coinsurance per session, sessions approved and the approval's end date.
 5. **Do the math.** Deductible left, plus your share per session times the number of sessions, capped at your out-of-pocket limit.
 6. **Check your calendar.** If your course will cross January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/) first.
