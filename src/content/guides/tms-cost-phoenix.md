@@ -1,6 +1,6 @@
 ---
-title: "TMS cost in Phoenix: insurance, Medicare, AHCCCS and self-pay"
-description: "TMS cost in the Phoenix area, in plain numbers: what you pay with insurance, Medicare or AHCCCS, posted self-pay prices, and what to ask before you book."
+title: "TMS cost in Phoenix: insurance, Medicare and self-pay"
+description: "TMS cost in the Phoenix area, in plain numbers: what you pay with private insurance or Medicare, posted self-pay prices, and what to ask before you book."
 section: tms
 targetKeyword: tms cost
 published: 2026-12-15
@@ -18,7 +18,6 @@ quoteCards:
 shortAnswer:
   - "With private insurance, most people pay their deductible first, then a copay or a percentage of each session until they hit their plan's out-of-pocket limit."
   - "With Original Medicare, you pay the Part B deductible ($283 in 2026, $292 in 2027), then usually 20% of the Medicare-approved amount for each visit."
-  - "AHCCCS copays, when they apply at all, are a few dollars, and many members pay none."
   - "Without insurance, the Phoenix-area clinics we found that post a price list $350 a session at one and $2,500 for a full course at another. Ask what's included."
 faq:
   - q: "Is the mapping visit priced differently from the other sessions?"
@@ -47,9 +46,6 @@ sources:
     verified: true
   - title: "CMS notice CMS-8094-N: Medicare Part B premium and deductible for 2027 (Federal Register public inspection)"
     url: "https://public-inspection.federalregister.gov/2026-23601.pdf"
-    verified: true
-  - title: "AHCCCS: Copayments"
-    url: "https://azahcccs.gov/PlansProviders/RatesAndBilling/copayments.html"
     verified: true
   - title: "IRS Publication 502 (2025): Medical and Dental Expenses"
     url: "https://www.irs.gov/pub/irs-prior/p502--2025.pdf"
@@ -86,7 +82,7 @@ A standard course is a lot of visits. Aetna's TMS policy, for example, covers up
 
 On top of that, three things change your total:
 
-- **Your coverage:** private plan, Medicare, AHCCCS, another plan or no insurance.
+- **Your coverage:** private plan, Medicare, another plan or no insurance.
 - **Where you are in your plan year:** how much of your deductible you've already met.
 - **What the clinic bundles in:** some prices include the evaluation and the first mapping visit, and some don't.
 
@@ -118,16 +114,6 @@ If you have a Medicare Advantage plan instead, your plan sets its own copays and
 [Parker: Is there a common surprise for Medicare Advantage callers, such as a per-visit specialist copay that adds up over 36 visits? General terms only.]
 
 If you also have a Medigap or other supplemental plan, ask whether it picks up the 20%.
-
-## What does TMS cost with AHCCCS?
-
-AHCCCS, Arizona's Medicaid program, keeps copays small, and many members don't pay any. People under 19, people with a Serious Mental Illness (SMI) determination and several other groups are exempt.
-
-Where a copay applies, AHCCCS lists $3.40 for an outpatient office visit for most members who have optional copays. If you can't pay an optional copay, providers can ask for it but can't turn you away. Families who lost eligibility because of earnings (Transitional Medical Assistance) have required copays instead, such as $4.00 for an office visit.
-
-With AHCCCS, the bigger question is usually whether your health plan covers TMS and which clinics are in its network. Ask your AHCCCS health plan (the name is on your card) both questions.
-
-[Parker: Can you add a line on what callers with AHCCCS usually need to know first, in general terms? And does Serenity (my employer) take any AHCCCS plans for TMS? Only add it if its public site says so.]
 
 ## How much does TMS therapy cost without insurance in Phoenix?
 
