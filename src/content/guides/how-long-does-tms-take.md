@@ -73,7 +73,7 @@ Here's the whole timeline at a glance. Your clinic and your plan set the real nu
 
 Plan for two clocks: the wait to start, and the weeks of sessions. Comparing start dates? The [Phoenix TMS clinic directory](/find-care/phoenix/tms/) lists clinics and the insurance each one names.
 
-[Parker: With your employer's OK, could you add a typical range for how long it takes from first call to first TMS session? If you can't share a number, delete this note.]
+From my side of the phone, I've seen people go from their first call to coming in the same day. How fast you can start TMS depends on a few things, like a provider approving TMS for you and open spots in the clinic's TMS schedule, so always double-check with the clinic you're talking to.
 
 ## What happens between your first call and your first TMS session?
 
