@@ -7,7 +7,7 @@ published: 2026-12-15
 updated: 2026-12-15
 image: paperwork
 # Published Dec 15, 2026 with Parker's yes. Insurance process only: no claims about who should get TMS or ketamine or how well they work.
-# Facts last checked December 15, 2026 against HealthCare.gov, the Department of Labor, Medicare.gov, 42 CFR 438 and Aetna's policy page.
+# Facts last checked December 15, 2026 against HealthCare.gov, the Department of Labor and Aetna's policy page.
 # Aetna's ketamine policy is used only as an example of how a plan can label a treatment. Recheck it before publishing (last reviewed by Aetna Dec 30, 2025).
 draft: false
 medical: false
@@ -19,11 +19,11 @@ quoteCards:
 shortAnswer:
   - "Read the denial letter for three things: the reason, your deadline and who to send the appeal to."
   - "Ask your plan for the rules it used to deny you, and ask your clinic to help build the appeal."
-  - "Deadlines depend on your kind of plan. Many private and employer plans give you at least 180 days. Medicare Advantage gives 65."
+  - "Deadlines depend on your kind of plan. Many private and employer plans give you at least 180 days."
   - "If the plan says no again, many people can ask for an independent outside review."
 faq:
   - q: "Can my clinic file the appeal for me?"
-    a: "Often, yes, or at least help. Under Medicare Advantage, for example, you, your representative or your doctor can file. Ask your clinic what they usually do and what they need from you."
+    a: "Often, yes, or at least help. Ask your clinic what they usually do and what they need from you."
   - q: "Does an appeal cost money?"
     a: "Filing an internal appeal with your plan doesn't. For an outside review, HealthCare.gov says there's no charge under the federal process, and a state or contracted process can charge no more than $25."
   - q: "What if my plan calls the treatment experimental?"
@@ -42,9 +42,6 @@ sources:
     verified: true
   - title: "U.S. Department of Labor (EBSA): Filing a claim for your health benefits"
     url: "https://dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits"
-    verified: true
-  - title: "Medicare.gov: Appeals in Medicare health plans"
-    url: "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/medicare-health-plans"
     verified: true
   - title: "Arizona DIFI: What is the health care appeals process?"
     url: "https://difi.az.gov/health-care-appeals"
@@ -77,7 +74,6 @@ It depends on the kind of plan you have. Here's what the federal rules say:
 | --- | --- | --- |
 | Employer plan | At least 180 days (your plan may give more) | Up to 30 days before treatment, 60 days after, 72 hours if urgent |
 | Marketplace or other private plan | 180 days | 30 days before treatment, 60 days after |
-| Medicare Advantage | 65 days from the denial notice | 30 days before treatment, 60 days for payment, 72 hours for a fast appeal |
 
 These are the federal rules. Some plans give you more time, and your letter gives your exact deadline. Go by the date on your letter.
 
@@ -95,7 +91,6 @@ These are the federal rules. Some plans give you more time, and your letter give
 If the plan says no twice, you may be able to ask someone outside the plan to decide.
 
 - **Private and employer plans:** you can usually ask for an external review within 4 months of the final denial. An independent reviewer looks at your case, and your insurer is required by law to accept the reviewer's decision. A standard review is decided within 45 days, or 72 hours if it's urgent. In Arizona, plans regulated by the state follow Arizona's appeals process, which ends in an external, independent review.
-- **Medicare Advantage:** there are five levels of appeal in all, and your plan's letter explains the next one.
 
 ## What if it's IV ketamine?
 

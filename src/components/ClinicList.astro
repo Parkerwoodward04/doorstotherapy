@@ -109,7 +109,7 @@ const others = practices.filter((p) => !p[0].featured).sort((a, b) => a[0].organ
       }
       if (empty) empty.hidden = shownLocs > 0;
     };
-    // Links like ?city=Gilbert or ?insurance=medicare open the list already filtered.
+    // Links like ?city=Gilbert or ?insurance=aetna open the list already filtered.
     const params = new URLSearchParams(location.search);
     const setSelect = (sel: HTMLSelectElement | null, value: string | null) => {
       if (sel && value && [...sel.options].some((o) => o.value === value)) sel.value = value;

@@ -6,7 +6,7 @@ targetKeyword: does insurance cover tms
 updated: 2026-12-07
 image: paperwork
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
-# Reviewer: payer policies change. Recheck Aetna CPB 0469 and Noridian L37086 before this goes live,
+# Reviewer: payer policies change. Recheck Aetna CPB 0469 before this goes live,
 # and confirm the summary of each is fair.
 # Reviewer: also recheck the Ambetter/Arizona Complete Health summary (CP.BH.200, CP.BH.201).
 draft: true
@@ -22,9 +22,6 @@ sources:
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
     verified: true
-  - title: "Medicare LCD L37086 (Noridian): Transcranial Magnetic Stimulation"
-    url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=37086"
-    verified: true
   - title: "Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)"
     url: "https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms"
     verified: true
@@ -34,7 +31,7 @@ sources:
     url: "https://www.azcompletehealth.com/newsroom/PU26056.html"
     verified: false
 shortAnswer:
-  - "Most major plans and Medicare cover TMS for adults with major depression once you meet their rules."
+  - "Most major plans cover TMS for adults with major depression once you meet their rules."
   - "Those rules usually include antidepressants that didn't work, a psychiatrist's diagnosis and approval before you start, called prior authorization."
   - "For OCD, anxiety or PTSD, coverage is much less common, so ask your plan but plan for a no."
 faq:
@@ -51,7 +48,7 @@ related:
 
 When people ask me about TMS, the very next question is usually about money: "Does insurance cover TMS?" It's the right question to ask early. A full course is often [30 to 36 sessions](/tms/does-tms-hurt/), and nobody wants to find out about the bill halfway through.
 
-Here's the short answer. Most major plans and Medicare do cover TMS for adults with major depression, but only after you've met their rules. Those rules almost always include antidepressants that didn't work, a diagnosis from a psychiatrist, and an approval before you start, called prior authorization. For other conditions, coverage is much less common.
+Here's the short answer. Most major plans do cover TMS for adults with major depression, but only after you've met their rules. Those rules almost always include antidepressants that didn't work, a diagnosis from a psychiatrist, and an approval before you start, called prior authorization. For other conditions, coverage is much less common.
 
 ## What do insurance plans usually ask for before covering TMS?
 
@@ -66,20 +63,12 @@ Each plan writes its own policy, but most of them ask for the same kinds of thin
 
 Aetna covers up to 30 sessions (5 days a week for 6 weeks) plus 6 tapering sessions, and reviews anything beyond 36.
 
-**Medicare in Arizona, Utah, Idaho and other Western states** (Noridian's policy L37086) asks for:
-
-- An adult with a confirmed diagnosis of severe major depression
-- Antidepressants that didn't work, or that you couldn't tolerate
-- A trial of evidence-based talk therapy that didn't bring enough improvement
-- An order from a psychiatrist (MD or DO) who examined you and reviewed your records, and treatment given under that psychiatrist's supervision
-
 Your plan may look different, so treat these as examples, not a promise.
 
 ## Does insurance cover TMS in Arizona?
 
-If you live in Arizona, two kinds of coverage come up most.
+If you live in Arizona, one plan's recent changes are worth knowing about.
 
-- **Medicare:** Arizona falls under Noridian's policy, described above.
 - **Ambetter from Arizona Complete Health:** the plan updated its TMS policies effective February 28, 2026. For treatment-resistant depression, it no longer requires that ECT failed first, it accepts psychiatric nurse practitioners as providers, and it asks that you're on an active medication course and in structured talk therapy. Medications generally stay the same during TMS. A separate policy covers Deep TMS for adults with severe OCD that hasn't responded to other treatment, up to 36 sessions to start.
 
 Policies change, so check with your plan before you start.
@@ -104,7 +93,7 @@ Your pharmacy and patient portal can fill in dates you don't remember. If you've
 
 ## Does insurance cover TMS for anxiety, OCD or PTSD?
 
-Usually not, even when a device is FDA-cleared for the use. Aetna lists OCD among the uses it considers unproven. Noridian's Medicare policy says all uses other than depression are experimental. A few commercial plans do cover OCD, so it's worth asking, but plan for a no.
+Usually not, even when a device is FDA-cleared for the use. Aetna lists OCD among the uses it considers unproven. A few commercial plans do cover OCD, so it's worth asking, but plan for a no.
 
 The guide to [what TMS helps with](/tms/what-does-tms-help-with/) has the full list of cleared uses.
 
