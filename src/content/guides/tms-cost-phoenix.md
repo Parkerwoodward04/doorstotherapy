@@ -74,7 +74,7 @@ TMS cost is one of the first things people ask about on the phone, usually right
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. This guide is about how costs work in general, and the questions work at any clinic.
 
-TMS prices change, and the first number you hear usually isn't what you end up paying. The difference is making sure the clinic you work with has a team dedicated to lowering your cost with insurance. That's what we do at Serenity Mental Health Centers. (Serenity is my employer, so I'm biased, and no clinic can guarantee what your plan will pay.) Most of that work is [prior authorization](/insurance/prior-authorization-for-tms/), a request to your insurance explaining why TMS is the right next step for you. Most plans want to see that you've already tried two or three medications first, so have that list ready, with names and dates.
+TMS prices change, and the first number you hear usually isn't what you end up paying. The difference is making sure the clinic you work with has a team dedicated to lowering your cost with insurance. That's what we do at Serenity Mental Health Centers (my employer), so I'm biased, and no clinic can guarantee what your plan will pay. Most of that work is [prior authorization](/insurance/prior-authorization-for-tms/), a request to your insurance explaining why TMS is the right next step for you. Most plans want to see that you've already tried two or three medications first, so have that list ready, with names and dates.
 
 ## Why is TMS cost so hard to pin down?
 
