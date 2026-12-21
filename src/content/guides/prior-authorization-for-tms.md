@@ -20,7 +20,7 @@ quoteCards:
 shortAnswer:
   - "Prior authorization is your health plan's approval before you start TMS, so the plan will pay for it."
   - "The clinic usually sends the request for you, with your records. Your part is getting your medication and treatment history together."
-  - "Since 2026, Medicare Advantage and Medicaid plans, including AHCCCS, have to decide standard requests within 7 calendar days, and urgent ones within 72 hours."
+  - "Since 2026, Medicare Advantage and Medicaid plans have to decide standard requests within 7 calendar days, and urgent ones within 72 hours."
   - "Arizona-regulated plans have 14 days for a non-urgent request once they have all the information."
 faq:
   - q: "Can I start TMS while the request is pending?"
@@ -80,7 +80,7 @@ Your pharmacy and your patient portal can fill in dates you don't remember.
 
 It depends on the kind of plan you have:
 
-- **Medicare Advantage, AHCCCS and other Medicaid plans:** since January 1, 2026, a federal rule requires these plans to decide standard requests within 7 calendar days and urgent requests within 72 hours. They also have to give a specific reason if they deny a request.
+- **Medicare Advantage and Medicaid plans:** since January 1, 2026, a federal rule requires these plans to decide standard requests within 7 calendar days and urgent requests within 72 hours. They also have to give a specific reason if they deny a request.
 - **Plans regulated by Arizona:** state law gives plans 14 days for a non-urgent request and 5 days for an urgent one, counted from when they have all the information they need. If the plan misses that deadline, the law treats the request as approved.
 - **Other plans,** including many employer plans: ask your plan what its timeline is.
 

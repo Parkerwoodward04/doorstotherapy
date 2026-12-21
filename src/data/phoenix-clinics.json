@@ -766,7 +766,7 @@
       "postpartum depression"
     ],
     "ages": null,
-    "insuranceNote": "Says many plans including Medicare cover TMS for depression when criteria are met; does not accept AHCCCS",
+    "insuranceNote": "Says many plans including Medicare cover TMS for depression when criteria are met",
     "freeConsult": true,
     "npi": null,
     "verification": "single-source",
@@ -807,7 +807,7 @@
       "postpartum depression"
     ],
     "ages": null,
-    "insuranceNote": "Says many plans cover TMS for depression, including Medicare and most major providers; does not accept AHCCCS",
+    "insuranceNote": "Says many plans cover TMS for depression, including Medicare and most major providers",
     "freeConsult": true,
     "npi": null,
     "verification": "single-source",
@@ -1279,7 +1279,7 @@
       "bipolar disorder"
     ],
     "ages": null,
-    "insuranceNote": "Says most major insurance plans and all forms of Medicare are accepted; does not accept AHCCCS; self-pay for non-covered conditions",
+    "insuranceNote": "Says most major insurance plans and all forms of Medicare are accepted; self-pay for non-covered conditions",
     "freeConsult": true,
     "npi": "1972364149",
     "verification": "two-source",
@@ -1329,7 +1329,7 @@
       "nicotine dependence"
     ],
     "ages": "Site says care is for adults 18 and older",
-    "insuranceNote": "Says in-network with all BCBS plans and nearly all major insurance plans, except the UHC AHCCCS plan",
+    "insuranceNote": "Says in-network with all BCBS plans and nearly all major insurance plans",
     "freeConsult": false,
     "npi": "1588496772",
     "verification": "two-source",

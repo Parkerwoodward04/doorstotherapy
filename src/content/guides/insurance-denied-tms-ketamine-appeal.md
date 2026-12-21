@@ -19,7 +19,7 @@ quoteCards:
 shortAnswer:
   - "Read the denial letter for three things: the reason, your deadline and who to send the appeal to."
   - "Ask your plan for the rules it used to deny you, and ask your clinic to help build the appeal."
-  - "Deadlines depend on your kind of plan. Many private and employer plans give you at least 180 days. AHCCCS gives 60 days. Medicare Advantage gives 65."
+  - "Deadlines depend on your kind of plan. Many private and employer plans give you at least 180 days. Medicare Advantage gives 65."
   - "If the plan says no again, many people can ask for an independent outside review."
 faq:
   - q: "Can my clinic file the appeal for me?"
@@ -45,15 +45,6 @@ sources:
     verified: true
   - title: "Medicare.gov: Appeals in Medicare health plans"
     url: "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/medicare-health-plans"
-    verified: true
-  - title: "42 CFR 438.402: Medicaid managed care appeals (60-day filing window)"
-    url: "https://www.law.cornell.edu/cfr/text/42/438.402"
-    verified: true
-  - title: "42 CFR 438.408: Medicaid managed care appeal timelines and state fair hearings"
-    url: "https://www.law.cornell.edu/cfr/text/42/438.408"
-    verified: true
-  - title: "AHCCCS: Appeal of a health care coverage decision"
-    url: "https://azahcccs.gov/AHCCCS/Downloads/AppealOfHealthCareCoverageDecision-EN.pdf"
     verified: true
   - title: "Arizona DIFI: What is the health care appeals process?"
     url: "https://difi.az.gov/health-care-appeals"
@@ -87,7 +78,6 @@ It depends on the kind of plan you have. Here's what the federal rules say:
 | Employer plan | At least 180 days (your plan may give more) | Up to 30 days before treatment, 60 days after, 72 hours if urgent |
 | Marketplace or other private plan | 180 days | 30 days before treatment, 60 days after |
 | Medicare Advantage | 65 days from the denial notice | 30 days before treatment, 60 days for payment, 72 hours for a fast appeal |
-| AHCCCS or other Medicaid managed care | 60 days from the notice | Up to 30 days, or 72 hours for a fast appeal |
 
 These are the federal rules. Some plans give you more time, and your letter gives your exact deadline. Go by the date on your letter.
 
@@ -106,7 +96,6 @@ If the plan says no twice, you may be able to ask someone outside the plan to de
 
 - **Private and employer plans:** you can usually ask for an external review within 4 months of the final denial. An independent reviewer looks at your case, and your insurer is required by law to accept the reviewer's decision. A standard review is decided within 45 days, or 72 hours if it's urgent. In Arizona, plans regulated by the state follow Arizona's appeals process, which ends in an external, independent review.
 - **Medicare Advantage:** there are five levels of appeal in all, and your plan's letter explains the next one.
-- **AHCCCS:** if your health plan upholds the denial, you can ask for a State Fair Hearing. Federal rules give you up to 120 days from the plan's decision notice, and your notice gives your exact deadline.
 
 ## What if it's IV ketamine?
 
@@ -119,7 +108,6 @@ A denial that calls a treatment experimental or investigational can still be app
 - **Your clinic's billing or insurance team.** This is their everyday work.
 - **Employer plans:** the U.S. Department of Labor's Employee Benefits Security Administration has benefits advisors you can reach through its website.
 - **Arizona state-regulated plans:** the Arizona Department of Insurance and Financial Institutions explains the state's appeals process on its website.
-- **AHCCCS:** your health plan's member services line, and the AHCCCS member pages.
 
 ## Questions to ask your plan about a denial
 

@@ -8,7 +8,7 @@ image: paperwork
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: payer policies change. Recheck Aetna CPB 0469 and Noridian L37086 before this goes live,
 # and confirm the summary of each is fair.
-# Reviewer: also recheck the Ambetter/Arizona Complete Health summary (CP.BH.200, CP.BH.201). AHCCCS criteria not yet confirmed.
+# Reviewer: also recheck the Ambetter/Arizona Complete Health summary (CP.BH.200, CP.BH.201).
 draft: true
 medical: true
 review:
@@ -44,8 +44,6 @@ faq:
     a: "The clinic usually sends it for you, with your diagnosis, your medication history and notes from your psychiatrist."
   - q: "What should I do if my plan says no to TMS?"
     a: "Ask why, in writing, and ask about an appeal. Missing paperwork, like a medication trial that wasn't written down, is a common reason. Your psychiatrist's office can tell you what's missing."
-  - q: "Does AHCCCS cover TMS?"
-    a: "It depends on your AHCCCS health plan. Call the member services number on your card and ask what they need before approving TMS."
 related:
   - what-does-tms-help-with
   - antidepressants-not-working
@@ -79,11 +77,10 @@ Your plan may look different, so treat these as examples, not a promise.
 
 ## Does insurance cover TMS in Arizona?
 
-If you live in Arizona, three kinds of coverage come up most.
+If you live in Arizona, two kinds of coverage come up most.
 
 - **Medicare:** Arizona falls under Noridian's policy, described above.
 - **Ambetter from Arizona Complete Health:** the plan updated its TMS policies effective February 28, 2026. For treatment-resistant depression, it no longer requires that ECT failed first, it accepts psychiatric nurse practitioners as providers, and it asks that you're on an active medication course and in structured talk therapy. Medications generally stay the same during TMS. A separate policy covers Deep TMS for adults with severe OCD that hasn't responded to other treatment, up to 36 sessions to start.
-- **AHCCCS (Arizona Medicaid):** coverage and paperwork depend on your AHCCCS health plan. Call the member services number on your card and ask the five questions below.
 
 Policies change, so check with your plan before you start.
 

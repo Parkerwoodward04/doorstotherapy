@@ -22,14 +22,13 @@ shortAnswer:
   - "Insurance directories are often out of date. In a study that included Phoenix, most listed psychiatric prescribers couldn't offer the caller an appointment."
   - "Call several offices the same day, and ask for the first opening with any prescriber in the practice."
   - "Employer and private plans must answer network questions within one business day, and protect your costs if they gave you wrong network information."
-  - "On AHCCCS? Your plan has deadlines for behavioral health and medication appointments. Call member services if you can't get one in time."
 faq:
   - q: "How many offices should I call?"
     a: "Start with three to five the same morning. Researchers calling directory listings found that only about a quarter of offices had any appointment available, so one call is rarely enough."
   - q: "Is it OK to be on more than one waitlist?"
     a: "Yes. Just call and cancel the extra appointments once you're booked, so the spot goes to someone else."
   - q: "What if the only openings are weeks away?"
-    a: "Book the soonest one anyway, then ask to go on the cancellation list. If you're on AHCCCS and it's past your plan's appointment deadline, tell your health plan."
+    a: "Book the soonest one anyway, then ask to go on the cancellation list."
   - q: "Should I report a wrong listing?"
     a: "Yes. Tell your plan's member services which listing was wrong and how. It helps the next person, and it puts your call on record."
 related:
@@ -47,12 +46,6 @@ sources:
     verified: true
   - title: "CMS: No Surprises Act key responsibilities for health plans"
     url: "https://www.cms.gov/files/document/nsa-key-responsibilities-plans.pdf"
-    verified: true
-  - title: "AHCCCS ACOM 417: Appointment availability, monitoring and reporting (effective Oct 1, 2026)"
-    url: "https://azahcccs.gov/shared/Downloads/ACOM/PolicyFiles/400/417_Appointment_Availability_Monitoring_and_Reporting.pdf"
-    verified: true
-  - title: "AHCCCS member sheet: Appointment timeliness standards"
-    url: "https://www.azahcccs.gov/AHCCCS/Downloads/Timeliness_english.pdf"
     verified: true
   - title: "988 Suicide and Crisis Lifeline"
     url: "https://988lifeline.org/"
@@ -99,24 +92,13 @@ If you get voicemail, leave your name, your number spelled out slowly, your insu
 
 ## What if the directory gave me wrong information?
 
-Federal law, under the No Surprises Act, puts a few duties on employer plans and private health insurance. (Medicaid plans, including AHCCCS, have their own rules, covered in the next section.)
+Federal law, under the No Surprises Act, puts a few duties on employer plans and private health insurance. Medicaid plans have their own rules.
 
 - They have to check and update their provider directory at least every 90 days.
 - They have to answer a phone question about a provider's network status in writing within one business day.
 - If they told you a provider was in network and that turned out to be wrong, they can't charge you more than your in-network cost for that care.
 
 That last one is why a written answer and your call log matter. Report wrong listings to member services too.
-
-## What if I have AHCCCS?
-
-AHCCCS, Arizona's Medicaid program, sets appointment deadlines for its health plans. Under AHCCCS policy:
-
-- **Urgent behavioral health needs:** no later than 24 hours.
-- **First behavioral health assessment:** within 7 calendar days of your referral or request.
-- **First service after that assessment:** within 23 calendar days for adults (21 for members under 18).
-- **Psychotropic medication appointments:** your plan assesses urgency right away, and the appointment should be soon enough that you don't run out of medication, and no later than 30 calendar days.
-
-If you can't get an appointment in those windows, call your health plan's member services and tell them. If that doesn't fix it, AHCCCS has a Clinical Resolution Unit you can contact through its member pages.
 
 ## What if I'm not safe while I wait?
 
