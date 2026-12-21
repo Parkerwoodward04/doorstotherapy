@@ -105,7 +105,7 @@ Some Phoenix-area clinics offer payment plans, sliding-scale fees or medical cre
 
 HSA and FSA money pays for qualified medical expenses, and IRS Publication 502 counts psychiatric care as one. The same publication counts transportation to get medical care, which matters when you're driving to a clinic five days a week. Keep your receipts.
 
-[Parker: How often do self-pay callers ask about payment plans or CareCredit, and what's the one question you'd tell them to ask? Or delete this note.]
+Not every clinic offers the same options. At Serenity Mental Health Centers (my employer), so I'm biased, we don't use CareCredit. Self-pay patients can use an in-house payment plan with 0% interest and no late fees, and we don't send accounts to collections. Whatever clinic you choose, ask: who handles the financing, is there any interest or late fee, and what happens if I miss a payment?
 
 ## How do I work out my own TMS cost?
 
