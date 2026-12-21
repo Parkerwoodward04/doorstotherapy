@@ -1,13 +1,13 @@
 ---
 title: "TMS cost in Phoenix: insurance and self-pay"
-description: "TMS cost in the Phoenix area, in plain numbers: what you pay with private insurance, posted self-pay prices, and what to ask before you book."
+description: "TMS cost in the Phoenix area, in plain numbers: what you pay with private insurance, typical self-pay ranges, and what to ask before you book."
 section: tms
 targetKeyword: tms cost
 published: 2026-12-15
 updated: 2026-12-15
 image: paperwork
 # Written Dec 15, 2026 by the weekday SEO task. Cost and insurance process only: no claims about who qualifies for TMS or how well it works.
-# Self-pay prices are what Phoenix-area clinics posted on their own sites, read Dec 15, 2026. Recheck them before each update.
+# No individual clinics' prices, by Parker's choice (Dec 21, 2026): national self-pay ranges only.
 draft: false
 medical: false
 serenityCta: TMS
@@ -17,7 +17,7 @@ quoteCards:
   - "Ask for the price in writing before session one, not after session ten."
 shortAnswer:
   - "With private insurance, most people pay their deductible first, then a copay or a percentage of each session until they hit their plan's out-of-pocket limit."
-  - "Without insurance, of the Phoenix-area clinics we found that post a price, one lists $350 a session and another $2,500 for a full course. Ask what's included."
+  - "Without insurance, national cost estimates run about $200 to $500 a session and $6,000 to $15,000 for a full course. Ask the clinic for its full-course price."
 faq:
   - q: "Is the mapping visit priced differently from the other sessions?"
     a: "Often, yes. The first session, where the clinic finds the right spot and strength, is billed under its own code (90867), and later sessions are billed under a different code. Ask your clinic and your plan about both."
@@ -46,21 +46,12 @@ sources:
   - title: "TMS List: TMS cost guide (billing codes and financing)"
     url: "https://tmslist.com/tms-cost-guide/"
     verified: true
-  - title: "Redemption Psychiatry: TMS coverage and costs (posted self-pay price)"
-    url: "https://redemptionpsychiatry.com/tms-coverage-and-costs"
-    verified: true
-  - title: "Bella Vida TMS: Financing (posted per-session price)"
-    url: "https://bellavidatms.com/care/financing/"
-    verified: true
-  - title: "Mental Health Center of America: Pricing and insurance (posted accelerated TMS price)"
-    url: "https://mentalhealthcenter.com/pricing-insurance/"
-    verified: true
   - title: "Thervo: How much does TMS therapy cost? (national estimates)"
     url: "https://thervo.com/costs/tms-therapy-cost"
     verified: true
 ---
 
-TMS cost is one of the first things people ask about on the phone, usually right after "Does my insurance cover it?" The short version: the price of TMS is really two numbers: what the clinic charges and what your plan leaves for you. This guide shows how each kind of coverage works for people in the Phoenix area, what clinics here post as self-pay prices, and how to work out your own number before you book.
+TMS cost is one of the first things people ask about on the phone, usually right after "Does my insurance cover it?" The short version: the price of TMS is really two numbers: what the clinic charges and what your plan leaves for you. This guide shows how each kind of coverage works for people in the Phoenix area, what self-pay usually costs, and how to work out your own number before you book.
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. This guide is about how costs work in general, and the questions work at any clinic.
 
@@ -94,17 +85,7 @@ A lot of callers with Blue Cross Blue Shield of Arizona, Aetna, UnitedHealthcare
 
 ## How much does TMS therapy cost without insurance in Phoenix?
 
-Few of the Phoenix-area clinic sites we checked post a price, so treat any number as a starting point and ask for a written quote. Here's what we found on December 15, 2026, as each clinic posted it on its own site. We don't recommend one over another.
-
-| What the clinic posted | Price | What's unclear |
-|---|---|---|
-| One Valley clinic, full course | $2,500 | What's included isn't stated |
-| One Valley clinic, per session | $350 a session | No full-course or evaluation price on the page |
-| One Valley clinic, one-day accelerated course (20 sessions in a day) | $6,000 | A different schedule from a standard course |
-
-At $350 a session, 36 sessions would be $12,600 before any package price, so always ask for the full-course total.
-
-National cost sites give wider ranges, such as $200 to $500 a session and $6,000 to $15,000 for a full course without insurance. Those are estimates, not Phoenix prices.
+Few Phoenix-area clinics post a self-pay price on their websites, and prices change, so talk to the clinic and ask for a written quote. National cost sites put TMS at about $200 to $500 a session and $6,000 to $15,000 for a full course without insurance. Those are estimates, not Phoenix prices. A per-session price adds up fast: a standard course can run 36 sessions, so always ask for the full-course total.
 
 When you compare self-pay prices, ask whether the price includes:
 
@@ -117,8 +98,6 @@ When you compare self-pay prices, ask whether the price includes:
 The first visit is an evaluation, where a provider decides whether to order TMS for you. It helps make sure TMS is the right fit, and insurance typically requires it before it will approve TMS. Insurance usually covers this visit, but ask what your copay or deductible will be for it.
 
 If you're paying for TMS yourself, always check the full-course price with the clinic you're working with. Some clinics charge up to $10,000 for a course.
-
-[Parker: Are you comfortable citing other clinics' posted prices here, even without their names in the text? They're listed in the sources. If not, replace the table with the national ranges only.]
 
 ## Can I pay for TMS over time?
 
