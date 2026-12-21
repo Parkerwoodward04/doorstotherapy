@@ -93,9 +93,9 @@ If you're calling about TMS or IV ketamine, here's a longer list of [questions t
 
 ## What happens after I hang up?
 
-Often you'll get a text or an email with paperwork to fill out before the visit. Some clinics also check your insurance benefits and call you back with what you'd owe. For some treatments, your plan needs to approve it first. That's called prior authorization, and the clinic usually handles it.
+Often you'll get a text or an email with paperwork to fill out before the visit. Some clinics also check your insurance benefits and call you back with what you'd owe. For some treatments, your plan needs to approve it first. That's called [prior authorization](/insurance/prior-authorization-for-tms/), and the clinic usually handles it.
 
-If you don't hear back when they said you would, call again. People slip through the cracks on busy days, and a second call is normal.
+If you don't hear back when they said you would, call again. People slip through the cracks on busy days, and a second call is normal. If nobody calls back at all, here's [how to get a psychiatry appointment when your in-network list goes nowhere](/getting-care/in-network-psychiatrist-no-callback/).
 
 ## What if I'm nervous about calling?
 

@@ -8,6 +8,7 @@ image: notebook
 # DRAFT FOR REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Parker: please check the booking-call section against how intake calls really go.
 # Reviewer: please check the evaluation section.
+# Before publishing: replace the Headspace help page, NAMI helpline FAQ and MDEdge sources with primary sources (e.g., NIMH, APA, peer-reviewed wait-time studies). Added Dec 14, 2026.
 draft: true
 medical: true
 review:

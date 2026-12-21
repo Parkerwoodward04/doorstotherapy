@@ -63,7 +63,7 @@ sources:
     verified: true
 ---
 
-If your insurance said no to TMS or IV ketamine, you can appeal. A lot of people stop at the first letter, and I understand why. It's written in insurance language, it arrives when you're already worn out, and it feels final. It usually isn't. Here's how to appeal an insurance denial for TMS or ketamine, one step at a time.
+If your insurance said no to TMS or IV ketamine, you can appeal. A lot of people stop at the first letter, and I understand why. It's written in insurance language, it arrives when you're already worn out, and it feels final. It usually isn't. Here's how to appeal an insurance denial for TMS or ketamine, one step at a time. If your plan hasn't decided yet, start with [how prior authorization for TMS works](/insurance/prior-authorization-for-tms/).
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS and IV ketamine. The steps here are the same whichever clinic you use. I'm not a lawyer, so treat this as a map and check the details in your own plan's letter.
 
@@ -129,4 +129,4 @@ A denial that calls a treatment experimental or investigational can still be app
 - Can I ask for a fast appeal?
 - If the appeal is denied, how do I ask for an outside review?
 
-If you're still choosing a clinic, [questions to ask a TMS or IV ketamine clinic before you book](/tms/questions-to-ask-tms-ketamine-clinic/) covers cost and insurance questions to ask up front.
+If you're still choosing a clinic, [questions to ask a TMS or IV ketamine clinic before you book](/tms/questions-to-ask-tms-ketamine-clinic/) covers cost and insurance questions to ask up front. If your plan year starts in January, check [what to ask before your deductible resets](/insurance/deductible-resets-january-insurance-checklist/). If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) lists what each clinic says about the insurance it takes.

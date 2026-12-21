@@ -92,14 +92,14 @@ The clock usually starts when your plan has everything it asked for, not when th
 2. **The clinic sends the request** to your plan with your records.
 3. **The plan reviews it.** It may approve it, ask for more information or deny it.
 4. **You get the answer.** Ask the clinic to tell you how many sessions were approved and the end date.
-5. **You schedule.** TMS usually runs several days a week for several weeks, so plan your calendar before session one.
+5. **You schedule.** TMS usually runs several days a week for several weeks, so [plan your calendar](/tms/fitting-tms-sessions-around-work-and-family/) before session one.
 6. **If you need more sessions later,** the clinic may have to ask the plan again.
 
 An approval has a number of sessions and an end date. Know both before your first appointment. Aetna's TMS policy, for example, covers up to 30 sessions plus 6 tapering sessions and reviews anything beyond 36. Your plan may differ.
 
 ## What if the plan says no?
 
-Ask why, in writing. Since 2026, Medicare Advantage and Medicaid plans have to give a specific reason. Other plans have to explain the denial in their letter too. Then talk with your clinic about an appeal.
+Ask why, in writing. Since 2026, Medicare Advantage and Medicaid plans have to give a specific reason. Other plans have to explain the denial in their letter too. Then talk with your clinic about [an appeal](/insurance/insurance-denied-tms-ketamine-appeal/).
 
 ## Questions to ask about prior authorization
 

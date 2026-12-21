@@ -13,8 +13,10 @@ interface Props {
 const { placement, heading = `Get new guides by email` } = Astro.props;
 const code = newsletter.embeds[placement]?.trim();
 const isDev = import.meta.env.DEV;
+// The /newsletter page always shows its form; the boxes elsewhere follow showSignupBoxes.
+const enabled = placement === 'newsletterPage' || newsletter.showSignupBoxes;
 ---
-{(code || newsletter.publicUrl || isDev) && (
+{enabled && (code || newsletter.publicUrl || isDev) && (
   <section class="signup" aria-labelledby={`signup-${placement}`}>
     <h2 id={`signup-${placement}`}>{heading}</h2>
     <p>{newsletter.pitch}</p>
