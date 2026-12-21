@@ -3,8 +3,8 @@ title: "TMS cost in Phoenix: insurance and self-pay"
 description: "TMS cost in the Phoenix area, in plain numbers: what you pay with private insurance, typical self-pay ranges, and what to ask before you book."
 section: tms
 targetKeyword: tms cost
-published: 2026-12-15
-updated: 2026-12-15
+published: 2026-12-21
+updated: 2026-12-21
 image: paperwork
 # Written Dec 15, 2026 by the weekday SEO task. Cost and insurance process only: no claims about who qualifies for TMS or how well it works.
 # No individual clinics' prices, by Parker's choice (Dec 21, 2026): national self-pay ranges only.
@@ -55,7 +55,7 @@ TMS cost is one of the first things people ask about on the phone, usually right
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. This guide is about how costs work in general, and the questions work at any clinic.
 
-TMS prices change, and the first number you hear usually isn't what you end up paying. The difference is making sure the clinic you work with has a team dedicated to lowering your cost with insurance. That's what we do at Serenity Mental Health Centers (my employer), so I'm biased, and no clinic can guarantee what your plan will pay. Most of that work is [prior authorization](/insurance/prior-authorization-for-tms/), a request to your insurance explaining why TMS is the right next step for you. Most plans want to see that you've already tried two or three medications first, so have that list ready, with names and dates.
+TMS prices change, and the first number you hear usually isn't what you end up paying. The difference is making sure the clinic you work with has a team dedicated to lowering your cost with insurance. That's what we do at Serenity (my employer), so keep in mind I'm biased, and no clinic can guarantee what your plan will pay. Most of that work is [prior authorization](/insurance/prior-authorization-for-tms/), a request to your insurance explaining why TMS is the right next step for you. Most plans want to see that you've already tried two or three medications first, so have that list ready, with names and dates.
 
 ## Why is TMS cost so hard to pin down?
 
@@ -81,6 +81,8 @@ If your clinic is in your plan's network, it generally can't bill you the differ
 
 Many plans, Aetna among them, need [prior authorization for TMS](/insurance/prior-authorization-for-tms/) before they'll pay. Without it, you can owe the full cost.
 
+The first visit is an evaluation, where a provider decides whether to order TMS for you. It helps make sure TMS is the right fit, and insurance typically requires it before it will approve TMS. Insurance usually covers this visit, but ask what your copay or deductible will be for it.
+
 A lot of callers with Blue Cross Blue Shield of Arizona, Aetna, UnitedHealthcare or Cigna ask whether Serenity (my employer) is in network, and with those plans it typically is. Still, confirm it for your specific plan. Even within one insurance company, what you pay varies a lot, mostly based on how high your deductible is. If you want a real number, ask the clinic for the billing codes it uses for TMS, then call your insurance and ask what you'd owe for each one.
 
 ## How much does TMS therapy cost without insurance in Phoenix?
@@ -95,9 +97,7 @@ When you compare self-pay prices, ask whether the price includes:
 - Tapering sessions at the end.
 - Follow-up visits with your prescriber.
 
-The first visit is an evaluation, where a provider decides whether to order TMS for you. It helps make sure TMS is the right fit, and insurance typically requires it before it will approve TMS. Insurance usually covers this visit, but ask what your copay or deductible will be for it.
-
-If you're paying for TMS yourself, always check the full-course price with the clinic you're working with. Some clinics charge up to $10,000 for a course.
+If you're paying for TMS yourself, always check the full-course price with the clinic you're working with. Some clinics charge $10,000 or more for a course.
 
 ## Can I pay for TMS over time?
 
@@ -105,7 +105,7 @@ Some Phoenix-area clinics offer payment plans, sliding-scale fees or medical cre
 
 HSA and FSA money pays for qualified medical expenses, and IRS Publication 502 counts psychiatric care as one. The same publication counts transportation to get medical care, which matters when you're driving to a clinic five days a week. Keep your receipts.
 
-Not every clinic offers the same options. At Serenity Mental Health Centers (my employer), so I'm biased, we don't use CareCredit. Self-pay patients can use an in-house payment plan with 0% interest and no late fees, and we don't send accounts to collections. Whatever clinic you choose, ask: who handles the financing, is there any interest or late fee, and what happens if I miss a payment?
+Not every clinic offers the same options. At Serenity (my employer), we don't use CareCredit. Self-pay patients can use an in-house payment plan with 0% interest and no late fees, and we don't send accounts to collections. Whatever clinic you choose, ask: who handles the financing, is there any interest or late fee, and what happens if I miss a payment?
 
 ## How do I work out my own TMS cost?
 
