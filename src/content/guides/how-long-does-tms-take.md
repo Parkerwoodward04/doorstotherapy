@@ -139,9 +139,7 @@ A few things commonly add time:
 
 - **Missing information.** If an Arizona-regulated plan asks for more information, it gets a new 14 days (5 if urgent) after the information arrives. Other plans have their own rules.
 - **A denial.** If the plan says no, an appeal adds time. Read [how to appeal an insurance denial for TMS](/insurance/insurance-denied-tms-ketamine-appeal/).
-- **A change in insurance.** A new plan may need its own approval. Tell your clinic as soon as you know.
-
-[Parker: From the intake side, what most often stalls a request (missing pharmacy dates, old records from an out-of-state prescriber, an outdated insurance card)? Add a general line, and confirm whether a plan change mid-course usually means a new approval.]
+- **A change in insurance.** If you switch plans partway through your course, your new plan will likely have to take over the approval, which can mean restarting the approval process. No one can guarantee how that goes, so tell your clinic as soon as you know.
 - **Missed sessions.** Ask your clinic how missed days are made up, and whether your approval has an end date you need to finish by.
 - **Holidays and clinic closures.** Ask which days the clinic is closed during your course.
 
