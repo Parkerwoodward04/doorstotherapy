@@ -100,7 +100,7 @@ If your clinic is in your plan's network, it generally can't bill you the differ
 
 Many plans, Aetna among them, need [prior authorization for TMS](/insurance/prior-authorization-for-tms/) before they'll pay. Without it, you can owe the full cost.
 
-[Parker: Is there anything you hear often from callers with Blue Cross Blue Shield of Arizona, Aetna, UnitedHealthcare or Cigna plans that's worth adding here, in general terms?]
+A lot of callers with Blue Cross Blue Shield of Arizona, Aetna, UnitedHealthcare or Cigna ask whether Serenity (my employer) is in network, and with those plans it typically is. Still, confirm it for your specific plan. Even within one insurance company, what you pay varies a lot, mostly based on how high your deductible is. If you want a real number, ask the clinic for the billing codes it uses for TMS, then call your insurance and ask what you'd owe for each one.
 
 ## What does TMS cost with Medicare in Arizona?
 
