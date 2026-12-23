@@ -24,7 +24,6 @@ const cityParts = g.cities.map(([city, n]) => `${city} (${n})`);
 const cityList = cityParts.length > 1 ? `${cityParts.slice(0, -1).join(', ')} and ${cityParts.at(-1)}` : cityParts.join('');
 const devices = (name: string) => clinics.filter((c) => c.tmsDevices.some((d) => d.includes(name))).length;
 const neurostar = devices('NeuroStar');
-const accelerated = clinics.filter((c) => c.tmsProtocols.some((p) => /accelerated|SAINT/i.test(p))).length;
 ---
 <BaseLayout title={title} description={description} schema={[clinicListSchema(h1, url, clinics)]}>
   <div class="page directory">
@@ -87,8 +86,7 @@ const accelerated = clinics.filter((c) => c.tmsProtocols.some((p) => /accelerate
         confirm it when you call.
       </p>
       <p>
-        Then compare what the listings show. Here, {g.deepTms} of the {clinics.length} locations list Deep TMS, {neurostar} name the NeuroStar device, and
-        {accelerated} list an accelerated schedule. Call two or three clinics and ask each one the same questions,
+        Then compare what the listings show. Here, {g.deepTms} of the {clinics.length} locations list Deep TMS and {neurostar} name the NeuroStar device. Call two or three clinics and ask each one the same questions,
         so you're comparing answers side by side.
       </p>
 
