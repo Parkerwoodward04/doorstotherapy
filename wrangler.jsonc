@@ -11,5 +11,7 @@
     "not_found_handling": "404-page"
   },
   // Keeps the free preview address (doorstotherapy.<account>.workers.dev) on.
-  "workers_dev": true
+  "workers_dev": true,
+  // Cloudflare's preview builds for pull requests stop if this block is missing. Empty means no preview-only settings.
+  "previews": {}
 }
