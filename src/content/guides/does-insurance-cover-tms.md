@@ -3,7 +3,7 @@ title: "Does insurance cover TMS? A plain-English guide to getting approved"
 description: "Does insurance cover TMS? Usually, for adult depression after medications haven't worked. Here's what plans ask for, what prior authorization means, and what to ask."
 section: insurance
 targetKeyword: does insurance cover tms
-updated: 2026-12-07
+updated: 2026-12-23
 image: paperwork
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: payer policies change. Recheck Aetna CPB 0469 before this goes live,
@@ -25,14 +25,18 @@ sources:
   - title: "Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)"
     url: "https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms"
     verified: true
-  - title: "UCSF Department of Psychiatry: TMS insurance checklist"
-    url: "https://psych.ucsf.edu/sites/psych.ucsf.edu/files/TMS%20insurance%20checklist.pdf"
+  - title: "Cigna Medical Coverage Policy 0383: Transcranial Magnetic Stimulation (effective March 15, 2026)"
+    url: "https://a.static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/en_mm_0383_coveragepositioncriteria_transcranial_magnetic_stimulation.pdf"
+    verified: true
+  - title: "Behavioral Health Business: Evernorth removes prior authorization for TMS services (Feb 19, 2026)"
+    url: "https://bhbusiness.com/2026/02/19/evernorth-removes-prior-authorization-for-tms-services/"
+    verified: true
   - title: "Arizona Complete Health: TMS policy updates (CP.BH.200 and CP.BH.201), effective Feb 28, 2026"
     url: "https://www.azcompletehealth.com/newsroom/PU26056.html"
-    verified: false
+    verified: true
 shortAnswer:
   - "Most major plans cover TMS for adults with major depression once you meet their rules."
-  - "Those rules usually include antidepressants that didn't work, a psychiatrist's diagnosis and approval before you start, called prior authorization."
+  - "Those rules usually include antidepressants that didn't work, a psychiatrist's diagnosis and, often, approval before you start, called prior authorization."
   - "For OCD, anxiety or PTSD, coverage is much less common, so ask your plan but plan for a no."
 faq:
   - q: "How many TMS sessions does insurance usually cover?"
@@ -48,7 +52,7 @@ related:
 
 When people ask me about TMS, the very next question is usually about money: "Does insurance cover TMS?" It's the right question to ask early. A full course is often [30 to 36 sessions](/tms/does-tms-hurt/), and nobody wants to find out about the bill halfway through.
 
-Here's the short answer. Most major plans do cover TMS for adults with major depression, but only after you've met their rules. Those rules almost always include antidepressants that didn't work, a diagnosis from a psychiatrist, and an approval before you start, called prior authorization. For other conditions, coverage is much less common.
+Here's the short answer. Most major plans do cover TMS for adults with major depression, but only after you've met their rules. Those rules almost always include antidepressants that didn't work and a diagnosis from a psychiatrist. Many plans also want to approve treatment before you start, called prior authorization. For other conditions, coverage is much less common.
 
 ## What do insurance plans usually ask for before covering TMS?
 
@@ -75,7 +79,7 @@ Policies change, so check with your plan before you start.
 
 ## What is prior authorization for TMS?
 
-Prior authorization means your insurance has to say yes before treatment starts. The clinic usually sends the request for you, with your diagnosis, your medication history and notes from your psychiatrist.
+Prior authorization means your insurance has to say yes before treatment starts. Not every plan requires it: in 2026, Evernorth dropped it for contracted TMS providers treating Evernorth and Cigna members, though its other rules still apply. Ask your plan. When it is required, the clinic usually sends the request for you, with your diagnosis, your medication history and notes from your psychiatrist.
 
 Insurance approves TMS on paperwork, so your paperwork has to tell the whole story. If a medication you tried isn't written down, the request can stall.
 
@@ -93,7 +97,7 @@ Your pharmacy and patient portal can fill in dates you don't remember. If you've
 
 ## Does insurance cover TMS for anxiety, OCD or PTSD?
 
-Usually not, even when a device is FDA-cleared for the use. Aetna lists OCD among the uses it considers unproven. A few commercial plans do cover OCD, so it's worth asking, but plan for a no.
+Usually not, even when a device is FDA-cleared for the use. Aetna lists OCD among the uses it considers unproven. Some commercial plans do cover OCD. Cigna's policy, for example, covers Deep TMS for adults with OCD who meet its rules. It's worth asking, but plan for a no.
 
 The guide to [what TMS helps with](/tms/what-does-tms-help-with/) has the full list of cleared uses.
 

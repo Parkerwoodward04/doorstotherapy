@@ -3,7 +3,7 @@ title: "Antidepressants stopped working? What to do next"
 description: "Your antidepressant isn't helping, or stopped helping. A calm, step-by-step guide to what to do next and what to ask at your next appointment."
 section: when-meds-dont-work
 targetKeyword: antidepressants not working
-updated: 2026-11-29
+updated: 2026-12-23
 image: path
 # SAMPLE DRAFT. Not reviewed. Must not go live until a licensed clinician has reviewed it.
 # Reviewer notes: check every medical statement against current evidence and labeling;
@@ -15,24 +15,31 @@ review:
   status: pending
 serenityCta: psychiatry
 sources:
-  - title: "National Institute of Mental Health: Depression"
-    url: "https://www.nimh.nih.gov/health/topics/depression"
+  - title: "National Institute of Mental Health: Depression (publication)"
+    url: "https://www.nimh.nih.gov/health/publications/depression"
+    verified: true
+  - title: "MedlinePlus: Depression - stopping your medicines"
+    url: "https://medlineplus.gov/ency/patientinstructions/000570.htm"
+    verified: true
   - title: "FDA: risks of compounded ketamine"
     url: "https://www.fda.gov/drugs/human-drug-compounding/fda-warns-patients-and-health-care-providers-about-potential-risks-associated-compounded-ketamine"
+    verified: true
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
+    verified: true
   - title: "988 Suicide & Crisis Lifeline"
     url: "https://988lifeline.org/"
+    verified: true
   - title: "University of Utah Health (Huntsman Mental Health Institute): Ketamine infusion"
     url: "https://healthcare.utah.edu/hmhi/treatments/ketamine-infusion"
-    verified: false
+    verified: true
 shortAnswer:
   - "Don't stop your medication on your own. Talk with whoever prescribed it first."
   - "A medication that isn't working usually means it's time for a new plan: a dose change, a switch, an add-on or therapy."
   - "If two or more antidepressants haven't helped, ask a psychiatrist about options like TMS, IV ketamine or ECT."
 faq:
   - q: "How long should I give an antidepressant before deciding it isn't working?"
-    a: "Many antidepressants take several weeks to reach their full effect. Ask your prescriber whether yours has had a fair trial at the right dose before you change anything."
+    a: "Antidepressants usually take 4 to 8 weeks to work, according to the National Institute of Mental Health. Ask your prescriber whether yours has had a fair trial at the right dose before you change anything."
   - q: "Can my primary care doctor handle this, or do I need a psychiatrist?"
     a: "Primary care is often a fine place to start. If you've tried two or more antidepressants without relief, it's reasonable to ask for a referral to a psychiatrist."
   - q: "What is treatment-resistant depression?"
@@ -48,13 +55,13 @@ If your antidepressant isn't helping, or it helped for a while and then stopped,
 
 This is one of the most common questions people ask when they call a psychiatry clinic. Here's the path I'd want someone I love to know about.
 
-## First: don't stop your medication on your own
+## Should I stop my antidepressant if it isn't working?
 
-It's tempting to quit a pill that doesn't seem to do anything. But stopping some antidepressants suddenly can cause withdrawal-like symptoms and can make depression worse. Talk with the person who prescribed it first. They can tell you whether and how to taper safely.
+Not on your own. It's tempting to quit a pill that doesn't seem to do anything. But stopping some antidepressants suddenly can cause withdrawal-like symptoms and can make depression worse. Talk with the person who prescribed it first. They can tell you whether and how to taper safely.
 
 If you're having thoughts of suicide or feel unsafe, don't wait for an appointment. Call or text 988, or call 911.
 
-## Step 1: Write down your medication history
+## Step 1: What should I write down before my appointment?
 
 Before your next appointment, make a simple list of every medication you've taken for depression or anxiety. It helps your clinician see the full picture, and many insurers ask for exactly this information before they'll approve newer treatments like TMS. (Here's [how insurance coverage for TMS works](/insurance/does-insurance-cover-tms/).)
 
@@ -64,16 +71,16 @@ Before your next appointment, make a simple list of every medication you've take
 
 Write down what you remember, even if some dates are rough guesses. Your pharmacy or patient portal can usually fill in the gaps.
 
-## Step 2: Ask the basic questions
+## Step 2: Has my medication had a fair chance?
 
 Sometimes a medication hasn't had a fair chance yet. These are good questions to bring to your clinician:
 
-- Have I been on this medication long enough? Many antidepressants take several weeks to reach their full effect.
+- Have I been on this medication long enough? Antidepressants usually take 4 to 8 weeks to work.
 - Is my dose where it should be?
 - Am I taking it the way it was prescribed? (No judgment: missed doses happen to everyone.)
 - Could something else be affecting my mood, like sleep, alcohol, other medications or another health condition?
 
-## Step 3: Know the usual next steps
+## Step 3: What are the usual next steps when antidepressants aren't working?
 
 If the answer is that the medication really isn't working, your clinician may talk with you about options like these:
 
@@ -84,7 +91,7 @@ If the answer is that the medication really isn't working, your clinician may ta
 
 None of these is a failure. Finding the right fit often takes more than one try.
 
-## Step 4: If several medications haven't helped
+## Step 4: What if several medications haven't helped?
 
 When depression hasn't improved after trying at least two antidepressants at a good dose for long enough, clinicians often call it **treatment-resistant depression**. That name sounds scary, but it mostly opens the door to more options:
 
@@ -94,7 +101,7 @@ When depression hasn't improved after trying at least two antidepressants at a g
 
 Each has its own benefits, risks, time commitment and insurance rules. A psychiatrist can help you weigh them for your situation. The [therapy vs. psychiatry vs. TMS guide](/compare/therapy-vs-psychiatry-vs-tms/) lays out how they fit together.
 
-## Step 5: Questions to ask at your next appointment
+## Step 5: What should I ask at my next appointment?
 
 - Do you think this medication has had a fair trial? If not, what would that look like?
 - What would you suggest next, and why?
@@ -102,8 +109,12 @@ Each has its own benefits, risks, time commitment and insurance rules. A psychia
 - What would my insurance need from you, or from me, to cover the next step?
 - Should I be seeing a psychiatrist, not only my primary care doctor?
 
-## When to see a psychiatrist
+## When should I see a psychiatrist?
 
-Many antidepressants are prescribed by primary care doctors, and that's often a fine place to start. If you've tried two or more without relief, it's reasonable to ask for a referral to a psychiatrist. Here's [what happens at a first psychiatrist appointment](/getting-care/first-psychiatrist-appointment/). Psychiatrists focus on mental health medications every day and can offer options that primary care may not.
+Many antidepressants are prescribed by primary care doctors, and that's often a fine place to start. If you've tried two or more without relief, it's reasonable to ask for a referral to a psychiatrist. Psychiatrists focus on mental health medications every day and can offer options that primary care may not.
 
 Wait times for psychiatry can be long, so it can help to call a few places, ask whether they're taking new patients, and ask whether they offer telehealth visits.
+
+## What should I do next?
+
+Start the medication list from Step 1 today, even if it's rough. Then read [what happens at a first psychiatrist appointment](/getting-care/first-psychiatrist-appointment/) so you know what to expect when you call.

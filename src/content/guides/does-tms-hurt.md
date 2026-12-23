@@ -3,7 +3,7 @@ title: "Does TMS hurt? What it actually feels like, session by session"
 description: "Does TMS hurt? Most people feel tapping and some scalp discomfort that eases with more sessions. Here's what each visit feels like and what to ask."
 section: tms
 targetKeyword: does tms hurt
-updated: 2026-12-07
+updated: 2026-12-23
 image: armchair
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the side effect figures, the "who shouldn't have TMS" list and the comfort tips.
@@ -20,6 +20,9 @@ quoteCards:
 sources:
   - title: "Mayo Clinic: Transcranial magnetic stimulation"
     url: "https://www.mayoclinic.org/tests-procedures/transcranial-magnetic-stimulation/about/pac-20384625"
+    verified: true
+  - title: "Mayo Clinic: Treatment-resistant depression (how ECT works)"
+    url: "https://www.mayoclinic.org/diseases-conditions/depression/in-depth/treatment-resistant-depression/art-20044324"
     verified: true
   - title: "Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)"
     url: "https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms"
@@ -64,7 +67,7 @@ Most people find the first few sessions are the hardest. Your scalp is getting u
 
 ## Is TMS the same as shock therapy?
 
-No. Shock therapy usually means ECT (electroconvulsive therapy, one of the [options when medications haven't worked](/when-meds-dont-work/antidepressants-not-working/)), which uses electric current under anesthesia. Mayo Clinic notes that unlike ECT, repetitive TMS doesn't cause seizures or memory loss and doesn't require anesthesia.
+No. Shock therapy usually means ECT (electroconvulsive therapy, one of the [options when medications haven't worked](/when-meds-dont-work/antidepressants-not-working/)), which uses electric current under anesthesia. ECT causes a brief, controlled seizure on purpose. TMS isn't meant to cause one, though a seizure can happen rarely (more under side effects below). Mayo Clinic notes that repetitive TMS also doesn't cause memory loss and doesn't require anesthesia.
 
 That's also why you can usually work and drive between TMS sessions. Cleveland Clinic says your provider may still suggest having someone drive you to your very first appointment, so ask ahead of time.
 
@@ -99,7 +102,7 @@ Mayo Clinic lists these as the common ones, usually mild to moderate:
 - Lightheadedness
 - Twitching of the face muscles during pulses (Cleveland Clinic)
 
-For a sense of scale, in the main trial behind Deep TMS for depression, 26.7% of people getting real treatment reported a headache, compared with 18.9% of people getting a sham (placebo) treatment. Pain at the spot where the coil sat was reported by 5% of the real treatment group and none of the sham group.
+For a sense of scale, in the main trial behind Deep TMS for depression, 26.7% of people getting real treatment reported a headache, compared with 18.9% of people getting a sham (placebo) treatment. Pain at the spot where the coil sat was reported by 5% of the real treatment group and none of the sham group. One person in the real treatment group had a seizure, which the authors linked to heavy drinking the night before.
 
 Serious side effects are rare. Mayo Clinic names seizures, mania (an unusually high mood, mostly in people with bipolar disorder) and hearing loss if your ears aren't protected. That's why earplugs aren't optional.
 
