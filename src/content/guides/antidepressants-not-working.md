@@ -3,7 +3,7 @@ title: "Antidepressants stopped working? What to do next"
 description: "Your antidepressant isn't helping, or stopped helping. A calm, step-by-step guide to what to do next and what to ask at your next appointment."
 section: when-meds-dont-work
 targetKeyword: antidepressants not working
-updated: 2026-11-29
+updated: 2026-12-23
 image: path
 # SAMPLE DRAFT. Not reviewed. Must not go live until a licensed clinician has reviewed it.
 # Reviewer notes: check every medical statement against current evidence and labeling;
@@ -15,24 +15,31 @@ review:
   status: pending
 serenityCta: psychiatry
 sources:
-  - title: "National Institute of Mental Health: Depression"
-    url: "https://www.nimh.nih.gov/health/topics/depression"
+  - title: "National Institute of Mental Health: Depression (publication)"
+    url: "https://www.nimh.nih.gov/health/publications/depression"
+    verified: true
+  - title: "MedlinePlus: Depression - stopping your medicines"
+    url: "https://medlineplus.gov/ency/patientinstructions/000570.htm"
+    verified: true
   - title: "FDA: risks of compounded ketamine"
     url: "https://www.fda.gov/drugs/human-drug-compounding/fda-warns-patients-and-health-care-providers-about-potential-risks-associated-compounded-ketamine"
+    verified: true
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
+    verified: true
   - title: "988 Suicide & Crisis Lifeline"
     url: "https://988lifeline.org/"
+    verified: true
   - title: "University of Utah Health (Huntsman Mental Health Institute): Ketamine infusion"
     url: "https://healthcare.utah.edu/hmhi/treatments/ketamine-infusion"
-    verified: false
+    verified: true
 shortAnswer:
   - "Don't stop your medication on your own. Talk with whoever prescribed it first."
   - "A medication that isn't working usually means it's time for a new plan: a dose change, a switch, an add-on or therapy."
   - "If two or more antidepressants haven't helped, ask a psychiatrist about options like TMS, IV ketamine or ECT."
 faq:
   - q: "How long should I give an antidepressant before deciding it isn't working?"
-    a: "Many antidepressants take several weeks to reach their full effect. Ask your prescriber whether yours has had a fair trial at the right dose before you change anything."
+    a: "Antidepressants usually take 4 to 8 weeks to work, according to the National Institute of Mental Health. Ask your prescriber whether yours has had a fair trial at the right dose before you change anything."
   - q: "Can my primary care doctor handle this, or do I need a psychiatrist?"
     a: "Primary care is often a fine place to start. If you've tried two or more antidepressants without relief, it's reasonable to ask for a referral to a psychiatrist."
   - q: "What is treatment-resistant depression?"
@@ -68,7 +75,7 @@ Write down what you remember, even if some dates are rough guesses. Your pharmac
 
 Sometimes a medication hasn't had a fair chance yet. These are good questions to bring to your clinician:
 
-- Have I been on this medication long enough? Many antidepressants take several weeks to reach their full effect.
+- Have I been on this medication long enough? Antidepressants usually take 4 to 8 weeks to work.
 - Is my dose where it should be?
 - Am I taking it the way it was prescribed? (No judgment: missed doses happen to everyone.)
 - Could something else be affecting my mood, like sleep, alcohol, other medications or another health condition?
