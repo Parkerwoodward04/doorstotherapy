@@ -4,7 +4,7 @@ description: "How long does TMS take in Arizona? Each step from first call to la
 section: tms
 targetKeyword: how long does tms take
 published: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 image: path
 # Drafted Dec 17, 2026 for Parker's review. Timeline and logistics only: no claims about how well TMS works or how soon anyone feels different.
 # Facts checked December 17, 2026 against Cleveland Clinic, BrainsWay, Serenity's "What to expect during TMS" page, Aetna CPB 0469 and A.R.S. 20-3404.
@@ -36,6 +36,12 @@ related:
   - fitting-tms-sessions-around-work-and-family
   - questions-to-ask-tms-ketamine-clinic
 sources:
+  - title: "HCPLive: FDA clears Deep TMS for depression with PTSD symptoms (Dec 7, 2026)"
+    url: "https://www.hcplive.com/view/fda-clears-deep-tms-mdd-comorbid-ptsd"
+    verified: true
+  - title: "Military.com: What veterans should know about MeRT, FDA-cleared for PTSD"
+    url: "https://www.military.com/mert-is-new-fda-cleared-brain-therapy-ptsd-what-veterans-should-know"
+    verified: true
   - title: "BrainsWay: conditions Deep TMS is FDA-cleared to treat"
     url: "https://www.brainsway.com/professionals-faqs/what-mental-health-conditions-is-deep-tms-fda-cleared-to-treat/"
     verified: true
@@ -134,7 +140,7 @@ The wait for approval is a good time to get ready for the weeks ahead:
 
 The most important thing to work on while you wait is you. Think about what you most want to improve, and write down the struggles that weigh on you most day to day. Setting a goal and bringing it to your provider and TMS team helps you get the most out of treatment once you start.
 
-TMS devices are FDA-cleared for depression, and some are also cleared for OCD and for helping adults quit smoking. Some clinics offer TMS for other concerns, such as anxiety or PTSD, but that's off-label, which means using a cleared device for a use it isn't cleared for, and the research there is still early. I'm not a clinician, so your provider decides what's right for you. To play it safe, always check with your insurance about which specific treatments it covers. A good TMS team will work to get your treatment covered.
+TMS devices are FDA-cleared for depression, and some are also cleared for OCD and for helping adults quit smoking. For PTSD, it depends on the device. In 2026, the FDA cleared two specific systems: MeRT, as an add-on treatment for adults with PTSD, and BrainsWay Deep TMS, for certain adults who have depression along with PTSD symptoms. Using a different TMS device for PTSD, or using TMS for anxiety on its own, is generally off-label, which means using a cleared device for a use it isn't cleared for. I'm not a clinician, so your provider decides what's right for you. To play it safe, always check with your insurance about which specific treatments it covers. A good TMS team will work to get your treatment covered.
 
 ## What makes the TMS timeline longer?
 
