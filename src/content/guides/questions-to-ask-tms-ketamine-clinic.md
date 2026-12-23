@@ -68,6 +68,8 @@ Start here, because cost is where the surprises usually are.
 
 The cheapest quote isn't always the lowest bill. Ask what's included before you compare.
 
+For TMS, [what TMS costs in the Phoenix area](/tms/tms-cost-phoenix/) shows how a deductible and a per-visit copay add up over a full course, and what to check in a self-pay price.
+
 ## What if I'm paying for it myself?
 
 Ask for a **Good Faith Estimate**. Under the federal No Surprises Act, if you're uninsured or choose not to use your insurance, the clinic should give you a written estimate of the expected cost. If you schedule at least three business days ahead, you should get it within one business day of scheduling. If you ask before you schedule, you should get it within three business days of asking.

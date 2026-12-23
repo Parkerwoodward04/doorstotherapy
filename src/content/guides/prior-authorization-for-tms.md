@@ -1,5 +1,5 @@
 ---
-title: "Prior authorization for TMS, in plain words: who sends it, how long it takes and what to ask"
+title: "Prior authorization for TMS: who sends it, how long it takes"
 description: "Prior authorization for TMS, explained in plain words: what it is, who sends it, how long your plan has to answer and the questions that keep your start date on track."
 section: insurance
 targetKeyword: prior authorization for TMS
@@ -28,6 +28,8 @@ faq:
     a: "Usually not. A new plan normally means a new approval. Tell your clinic as soon as you know your insurance is changing."
   - q: "What if the plan approves fewer sessions than my clinic asked for?"
     a: "Ask your clinic whether they can ask the plan for more sessions later, and what that takes. If the plan says no, you can appeal."
+  - q: "Do I need prior authorization if I pay for TMS myself?"
+    a: "No. Prior authorization is your plan agreeing to pay, so it only comes up when you use your insurance. If you're paying yourself, ask the clinic for the full-course price in writing before you start."
   - q: "Is prior authorization the same as a referral?"
     a: "No. A referral is a written order from your primary care doctor to see a specialist. Prior authorization is your plan approving a specific service."
 related:
@@ -91,6 +93,8 @@ The clock usually starts when your plan has everything it asked for, not when th
 6. **If you need more sessions later,** the clinic may have to ask the plan again.
 
 An approval has a number of sessions and an end date. Know both before your first appointment. Aetna's TMS policy, for example, covers up to 30 sessions plus 6 tapering sessions and reviews anything beyond 36. Your plan may differ.
+
+An approval says your plan will pay its share. It doesn't tell you what your share is. To work that out from your deductible and copay or coinsurance, read [what TMS costs in the Phoenix area](/tms/tms-cost-phoenix/).
 
 ## What if the plan says no?
 
