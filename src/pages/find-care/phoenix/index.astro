@@ -10,7 +10,7 @@ const ketamine = publishedClinics('phoenix', (c) => c.services.ivKetamine === tr
 const cities = [...new Set([...tms, ...ketamine].map((c) => c.city))].sort();
 import GuideLinks from '../../../components/GuideLinks.astro';
 ---
-<BaseLayout title="Find TMS and IV ketamine care in the Phoenix area" description="A hand-checked directory of TMS clinics and IV ketamine clinics across the Phoenix metro, with what to ask before you call.">
+<BaseLayout title="TMS and IV ketamine clinics in Phoenix, Arizona" description="A hand-checked directory of TMS therapy and IV ketamine clinics in Phoenix, Scottsdale, Mesa, Gilbert and nearby cities, with what to ask before you call.">
   <div class="page directory">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }]} />
     <h1>Find TMS and IV ketamine care in the Phoenix area</h1>
