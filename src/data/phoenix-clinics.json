@@ -1778,5 +1778,207 @@
     "lastVerified": "2026-12-07",
     "published": false,
     "notes": "No NPI record found under this name yet."
+  },
+  {
+    "id": "desert-view-counseling-peoria",
+    "organization": "Desert View Counseling & Consulting",
+    "locationName": "Peoria",
+    "featured": false,
+    "address": "13260 N 94th Dr, Suite 100",
+    "city": "Peoria",
+    "state": "AZ",
+    "zip": "85381",
+    "phone": "(623) 487-7763",
+    "website": "https://www.desertviewcounseling.com/neurostar",
+    "services": {
+      "tms": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "depression with anxiety",
+      "OCD (adjunct)"
+    ],
+    "ages": "TMS for adults, and ages 15 to 21 as an add-on for depression",
+    "insuranceNote": "Says most major insurance providers cover it; names none on its TMS page",
+    "freeConsult": null,
+    "npi": "1124173471",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic TMS page",
+        "url": "https://www.desertviewcounseling.com/neurostar",
+        "what": "NeuroStar TMS in Peoria and Phoenix, both addresses, schedule, conditions, ages"
+      },
+      {
+        "title": "Clinic locations page",
+        "url": "https://www.desertviewcounseling.com/locations/",
+        "what": "Both addresses, phone, medication management and telehealth"
+      },
+      {
+        "title": "NPI Registry: Desert View Counseling and Consulting, Inc.",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=DESERT%20VIEW%20COUNSELING*&state=AZ&limit=50",
+        "what": "NPI 1124173471, active, lists this practice address and phone"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "published": true
+  },
+  {
+    "id": "desert-view-counseling-phoenix",
+    "organization": "Desert View Counseling & Consulting",
+    "locationName": "North Phoenix",
+    "featured": false,
+    "address": "19820 N 7th St, Suite 140",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85024",
+    "phone": "(623) 487-7763",
+    "website": "https://www.desertviewcounseling.com/neurostar",
+    "services": {
+      "tms": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": true
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "depression with anxiety",
+      "OCD (adjunct)"
+    ],
+    "ages": "TMS for adults, and ages 15 to 21 as an add-on for depression",
+    "insuranceNote": "Says most major insurance providers cover it; names none on its TMS page",
+    "freeConsult": null,
+    "npi": "1124173471",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic TMS page",
+        "url": "https://www.desertviewcounseling.com/neurostar",
+        "what": "NeuroStar TMS in Peoria and Phoenix, both addresses, schedule, conditions, ages"
+      },
+      {
+        "title": "Clinic locations page",
+        "url": "https://www.desertviewcounseling.com/locations/",
+        "what": "Both addresses, phone, medication management and telehealth"
+      },
+      {
+        "title": "NPI Registry: Desert View Counseling and Consulting, Inc.",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=DESERT%20VIEW%20COUNSELING*&state=AZ&limit=50",
+        "what": "NPI 1124173471, active, lists this practice address and phone"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "published": true
+  },
+  {
+    "id": "desert-tms-phoenix",
+    "organization": "Desert TMS",
+    "locationName": "at Desert Recovery Centers",
+    "featured": false,
+    "address": "4160 N 108th Ave, Suite 101",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85037",
+    "phone": "(602) 600-0325",
+    "website": "https://desertrecoverycenters.com/treatments/tms-therapy",
+    "services": {
+      "tms": true,
+      "ivKetamine": null,
+      "psychiatry": null,
+      "medicationManagement": null,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [
+      "standard"
+    ],
+    "conditionsListed": [
+      "major depressive disorder",
+      "depression with anxiety",
+      "OCD (adjunct)"
+    ],
+    "ages": "TMS for adults, and ages 15 to 21 as an add-on for depression",
+    "insuranceNote": "Private pay; says it may bill certain commercial plans out-of-network",
+    "freeConsult": null,
+    "npi": "1255274049",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Desert Recovery Centers TMS page",
+        "url": "https://desertrecoverycenters.com/treatments/tms-therapy",
+        "what": "Address, TMS phone, NeuroStar device, schedule, conditions, ages; TMS is provided by Desert TMS LLC, a separately licensed provider on site"
+      },
+      {
+        "title": "NPI Registry: Desert TMS",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=DESERT%20TMS*&state=AZ&limit=50",
+        "what": "NPI 1255274049, active, 4160 N 108th Ave Ste 101"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "published": true
+  },
+  {
+    "id": "healing-horizons-glendale",
+    "organization": "Healing Horizons Psychiatry",
+    "locationName": "Glendale",
+    "featured": false,
+    "address": "17215 N 72nd Dr, Suite A-105",
+    "city": "Glendale",
+    "state": "AZ",
+    "zip": "85308",
+    "phone": "(480) 393-3515",
+    "website": "https://healinghorizons.us/services/tms-depression",
+    "services": {
+      "tms": true,
+      "ivKetamine": null,
+      "psychiatry": true,
+      "medicationManagement": true,
+      "telehealth": null
+    },
+    "tmsDevices": [
+      "NeuroStar"
+    ],
+    "tmsProtocols": [],
+    "conditionsListed": [
+      "depression"
+    ],
+    "ages": null,
+    "insuranceNote": "Says most major insurance is accepted; names no plans",
+    "freeConsult": null,
+    "npi": "1730864034",
+    "verification": "two-source",
+    "sources": [
+      {
+        "title": "Clinic TMS page",
+        "url": "https://healinghorizons.us/services/tms-depression",
+        "what": "NeuroStar TMS for depression at the Glendale clinic only; address, medication management"
+      },
+      {
+        "title": "NPI Registry: Healing Horizons Psychiatry",
+        "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=HEALING%20HORIZONS*&state=AZ&limit=50",
+        "what": "NPI 1730864034, active, same address and phone"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "published": true
   }
 ]
