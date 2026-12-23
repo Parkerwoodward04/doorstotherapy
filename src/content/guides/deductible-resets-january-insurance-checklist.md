@@ -1,5 +1,5 @@
 ---
-title: "Your deductible may reset in January: what to check with your insurance now"
+title: "Deductible resets in January? What to check with your plan"
 description: "If your deductible resets in January, a few calls now can save you money and delays. What to check with your insurance before the new plan year starts."
 section: insurance
 targetKeyword: deductible resets January
@@ -104,5 +104,7 @@ Tell your clinic as soon as you know. Bring them your new card, ask whether they
 ## What if the costs still don't make sense?
 
 Ask your clinic's office for help. Many have someone who checks benefits and can explain what you'd owe. If you're paying yourself, read [questions to ask a TMS or IV ketamine clinic before you book](/tms/questions-to-ask-tms-ketamine-clinic/), including how to get a Good Faith Estimate in writing.
+
+If you're starting TMS, which can mean five visits a week for several weeks, [what TMS costs in the Phoenix area](/tms/tms-cost-phoenix/) walks through the math for a whole course.
 
 If you're looking for a clinic near Phoenix, the [Phoenix-area clinic directory](/find-care/phoenix/) is a good place to start your calls.

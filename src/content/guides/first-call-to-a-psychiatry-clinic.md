@@ -1,5 +1,5 @@
 ---
-title: "What happens when you call a psychiatry or TMS clinic for the first time"
+title: "Calling a psychiatry clinic for the first time? What to know"
 description: "Calling a psychiatry clinic for the first time? What the intake call is like, what they'll ask, what to have ready and what happens after you hang up."
 section: getting-care
 targetKeyword: calling a psychiatry clinic for the first time

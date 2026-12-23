@@ -1,5 +1,5 @@
 ---
-title: "Insurance said no to TMS or IV ketamine? How to appeal, step by step"
+title: "How to appeal an insurance denial for TMS or IV ketamine"
 description: "How to appeal an insurance denial for TMS or IV ketamine: read the letter, get the deadline right for your plan, build your appeal and ask for an outside review."
 section: insurance
 targetKeyword: appeal insurance denial for TMS
@@ -91,6 +91,8 @@ These are the federal rules. Some plans give you more time, and your letter give
 If the plan says no twice, you may be able to ask someone outside the plan to decide.
 
 - **Private and employer plans:** you can usually ask for an external review within 4 months of the final denial. An independent reviewer looks at your case, and your insurer is required by law to accept the reviewer's decision. A standard review is decided within 45 days, or 72 hours if it's urgent. In Arizona, plans regulated by the state follow Arizona's appeals process, which ends in an external, independent review.
+
+If you're thinking about paying for TMS yourself while you wait, [what TMS costs in the Phoenix area](/tms/tms-cost-phoenix/) covers self-pay prices, what a quote should include and payment options.
 
 ## What if it's IV ketamine?
 
