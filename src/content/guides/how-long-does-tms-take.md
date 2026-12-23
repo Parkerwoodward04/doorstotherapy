@@ -66,7 +66,7 @@ How long does TMS take? There are really two answers. The course itself is usual
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. The steps and questions here work at any clinic.
 
-On the phones, this question usually has two parts. The first is how many times you have to come in, which for a full course is usually 36 to 40 sessions. The second is how long each session is and how fast you can finish them all: sessions often run about 30 minutes, and most people come in five days a week, though the schedule is flexible.
+On the phones, this question usually has two parts. The first is how many times you have to come in, which for depression is often about 30 to 36 sessions, depending on the device and diagnosis. The second is how long each session is and how fast you can finish them all: sessions often run about 30 minutes, and most people come in five days a week, though the schedule is flexible.
 
 ## How long does TMS take from start to finish?
 
@@ -134,7 +134,7 @@ The wait for approval is a good time to get ready for the weeks ahead:
 - **Write down your medication history.** List every medication you've taken for your symptoms, the highest dose, when you started and stopped, and why you stopped. Your pharmacy and patient portal can fill in dates.
 - **Gather past providers' names.** The clinic may want records from earlier prescribers or therapists.
 - **Pick your time slot.** Choose a time that works best for you, because consistency matters. Some clinics will work around a complex or changing work schedule. Our guide to [fitting 36 TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) helps you choose one you can keep every weekday.
-- **Talk to work early.** If you'll need a schedule change or leave, start that conversation before your start date. Ask whether the clinic's provider can approve a work accommodation for you. At Serenity (my employer), we've occasionally helped people set that up so they can come in during the workweek.
+- **Talk to work early.** If you'll need a schedule change or leave, start that conversation before your start date. Your employer decides on accommodations, but ask whether the clinic's provider can write a note that supports your request.
 - **Check your deductible.** If your course will run past January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/).
 - **Answer calls from unknown numbers.** Your clinic or plan may call with a question, and a quick answer keeps the clock moving.
 
