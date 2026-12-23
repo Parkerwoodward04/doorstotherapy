@@ -21,6 +21,9 @@ sources:
   - title: "Mayo Clinic: Transcranial magnetic stimulation"
     url: "https://www.mayoclinic.org/tests-procedures/transcranial-magnetic-stimulation/about/pac-20384625"
     verified: true
+  - title: "Mayo Clinic: Treatment-resistant depression (how ECT works)"
+    url: "https://www.mayoclinic.org/diseases-conditions/depression/in-depth/treatment-resistant-depression/art-20044324"
+    verified: true
   - title: "Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)"
     url: "https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms"
     verified: true
