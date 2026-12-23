@@ -8,7 +8,7 @@ updated: 2026-12-15
 image: paperwork
 # Published Dec 15, 2026 with Parker's yes. Insurance process only: what a plan asks for and how long it takes.
 # No claims about who qualifies for TMS or how well it works. That stays in the medical guide "Does insurance cover TMS?", which waits on clinical review.
-# Facts last checked December 15, 2026 against HealthCare.gov, the CMS prior authorization rule (CMS-0057-F), Arizona statute 20-3404 and Aetna CPB 0469.
+# Facts last checked December 15, 2026 against HealthCare.gov, Arizona statute 20-3404 and Aetna CPB 0469.
 # Parker: "the clinic usually sends it" comes from your team's side of the process. Please check it matches how Serenity (my employer) handles it.
 draft: false
 medical: false
@@ -20,7 +20,6 @@ quoteCards:
 shortAnswer:
   - "Prior authorization is your health plan's approval before you start TMS, so the plan will pay for it."
   - "The clinic usually sends the request for you, with your records. Your part is getting your medication and treatment history together."
-  - "Since 2026, Medicare Advantage and Medicaid plans, including AHCCCS, have to decide standard requests within 7 calendar days, and urgent ones within 72 hours."
   - "Arizona-regulated plans have 14 days for a non-urgent request once they have all the information."
 faq:
   - q: "Can I start TMS while the request is pending?"
@@ -40,9 +39,6 @@ sources:
     verified: true
   - title: "HealthCare.gov: Summary of Benefits and Coverage glossary (referral)"
     url: "https://www.healthcare.gov/SBC-GLOSSARY/"
-    verified: true
-  - title: "CMS fact sheet: Interoperability and Prior Authorization Final Rule (CMS-0057-F)"
-    url: "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f"
     verified: true
   - title: "Arizona Revised Statutes 20-3404: Prior authorization requirement timelines"
     url: "https://www.azleg.gov/ars/20/03404.htm"
@@ -80,7 +76,6 @@ Your pharmacy and your patient portal can fill in dates you don't remember.
 
 It depends on the kind of plan you have:
 
-- **Medicare Advantage, AHCCCS and other Medicaid plans:** since January 1, 2026, a federal rule requires these plans to decide standard requests within 7 calendar days and urgent requests within 72 hours. They also have to give a specific reason if they deny a request.
 - **Plans regulated by Arizona:** state law gives plans 14 days for a non-urgent request and 5 days for an urgent one, counted from when they have all the information they need. If the plan misses that deadline, the law treats the request as approved.
 - **Other plans,** including many employer plans: ask your plan what its timeline is.
 
@@ -92,14 +87,14 @@ The clock usually starts when your plan has everything it asked for, not when th
 2. **The clinic sends the request** to your plan with your records.
 3. **The plan reviews it.** It may approve it, ask for more information or deny it.
 4. **You get the answer.** Ask the clinic to tell you how many sessions were approved and the end date.
-5. **You schedule.** TMS usually runs several days a week for several weeks, so plan your calendar before session one.
+5. **You schedule.** TMS usually runs several days a week for several weeks, so [plan your calendar](/tms/fitting-tms-sessions-around-work-and-family/) before session one.
 6. **If you need more sessions later,** the clinic may have to ask the plan again.
 
 An approval has a number of sessions and an end date. Know both before your first appointment. Aetna's TMS policy, for example, covers up to 30 sessions plus 6 tapering sessions and reviews anything beyond 36. Your plan may differ.
 
 ## What if the plan says no?
 
-Ask why, in writing. Since 2026, Medicare Advantage and Medicaid plans have to give a specific reason. Other plans have to explain the denial in their letter too. Then talk with your clinic about an appeal.
+Ask why, in writing. Your plan has to explain the denial in its letter. Then talk with your clinic about [an appeal](/insurance/insurance-denied-tms-ketamine-appeal/).
 
 ## Questions to ask about prior authorization
 

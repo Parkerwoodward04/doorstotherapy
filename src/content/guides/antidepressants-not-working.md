@@ -21,8 +21,6 @@ sources:
     url: "https://www.fda.gov/drugs/human-drug-compounding/fda-warns-patients-and-health-care-providers-about-potential-risks-associated-compounded-ketamine"
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
-  - title: "Medicare Local Coverage Determination L36469: TMS for Major Depressive Disorder"
-    url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=36469"
   - title: "988 Suicide & Crisis Lifeline"
     url: "https://988lifeline.org/"
   - title: "University of Utah Health (Huntsman Mental Health Institute): Ketamine infusion"

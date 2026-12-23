@@ -7,6 +7,7 @@ updated: 2026-12-07
 image: armchair
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the side effect figures, the "who shouldn't have TMS" list and the comfort tips.
+# Before publishing: replace the BrainsWay FAQ source with the FDA clearance record, or drop it if Mayo/Cleveland Clinic already cover the claim. Added Dec 14, 2026.
 draft: true
 medical: true
 review:

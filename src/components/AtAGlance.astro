@@ -12,7 +12,6 @@ const g = glance(clinics);
     <div><dt>Practices</dt><dd>{g.practices}</dd></div>
     <div><dt>Cities</dt><dd>{g.cities.length}</dd></div>
     {focus === 'tms' && <div><dt>List Deep TMS</dt><dd>{g.deepTms}</dd></div>}
-    {focus === 'tms' && <div><dt>Name Medicare</dt><dd>{g.medicare}</dd></div>}
     {focus === 'ketamine' && <div><dt>Also list TMS</dt><dd>{clinics.filter((c) => c.services.tms).length}</dd></div>}
   </dl>
   <p class="small">

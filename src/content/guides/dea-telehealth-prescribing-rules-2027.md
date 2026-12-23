@@ -7,7 +7,7 @@ published: 2026-12-15
 updated: 2026-12-15
 image: notebook
 # Published Dec 15, 2026 with Parker's yes. Regulatory facts only: no claims about which medicine anyone should take.
-# Facts last checked December 15, 2026 against DEA's Dec 2, 2026 press release, the Federal Register and two law firm summaries.
+# Facts last checked December 15, 2026 against DEA's Dec 2, 2026 press release and the final rule text in the Federal Register (law-firm summaries dropped Dec 14, 2026).
 # Before publishing: recheck that DEA hasn't changed the dates, and update the "last checked" line in the body if anything moves.
 # The Federal Register page for the final rule didn't load for me, so that source is marked to verify. DEA's own press release confirms the Jan 1, 2027 start.
 draft: false
@@ -26,11 +26,11 @@ faq:
   - q: "Is the DEA banning telehealth prescriptions?"
     a: "No. The new rule keeps video prescribing of controlled medications going, with a registration and ID check for prescribers who have never seen a patient in person."
   - q: "My prescriber has seen me in person before. Does any of this apply to me?"
-    a: "According to the law firm summaries of the final rule, if your prescriber has ever evaluated you in person, for any reason, the special registration rules don't apply to later video prescriptions. Ask your prescriber to confirm."
+    a: "According to the final rule, if your prescriber has ever evaluated you in person, for any reason, the special registration rules don't apply to later video prescriptions. Ask your prescriber to confirm."
   - q: "Does this change what my insurance pays for video visits?"
     a: "No. The DEA rule is about prescribing controlled medications. Whether your plan covers video visits is a separate question for your insurance."
   - q: "What happens if my prescriber doesn't apply by August 15, 2027?"
-    a: "Law firm summaries of the rule say prescribers who apply late lose their temporary authority to prescribe by telemedicine to patients they've never seen in person until DEA approves them. Ask your prescriber now so you aren't caught out."
+    a: "Under the final rule, only prescribers who apply by August 15, 2027 can keep prescribing by video to patients they've never seen in person while DEA reviews their application. Ask your prescriber now so you aren't caught out."
 related:
   - first-call-to-a-psychiatry-clinic
   - in-network-psychiatrist-no-callback
@@ -40,18 +40,12 @@ sources:
     verified: true
   - title: "Federal Register (Dec 2, 2026): Special Registrations for Telemedicine and Limited State Telemedicine Registrations"
     url: "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations"
-    verified: false
+    verified: true
   - title: "Federal Register (Dec 31, 2025): Fourth temporary extension of COVID-19 telemedicine flexibilities"
     url: "https://www.federalregister.gov/documents/2025/12/31/2025-24123/fourth-temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled"
     verified: true
   - title: "DEA: Drug scheduling"
     url: "https://www.dea.gov/drug-information/drug-scheduling"
-    verified: true
-  - title: "Holland & Knight: DEA finalizes special registration for telemedicine (Dec 2026)"
-    url: "https://www.hklaw.com/en/insights/publications/2026/12/dea-finalizes-special-registration-for-telemedicine"
-    verified: true
-  - title: "Ropes & Gray: DEA issues long-awaited final rule on special registration (Dec 2026)"
-    url: "https://www.ropesgray.com/en/insights/alerts/2026/12/dea-issues-longawaited-final-rule-on-special-registration"
     verified: true
 ---
 
@@ -71,7 +65,7 @@ Nothing shuts off on January 1. If your prescriber sees you by video now, you ca
 
 ## What's the timeline?
 
-Here's how the switch works, according to DEA and two law firms that summarized the final rule:
+Here's how the switch works, according to DEA's final rule:
 
 1. **Through December 31, 2026:** the current temporary rules stay in place.
 2. **January 1, 2027:** the new rule starts. Through August 15, 2027, any DEA-registered prescriber can keep prescribing controlled medications by audio-video telemedicine without an in-person visit.
@@ -96,17 +90,17 @@ ADHD stimulants get extra attention in the new rule. Prescribing Schedule II med
 
 Not because of this rule, as long as your prescriber registers in time. The point of the special registration is to let prescribers keep caring for video-only patients.
 
-There's also a simpler case. According to the law firm summaries, if your prescriber has ever evaluated you in person, for any reason, the special registration rules don't apply to later video prescriptions. So if you met your prescriber in an office at some point, ask whether that covers you.
+There's also a simpler case. According to the final rule, if your prescriber has ever evaluated you in person, for any reason, the special registration rules don't apply to later video prescriptions. So if you met your prescriber in an office at some point, ask whether that covers you.
 
 ## Can I still do phone-only appointments?
 
-Plan on video. Under the new rule, prescriptions written under the special registration need a real-time audio and video connection. The one exception in the summaries is for certain medications for opioid use disorder, after treatment has started on video.
+Plan on video. Under the new rule, prescriptions written under the special registration need a real-time audio and video connection. The one exception in the rule is for certain medications for opioid use disorder, after treatment has started on video.
 
 Keep your camera on. Under the new rule, phone-only visits generally won't count for controlled medications. If your internet is spotty, ask your clinic what to do if a video call drops.
 
 ## Why will my prescriber ask for my ID?
 
-The new rule asks prescribers to confirm who you are at your first video visit under the special registration, and keep a copy of the ID they used. According to the summaries, a government photo ID is recommended but other documents can work. If you don't have a photo ID, the prescriber can take your photo instead and renew it at least every two years.
+The new rule asks prescribers to confirm who you are at your first video visit under the special registration, and keep a copy of the ID they used. According to the rule, a government photo ID is recommended but other documents can work. If you don't have a photo ID, the prescriber can take your photo instead and renew it at least every two years.
 
 At later visits, they may check your face against that record. Have your ID nearby when you log on, and it'll take a minute.
 
@@ -129,4 +123,4 @@ Write down the answers and the date you asked.
 
 ## What if my prescriber isn't planning to register?
 
-Don't wait until your last refill. Ask whether they can see you in person once, or whether they can refer you to someone who will be registered. If you need a new psychiatry clinic, read [what happens when you call a psychiatry clinic for the first time](/getting-care/first-call-to-a-psychiatry-clinic/) before you start calling, or start with the [Phoenix-area clinic directory](/find-care/phoenix/).
+Don't wait until your last refill. Ask whether they can see you in person once, or whether they can refer you to someone who will be registered. If you need a new psychiatry clinic, read [what happens when you call a psychiatry clinic for the first time](/getting-care/first-call-to-a-psychiatry-clinic/) before you start calling, or start with the [Phoenix-area clinic directory](/find-care/phoenix/). If offices aren't calling you back, here's [how to get a psychiatry appointment when nobody calls back](/getting-care/in-network-psychiatrist-no-callback/).

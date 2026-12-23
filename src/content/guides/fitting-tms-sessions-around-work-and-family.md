@@ -60,7 +60,7 @@ I work at Serenity Mental Health Centers (my employer), which offers TMS. Every 
 
 ## How often are TMS sessions, and how long do they take?
 
-According to Cleveland Clinic, a common schedule is five days a week for four to six weeks. For depression, that's often about 30 to 36 sessions. Aetna's TMS policy, for example, covers 30 sessions over six weeks plus 6 tapering sessions.
+According to Cleveland Clinic, a common schedule is five days a week for four to six weeks. For depression, that's often about 30 to 36 sessions. Aetna's TMS policy, for example, covers 30 sessions over six weeks plus 6 tapering sessions. Your plan's approval sets how many sessions it covers, so it helps to know [how prior authorization for TMS works](/insurance/prior-authorization-for-tms/).
 
 How long each visit takes depends on the type of TMS:
 

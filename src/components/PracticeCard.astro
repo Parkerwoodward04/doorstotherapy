@@ -33,7 +33,7 @@ if (focus === 'tms') {
 atSome('Medication management', share((c) => !!c.services.medicationManagement));
 atSome('Telehealth', share((c) => !!c.services.telehealth));
 
-// Insurance the practice names on its own site, across its locations: "Aetna, Cigna, Medicare +3".
+// Insurance the practice names on its own site, across its locations: "Aetna, Cigna, Humana +3".
 const named = new Set(locations.flatMap(insurersNamed));
 const plans = insurers.filter((i) => named.has(i.id)).map((i) => (i.id === 'bcbs' ? 'BCBS' : i.label));
 const shown = plans.slice(0, 3);

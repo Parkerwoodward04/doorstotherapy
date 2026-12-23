@@ -7,6 +7,7 @@ updated: 2026-12-07
 image: conversation
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the "who it's usually for" lines and the table.
+# Before publishing: replace the Headspace help page source with a primary source (e.g., NIMH or APA). Added Dec 14, 2026.
 draft: true
 medical: true
 review:
@@ -24,9 +25,6 @@ sources:
     verified: true
   - title: "Mayo Clinic: Transcranial magnetic stimulation"
     url: "https://www.mayoclinic.org/tests-procedures/transcranial-magnetic-stimulation/about/pac-20384625"
-    verified: true
-  - title: "Medicare LCD L37086 (Noridian): Transcranial Magnetic Stimulation"
-    url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=37086"
     verified: true
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
@@ -51,7 +49,7 @@ faq:
   - q: "Can a therapist prescribe medication?"
     a: "No. Psychologists and counselors don't prescribe. Psychiatrists and psychiatric nurse practitioners do."
   - q: "Is TMS ever the first step?"
-    a: "Rarely. It usually comes up after antidepressants haven't helped, and insurance plans like Aetna and Medicare ask for medication trials before they cover it."
+    a: "Rarely. It usually comes up after antidepressants haven't helped, and insurance plans like Aetna ask for medication trials before they cover it."
 related:
   - first-psychiatrist-appointment
   - what-does-tms-help-with
@@ -100,7 +98,7 @@ Cleveland Clinic points out that your primary care provider is often a good firs
 
 ## When is TMS an option?
 
-TMS usually comes up after medications haven't worked. Insurance policies reflect that (more in the [TMS insurance guide](/insurance/does-insurance-cover-tms/)). Medicare in Arizona and much of the West, for example, asks for severe depression, medications that didn't work or couldn't be tolerated, and a trial of talk therapy before it covers TMS. Aetna asks for several medication trials too.
+TMS usually comes up after medications haven't worked. Insurance policies reflect that (more in the [TMS insurance guide](/insurance/does-insurance-cover-tms/)). Aetna, for example, asks for several medication trials before it covers TMS.
 
 So TMS is rarely the first door. If you've tried two or more antidepressants and still don't feel like yourself, it's worth asking a psychiatrist whether you'd be a candidate.
 

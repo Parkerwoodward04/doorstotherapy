@@ -71,6 +71,9 @@ export const analytics = {
 
 export const newsletter = {
   name: 'Secrets of Therapy',
+  // Turn the "New guides in your inbox" box on the homepage, guides list and end of guides on or off.
+  // Off (Dec 14, 2026) until there's a signup form that submits directly on doorstotherapy.com.
+  showSignupBoxes: false,
   pitch: 'One short email when a new guide goes up, plus honest notes on mental health and ambition. No spam, unsubscribe anytime.',
   // Your public Beehiiv page, e.g. https://secretsoftherapy.beehiiv.com/ (used as a fallback link).
   publicUrl: 'https://secretsoftherapy.beehiiv.com/',
@@ -99,6 +102,8 @@ export const sections = {
     title: 'Getting care',
     door: 'I need a psychiatrist',
     blurb: 'Your first appointment, what happens when you call a clinic, wait times and what to bring.',
+    // Search results description for the section page (140 to 160 characters). Falls back to the blurb.
+    description: 'Plain-language guides to getting mental health care: what happens when you call a clinic, getting a psychiatry appointment and what to bring to the first one.',
   },
   'when-meds-dont-work': {
     title: "When meds don't work",
@@ -109,6 +114,7 @@ export const sections = {
     title: 'TMS',
     door: "I'm curious about TMS",
     blurb: 'What TMS is, what it feels like, how long it takes and what it costs.',
+    description: 'Plain-language TMS guides for people in Arizona: the questions to ask a TMS clinic before you book, and how to fit sessions around work and family.',
   },
   ketamine: {
     title: 'Ketamine',
@@ -119,6 +125,7 @@ export const sections = {
     title: 'Insurance',
     door: 'I have insurance questions',
     blurb: 'What your plan covers, prior authorization and what to do after a denial.',
+    description: 'Plain-language insurance guides for TMS and mental health care: prior authorization, appealing a denial and what to check before your deductible resets.',
   },
   compare: {
     title: 'Compare options',

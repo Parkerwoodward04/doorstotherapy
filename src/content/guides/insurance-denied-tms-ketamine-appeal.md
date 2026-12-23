@@ -7,7 +7,7 @@ published: 2026-12-15
 updated: 2026-12-15
 image: paperwork
 # Published Dec 15, 2026 with Parker's yes. Insurance process only: no claims about who should get TMS or ketamine or how well they work.
-# Facts last checked December 15, 2026 against HealthCare.gov, the Department of Labor, Medicare.gov, 42 CFR 438 and Aetna's policy page.
+# Facts last checked December 15, 2026 against HealthCare.gov, the Department of Labor and Aetna's policy page.
 # Aetna's ketamine policy is used only as an example of how a plan can label a treatment. Recheck it before publishing (last reviewed by Aetna Dec 30, 2025).
 draft: false
 medical: false
@@ -19,11 +19,11 @@ quoteCards:
 shortAnswer:
   - "Read the denial letter for three things: the reason, your deadline and who to send the appeal to."
   - "Ask your plan for the rules it used to deny you, and ask your clinic to help build the appeal."
-  - "Deadlines depend on your kind of plan. Many private and employer plans give you at least 180 days. AHCCCS gives 60 days. Medicare Advantage gives 65."
+  - "Deadlines depend on your kind of plan. Many private and employer plans give you at least 180 days."
   - "If the plan says no again, many people can ask for an independent outside review."
 faq:
   - q: "Can my clinic file the appeal for me?"
-    a: "Often, yes, or at least help. Under Medicare Advantage, for example, you, your representative or your doctor can file. Ask your clinic what they usually do and what they need from you."
+    a: "Often, yes, or at least help. Ask your clinic what they usually do and what they need from you."
   - q: "Does an appeal cost money?"
     a: "Filing an internal appeal with your plan doesn't. For an outside review, HealthCare.gov says there's no charge under the federal process, and a state or contracted process can charge no more than $25."
   - q: "What if my plan calls the treatment experimental?"
@@ -43,18 +43,6 @@ sources:
   - title: "U.S. Department of Labor (EBSA): Filing a claim for your health benefits"
     url: "https://dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits"
     verified: true
-  - title: "Medicare.gov: Appeals in Medicare health plans"
-    url: "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/medicare-health-plans"
-    verified: true
-  - title: "42 CFR 438.402: Medicaid managed care appeals (60-day filing window)"
-    url: "https://www.law.cornell.edu/cfr/text/42/438.402"
-    verified: true
-  - title: "42 CFR 438.408: Medicaid managed care appeal timelines and state fair hearings"
-    url: "https://www.law.cornell.edu/cfr/text/42/438.408"
-    verified: true
-  - title: "AHCCCS: Appeal of a health care coverage decision"
-    url: "https://azahcccs.gov/AHCCCS/Downloads/AppealOfHealthCareCoverageDecision-EN.pdf"
-    verified: true
   - title: "Arizona DIFI: What is the health care appeals process?"
     url: "https://difi.az.gov/health-care-appeals"
     verified: true
@@ -63,7 +51,7 @@ sources:
     verified: true
 ---
 
-If your insurance said no to TMS or IV ketamine, you can appeal. A lot of people stop at the first letter, and I understand why. It's written in insurance language, it arrives when you're already worn out, and it feels final. It usually isn't. Here's how to appeal an insurance denial for TMS or ketamine, one step at a time.
+If your insurance said no to TMS or IV ketamine, you can appeal. A lot of people stop at the first letter, and I understand why. It's written in insurance language, it arrives when you're already worn out, and it feels final. It usually isn't. Here's how to appeal an insurance denial for TMS or ketamine, one step at a time. If your plan hasn't decided yet, start with [how prior authorization for TMS works](/insurance/prior-authorization-for-tms/).
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS and IV ketamine. The steps here are the same whichever clinic you use. I'm not a lawyer, so treat this as a map and check the details in your own plan's letter.
 
@@ -86,8 +74,6 @@ It depends on the kind of plan you have. Here's what the federal rules say:
 | --- | --- | --- |
 | Employer plan | At least 180 days (your plan may give more) | Up to 30 days before treatment, 60 days after, 72 hours if urgent |
 | Marketplace or other private plan | 180 days | 30 days before treatment, 60 days after |
-| Medicare Advantage | 65 days from the denial notice | 30 days before treatment, 60 days for payment, 72 hours for a fast appeal |
-| AHCCCS or other Medicaid managed care | 60 days from the notice | Up to 30 days, or 72 hours for a fast appeal |
 
 These are the federal rules. Some plans give you more time, and your letter gives your exact deadline. Go by the date on your letter.
 
@@ -105,8 +91,6 @@ These are the federal rules. Some plans give you more time, and your letter give
 If the plan says no twice, you may be able to ask someone outside the plan to decide.
 
 - **Private and employer plans:** you can usually ask for an external review within 4 months of the final denial. An independent reviewer looks at your case, and your insurer is required by law to accept the reviewer's decision. A standard review is decided within 45 days, or 72 hours if it's urgent. In Arizona, plans regulated by the state follow Arizona's appeals process, which ends in an external, independent review.
-- **Medicare Advantage:** there are five levels of appeal in all, and your plan's letter explains the next one.
-- **AHCCCS:** if your health plan upholds the denial, you can ask for a State Fair Hearing. Federal rules give you up to 120 days from the plan's decision notice, and your notice gives your exact deadline.
 
 ## What if it's IV ketamine?
 
@@ -119,7 +103,6 @@ A denial that calls a treatment experimental or investigational can still be app
 - **Your clinic's billing or insurance team.** This is their everyday work.
 - **Employer plans:** the U.S. Department of Labor's Employee Benefits Security Administration has benefits advisors you can reach through its website.
 - **Arizona state-regulated plans:** the Arizona Department of Insurance and Financial Institutions explains the state's appeals process on its website.
-- **AHCCCS:** your health plan's member services line, and the AHCCCS member pages.
 
 ## Questions to ask your plan about a denial
 
@@ -129,4 +112,4 @@ A denial that calls a treatment experimental or investigational can still be app
 - Can I ask for a fast appeal?
 - If the appeal is denied, how do I ask for an outside review?
 
-If you're still choosing a clinic, [questions to ask a TMS or IV ketamine clinic before you book](/tms/questions-to-ask-tms-ketamine-clinic/) covers cost and insurance questions to ask up front.
+If you're still choosing a clinic, [questions to ask a TMS or IV ketamine clinic before you book](/tms/questions-to-ask-tms-ketamine-clinic/) covers cost and insurance questions to ask up front. If your plan year starts in January, check [what to ask before your deductible resets](/insurance/deductible-resets-january-insurance-checklist/). If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) lists what each clinic says about the insurance it takes.

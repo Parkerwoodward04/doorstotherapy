@@ -85,10 +85,6 @@ export function telLink(phone: string): string {
   return `tel:+1${phone.replace(/\D/g, '')}`;
 }
 
-export function mentionsMedicare(c: Clinic): boolean {
-  return /medicare/i.test(c.insuranceNote ?? '');
-}
-
 /**
  * Insurers the clinic itself names on its website (from insuranceNote), for the insurance filter.
  * Words after "except" or "does not accept" are dropped so a plan a clinic turns away never matches.
@@ -98,7 +94,6 @@ export const insurers = [
   { id: 'bcbs', label: 'Blue Cross Blue Shield', re: /blue cross|bcbs|anthem/i },
   { id: 'cigna', label: 'Cigna', re: /cigna/i },
   { id: 'humana', label: 'Humana', re: /humana/i },
-  { id: 'medicare', label: 'Medicare', re: /medicare/i },
   { id: 'tricare', label: 'TRICARE', re: /tricare|triwest/i },
   { id: 'uhc', label: 'UnitedHealthcare', re: /unitedhealthcare|\buhc\b|optum/i },
 ] as const;
@@ -120,7 +115,6 @@ export function glance(list: Clinic[]) {
     practices: new Set(list.map((c) => c.organization)).size,
     cities: [...cities.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
     deepTms: list.filter(isDeepTms).length,
-    medicare: list.filter((c) => insurersNamed(c).includes('medicare')).length,
     namesInsurers: list.filter((c) => insurersNamed(c).length > 0).length,
     lastCheck: latestCheck(list),
   };

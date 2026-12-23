@@ -9,6 +9,7 @@ image: sunlitRoom
 # Reviewer: please check every clearance date against the FDA 510(k) database and the device labels,
 # and the insurance summary against current payer policies. Sources marked "to verify" were researched
 # on Nov 30, 2026 but not reopened for this draft.
+# Before publishing: replace the BrainsWay FAQ and HCPLive sources with the FDA 510(k)/De Novo records for each clearance (accessdata.fda.gov). Added Dec 14, 2026.
 draft: true
 medical: true
 review:
@@ -26,9 +27,6 @@ sources:
     verified: true
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
-    verified: true
-  - title: "Medicare LCD L37086 (Noridian): Transcranial Magnetic Stimulation"
-    url: "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=37086"
     verified: true
   - title: "Psychiatric Times: FDA-cleared TMS for MDD, OCD and anxious depression"
     url: "https://www.psychiatrictimes.com/view/newly-fda-cleared-tms-for-major-depressive-disorder-obsessive-compulsive-disorder-and-anxious-depression"
@@ -104,9 +102,9 @@ Promising isn't the same as proven. Some clinics offer TMS for these conditions 
 
 ## Does insurance cover TMS for my condition?
 
-For adult depression, many plans do cover TMS once certain boxes are checked. Aetna's policy, for example, asks for (among other things) a psychiatrist's diagnosis of severe major depression, two antidepressants from different classes tried for at least 8 weeks each, plus an add-on medication tried for 8 weeks. Medicare in Arizona, Utah, Idaho and much of the West (Noridian's policy) asks for a severe depression diagnosis, medications that didn't work or couldn't be tolerated, a trial of evidence-based talk therapy, and an order from a psychiatrist who examined you.
+For adult depression, many plans do cover TMS once certain boxes are checked. Aetna's policy, for example, asks for (among other things) a psychiatrist's diagnosis of severe major depression, two antidepressants from different classes tried for at least 8 weeks each, plus an add-on medication tried for 8 weeks.
 
-Outside depression, coverage gets thin. Aetna lists OCD among the uses it considers unproven. Noridian's Medicare policy calls all uses other than depression experimental. Every plan is different, so call yours. The [guide to TMS insurance coverage](/insurance/does-insurance-cover-tms/) walks through the questions to ask.
+Outside depression, coverage gets thin. Aetna lists OCD among the uses it considers unproven. Every plan is different, so call yours. The [guide to TMS insurance coverage](/insurance/does-insurance-cover-tms/) walks through the questions to ask.
 
 ## Questions to ask a TMS clinic
 
