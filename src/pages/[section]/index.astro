@@ -26,7 +26,7 @@ const schema = [
   },
 ];
 ---
-<BaseLayout title={`${s.title}: plain-language guides`} description={s.blurb} schema={schema}>
+<BaseLayout title={`${s.title}: plain-language guides`} description={'description' in s ? s.description : s.blurb} schema={schema}>
   <div class="page">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: s.title, href: `/${id}/` }]} />
     <h1>{s.title}</h1>
