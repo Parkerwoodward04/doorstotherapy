@@ -108,6 +108,18 @@ Like TMS, IV ketamine usually comes up after antidepressants haven't helped. It 
 
 If you're curious, ask a psychiatrist whether it fits your situation, what the clinic's monitoring looks like and what the full series will cost.
 
+## What should I ask before I choose?
+
+Take these to your primary care doctor, a therapist or a psychiatrist:
+
+- Based on what I've told you, would you start with therapy, medication or both? Why?
+- What would make you suggest a different option later?
+- Have I tried enough medication for TMS or IV ketamine to be worth discussing?
+- What are the risks and side effects of each option for me?
+- How much time will this take each week, and for how long?
+- What does my insurance need before it will cover this, and what would I pay?
+- How will we know if it's working, and when will we check?
+
 ## So where should I start?
 
 - **If you're not sure what's going on:** start with your primary care doctor or a psychiatric evaluation.
