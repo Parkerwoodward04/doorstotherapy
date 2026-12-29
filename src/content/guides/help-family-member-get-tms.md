@@ -24,7 +24,7 @@ shortAnswer:
   - "An Arizona health care or mental health care power of attorney is for when the person can't make decisions. It isn't needed for helping an adult who can."
 faq:
   - q: "Can I book a TMS consult for my spouse or adult child?"
-    a: "You can call and ask how booking works, but the clinic will usually need to talk with the person who'll be the patient, since they'll be the one answering the intake questions and agreeing to care."
+    a: "You can call and ask how booking works, but your spouse or adult child needs to be on the call. The clinic needs their explicit permission to schedule, and they'll answer the intake questions themselves."
   - q: "Will the clinic tell me if my parent has an appointment?"
     a: "Not unless your parent has said it's OK, either in front of the clinic or on a signed release. If they haven't, many clinics won't confirm it either way."
   - q: "My adult child is on my plan and wants their care kept private. Is that possible?"
@@ -65,13 +65,13 @@ sources:
     verified: true
 ---
 
-If you're trying to help a family member get TMS in Arizona, the clinic and the insurance company can only say so much to you, and that's where families often get stuck. This guide covers what they can and can't share, the forms that let you help, and how to make the first calls together so nobody gets stuck.
+If you're trying to help a family member get TMS in Arizona, the clinic and the insurance company can only say so much to you, and that's where families often get stuck. This guide covers what they can and can't share, the forms that let you help, and how to make the first calls together.
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. This guide is about privacy rules and paperwork in general, and it applies whichever clinic you choose.
 
 This guide is about adults. For a child under 18, the rules for parents are different.
 
-[Parker: In general terms, no caller details: what do family members most often ask or get stuck on when they call about TMS for someone else?]
+When family members call me about TMS for someone else, they usually want to know three things: what it will cost, what the schedule looks like, and which types of TMS the clinic offers and what their loved one could get out of it. The first two you can start on yourself, with the [Phoenix TMS cost guide](/tms/tms-cost-phoenix/) and [fitting sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/). The third is a question for the consult, with your family member there, because the answer depends on them.
 
 ## What can a TMS clinic tell me about my family member?
 
@@ -80,10 +80,8 @@ Not much, unless your family member says it's OK. TMS clinics follow HIPAA, the 
 In practice, that means a clinic will usually:
 
 - answer general questions anyone could ask, like which insurance it takes or how its schedule works
-- may not confirm whether your family member is a patient or has an appointment, unless they've agreed
+- not book, change or discuss an appointment for your family member unless they've given permission
 - not discuss their consult, their approval or their sessions with you
-
-[Parker: In general, will clinics confirm or deny that someone is a patient to a family caller without a release? Keep or cut that bullet?]
 
 HHS calls HIPAA a minimum. State law and professional ethics rules can be stricter, so some clinics may say less, not more.
 
@@ -105,11 +103,11 @@ Here is one way to do it:
 4. **Ask the clinic for its release form** if they'd like you to be able to call on your own later.
 5. **Call the insurance plan the same way,** together, and ask the cost and insurance questions in the [questions-to-ask guide](/tms/questions-to-ask-tms-ketamine-clinic/).
 
-[Parker: Does the patient usually have to be on the call to book a TMS consult, or can a family member start it? The first FAQ says the clinic will usually need to talk with the patient.]
+From my side of the phone: to schedule for someone else, the clinic needs the patient's explicit permission, said out loud on the call. So the patient is the one who has to be there, even if you do most of the talking.
 
 If your family member isn't ready to make the call, that's their choice to make. You can still look up clinics, gather the paperwork and offer to sit with them when they are.
 
-[Parker: Is there a short, general tip from your side of the phone on what makes a call with a family member on the line go smoothly? No caller details.]
+My one tip: before you dial, make sure your family member is free for the whole call. They'll need to give permission and answer the intake questions themselves, like their date of birth, insurance details and current medications. A call stalls fast when they've stepped out.
 
 ## What forms let me help my family member with TMS?
 
@@ -123,7 +121,7 @@ There are three different kinds, and they do different jobs.
 
 A release to the clinic doesn't reach the insurer, and the reverse is true too. Each one needs its own form.
 
-[Parker: In general, do clinics usually let the patient name family members on the intake paperwork, or is it a separate form they have to ask for?]
+At the clinic where I work, the new patient paperwork has a place to list the people allowed to handle scheduling. Other clinics may use a separate form, so ask which one yours uses and what it lets you do.
 
 ## Can I call their insurance company about TMS?
 
@@ -154,7 +152,7 @@ A lot of the practical work doesn't need anyone's permission:
 - **Plan the schedule.** TMS usually means frequent visits for several weeks, and the clinic will give the exact plan. [Fitting TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) covers rides, time off and child care.
 - **Offer rides.** Daily visits add up. Ask the clinic how long each visit takes so you can plan the drive.
 
-[Parker: Anything you'd add, in general terms, about how family members can help most during the weeks of sessions, including getting to and from visits?]
+Once sessions start, the help that matters most is steady and simple. Encourage them to keep coming. Ask them how you can be part of it, or whether they'd like you to help keep them accountable. And help with rides when they need it.
 
 ## Questions to ask when you call for someone else
 
@@ -166,7 +164,7 @@ Bring these to the first call, with your family member on the line:
 - Who should I call if I have a question about scheduling or billing?
 - Which insurance form would let me talk with their plan, and would I need a different one to help with an appeal?
 
-[Parker: In general, can family members sit in on the consult or come to sessions, or does that vary a lot by clinic?]
+Where I work, family members are welcome to be there in person. Other clinics set their own rules, so it's worth asking.
 
 If you or your family member is in crisis or thinking about suicide, don't wait for an appointment. Call or text 988, or call 911 in an emergency.
 
