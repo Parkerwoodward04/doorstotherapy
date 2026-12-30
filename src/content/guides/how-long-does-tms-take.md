@@ -3,8 +3,8 @@ title: "How long does TMS take? From first call to finish in Arizona"
 description: "How long does TMS take in Arizona? Each step from first call to last session: evaluation, insurance approval, the mapping visit, daily sessions and tapering."
 section: tms
 targetKeyword: how long does tms take
-published: 2026-12-21
-updated: 2026-12-22
+published: 2026-12-30
+updated: 2026-12-30
 image: path
 # Drafted Dec 17, 2026 for Parker's review. Timeline and logistics only: no claims about how well TMS works or how soon anyone feels different.
 # Facts checked December 17, 2026 against Cleveland Clinic, BrainsWay, Serenity's "What to expect during TMS" page, Aetna CPB 0469 and A.R.S. 20-3404.
