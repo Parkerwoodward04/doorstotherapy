@@ -34,7 +34,7 @@ export const author = {
   url: '/about/',
   // Shown in the author box at the end of each guide. Keep it free of Serenity's name:
   // the disclosure appears wherever Serenity itself is mentioned.
-  bio: "I lead a team that answers the phone for people trying to start psychiatric care. I write down the questions I hear most and answer them in plain words. I'm not a clinician, so medical guides are checked by one before they go live.",
+  bio: "I lead a team that answers the phone for people trying to start psychiatric care. I write down the questions I hear most and answer them in plain words. I'm not a clinician, so each medical guide says whether one has reviewed it.",
   // A real photo of Parker only (never a stock face). Put the file in public/ and set e.g. '/parker.jpg'.
   // While empty, the author box shows his initial.
   photo: '',
@@ -98,6 +98,14 @@ export const reviewers: Array<{
   bio: string;
   affiliations: string;
 }> = [];
+
+/**
+ * Medical guides that may go live without a clinical review, by file name.
+ * Parker approved these two on Dec 30, 2026, because they are about insurance and appointments, not treatment.
+ * Each one shows a "Not medically reviewed" label until a listed reviewer has signed it off.
+ * Don't add a guide here without Parker's yes.
+ */
+export const unreviewedGuides = ['does-insurance-cover-tms', 'first-psychiatrist-appointment'];
 
 /** Guide sections, following the site map in the launch research doc. */
 export const sections = {

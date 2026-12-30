@@ -3,7 +3,7 @@ title: "What does TMS help with? FDA-cleared uses, the research, and insurance"
 description: "What does TMS treat? It's FDA-cleared for depression, OCD, quitting smoking and more. See what's cleared, what's still being studied, and what insurance covers."
 section: tms
 targetKeyword: what does tms treat
-updated: 2026-12-23
+updated: 2026-12-30
 image: sunlitRoom
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check every clearance date against the FDA 510(k) database and the device labels,
@@ -21,6 +21,9 @@ quoteCards:
   - "FDA-cleared means a specific device and protocol were cleared for a specific use. It isn't a promise it will work for you."
   - "Promising isn't the same as proven. Ask what the research says for your condition."
 sources:
+  - title: "American Psychological Association, Monitor on Psychology: brain stimulation for mental illness (July/August 2026)"
+    url: "https://www.apa.org/monitor/2026/07-08/brain-stimulation-mental-illness-treatment"
+    verified: true
   - title: "FDA: marketing of TMS permitted for OCD (Aug 17, 2018)"
     url: "https://www.fda.gov/news-events/press-announcements/fda-permits-marketing-transcranial-magnetic-stimulation-treatment-obsessive-compulsive-disorder"
     verified: true
@@ -146,6 +149,12 @@ These uses have research behind them but no FDA clearance in the US:
 - **ADHD:** a 2025 review of 8 studies (325 patients) rated the evidence as low to very low.
 
 Promising isn't the same as proven. Some clinics offer TMS for these conditions "off-label," which means using a cleared device for a use it wasn't cleared for. If a clinic suggests that, ask what the research says, how many people they've treated for your condition, and what it will cost if insurance says no.
+
+> "TMS is not a panacea."
+>
+> Shawn McClintock, PhD, clinical neuropsychologist and professor of psychiatry at UT Southwestern, in the [APA's Monitor on Psychology](https://www.apa.org/monitor/2026/07-08/brain-stimulation-mental-illness-treatment)
+
+In the same article, McClintock warns that some private clinics offer TMS for diagnoses the evidence doesn't support, such as ADHD or insomnia. So look up the research for your condition, and ask a psychiatrist who isn't selling you the treatment what they think.
 
 ## Does insurance cover TMS for my condition?
 

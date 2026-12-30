@@ -115,7 +115,7 @@ main:focus { outline: none; }
 
 .page { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .page > h1, .page > .lede, .page > .byline, .prose, .guide-header, .guide .crisis,
-.employer-note, .toc, .serenity-cta, .disclaimer-line, .sources, .signup, .draft-banner, .breadcrumbs, .why {
+.employer-note, .guide-note, .toc, .serenity-cta, .disclaimer-line, .sources, .signup, .draft-banner, .breadcrumbs, .why {
   max-width: var(--measure);
 }
 .guide { max-width: calc(var(--measure) + 2rem); }
@@ -148,6 +148,7 @@ main:focus { outline: none; }
 .crisis a { color: #5a3a00; font-weight: 600; }
 .crisis--compact { margin: 0 0 1.25rem; }
 
+.guide-note { font-size: 1rem; margin: 1.25rem 0; }
 .employer-note {
   background: var(--paper); border: 1px dashed var(--night-600); border-radius: var(--radius);
   padding: 0.75rem 1rem; font-size: 1rem; margin: 1.25rem 0;

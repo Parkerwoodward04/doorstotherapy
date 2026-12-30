@@ -3,7 +3,7 @@ title: "Antidepressants stopped working? What to do next"
 description: "Your antidepressant isn't helping, or stopped helping. A calm, step-by-step guide to what to do next and what to ask at your next appointment."
 section: when-meds-dont-work
 targetKeyword: antidepressants not working
-updated: 2026-12-23
+updated: 2026-12-30
 image: path
 # SAMPLE DRAFT. Not reviewed. Must not go live until a licensed clinician has reviewed it.
 # Reviewer notes: check every medical statement against current evidence and labeling;
@@ -15,6 +15,12 @@ review:
   status: pending
 serenityCta: psychiatry
 sources:
+  - title: "Mount Sinai: Thinking of stopping your antidepressant? Talk with your doctor first (2026)"
+    url: "https://health.mountsinai.org/blog/thinking-of-stopping-your-antidepressant-talk-with-your-doctor-first/"
+    verified: true
+  - title: "Johns Hopkins Medicine: Why aren't my antidepressants working?"
+    url: "https://www.hopkinsmedicine.org/health/wellness-and-prevention/why-arent-my-antidepressants-working"
+    verified: true
   - title: "National Institute of Mental Health: Depression (publication)"
     url: "https://www.nimh.nih.gov/health/publications/depression"
     verified: true
@@ -51,13 +57,17 @@ related:
 ---
 
 
-If your antidepressant isn't helping, or it helped for a while and then stopped, you're not doing anything wrong. It happens to a lot of people, and it usually means it's time for a new plan, not that nothing will work.
+If your antidepressant isn't helping, or it helped for a while and then stopped, you're not doing anything wrong. It happens to a lot of people, and it usually means it's time for a new plan, not that nothing will work. "It's not unusual for medications to stop working," psychiatrist Paul Nestadt, MD, says in a [Johns Hopkins article](https://www.hopkinsmedicine.org/health/wellness-and-prevention/why-arent-my-antidepressants-working).
 
 This is one of the most common questions people ask when they call a psychiatry clinic. Here's the path I'd want someone I love to know about.
 
 ## Should I stop my antidepressant if it isn't working?
 
 Not on your own. It's tempting to quit a pill that doesn't seem to do anything. But stopping some antidepressants suddenly can cause withdrawal-like symptoms and can make depression worse. Talk with the person who prescribed it first. They can tell you whether and how to taper safely.
+
+> "Do not stop suddenly unless there is a clear medical reason and a clinician is guiding you."
+>
+> Amirhossein Modabbernia, MD, PhD, assistant professor of psychiatry at the Icahn School of Medicine at Mount Sinai, in a [Mount Sinai Q&A](https://health.mountsinai.org/blog/thinking-of-stopping-your-antidepressant-talk-with-your-doctor-first/)
 
 If you're having thoughts of suicide or feel unsafe, don't wait for an appointment. Call or text 988, or call 911.
 
@@ -117,4 +127,4 @@ Wait times for psychiatry can be long, so it can help to call a few places, ask 
 
 ## What should I do next?
 
-Start the medication list from Step 1 today, even if it's rough. Then read [what happens at a first psychiatrist appointment](/getting-care/first-psychiatrist-appointment/) so you know what to expect when you call.
+Start the medication list from Step 1 today, even if it's rough. Then read [what happens at a first psychiatrist appointment](/getting-care/first-psychiatrist-appointment/) so you know what to expect when you call. Bring what you've read here to that visit and ask what fits your situation.
