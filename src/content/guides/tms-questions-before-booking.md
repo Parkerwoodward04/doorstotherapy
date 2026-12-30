@@ -11,7 +11,7 @@ image: conversation
 # Nothing here comes from a real patient's call.
 # Facts checked December 22, 2026 against UNC Health's TMS FAQ, Cleveland Clinic, FSU Neuromodulation, A.R.S. 20-3404 and HealthCare.gov.
 # Quote cards 1 and 3 are placeholders: swap in lines in Parker's own words if he has better ones.
-draft: false
+draft: true
 medical: false
 serenityCta: TMS
 quoteCards:
