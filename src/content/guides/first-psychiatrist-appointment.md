@@ -3,7 +3,7 @@ title: "What happens at your first psychiatrist appointment (and the phone call 
 description: "What happens at your first psychiatrist appointment? From the booking call to the visit itself: what they'll ask, what to bring, and how to prepare."
 section: getting-care
 targetKeyword: first psychiatrist appointment
-updated: 2026-12-23
+updated: 2026-12-30
 image: notebook
 # DRAFT FOR REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Parker: please check the booking-call section against how intake calls really go.
@@ -74,7 +74,7 @@ If the first place you call is booked out, ask to be put on a cancellation list,
 
 ## What happens at the first appointment?
 
-The first visit is usually called a psychiatric evaluation. It's mostly a conversation. A psychiatrist is a medical doctor, which means they can diagnose conditions and prescribe medication. (Not sure you need one? See [therapy vs. psychiatry vs. TMS](/compare/therapy-vs-psychiatry-vs-tms/).) Expect to talk about:
+The first visit is usually called a psychiatric evaluation. It's mostly a conversation. A psychiatrist is a medical doctor, which means they can diagnose conditions and prescribe medication. (Not sure you need one? See [therapy vs. psychiatry vs. TMS](/compare/therapy-vs-psychiatry-vs-tms/), or ask your primary care doctor.) Expect to talk about:
 
 - What's going on now, and how long it's been happening
 - How it affects your sleep, appetite, energy, work and relationships
@@ -88,9 +88,13 @@ Some of these questions are personal. You can take your time, and you can say wh
 
 Booking the appointment is often the hardest part. By the time you're in the room, you've already done it.
 
+> "Start with a provider you trust, and let them help guide you."
+>
+> Leopoldo Pozuelo, MD, psychiatrist, in a [Cleveland Clinic article](https://health.clevelandclinic.org/psychiatrist-vs-psychologist)
+
 ## Will I have to take medication?
 
-Your first psychiatry visit is a conversation. Nobody can make you start a medication. The psychiatrist may suggest options, which could include medication, therapy, or other treatments. You can ask questions, ask for time to think, or say you'd rather try something else first.
+Your first psychiatry visit is a conversation. Nobody can make you start a medication. The psychiatrist may suggest options, which could include medication, therapy, or other treatments. You can ask questions, ask for time to think, or say you'd rather try something else first. If a medication is suggested, look it up, write down your questions, and go over them with the psychiatrist or your pharmacist before you decide.
 
 ## What should I bring to my first psychiatrist appointment?
 

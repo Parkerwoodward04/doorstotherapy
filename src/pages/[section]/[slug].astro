@@ -118,6 +118,13 @@ const schema: object[] = [
       )}
     </header>
     {d.shortAnswer.length > 0 && <ShortAnswer points={d.shortAnswer} section={d.section} />}
+    {d.medical && (
+      <p class="disclaimer-line">
+        <strong>Use this guide as a starting point.</strong> Read the sources at the end, do your own research, and talk with
+        a licensed clinician before you start, stop or change any treatment. Any clinicians quoted here were speaking in other
+        publications. They haven't reviewed or endorsed this guide.
+      </p>
+    )}
     <CrisisBox compact />
     {d.image && <Photo image={d.image} ratio={2.2} maxWidth={760} eager class="photo guide-photo" />}
     {mentionsSerenity(guide) && <EmployerNote />}

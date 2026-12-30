@@ -3,7 +3,7 @@ title: "Does insurance cover TMS? A plain-English guide to getting approved"
 description: "Does insurance cover TMS? Usually, for adult depression after medications haven't worked. Here's what plans ask for, what prior authorization means, and what to ask."
 section: insurance
 targetKeyword: does insurance cover tms
-updated: 2026-12-23
+updated: 2026-12-30
 image: paperwork
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: payer policies change. Recheck Aetna CPB 0469 before this goes live,
@@ -19,6 +19,9 @@ quoteCards:
   - "Your medication list is the most valuable piece of paper in a TMS approval."
   - "A denial is a starting point. Ask why, in writing, and ask about an appeal."
 sources:
+  - title: "CU Anschutz: Can magnets help heal depression? (2023)"
+    url: "https://news.cuanschutz.edu/news-stories/can-magnets-help-heal-depression"
+    verified: true
   - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation"
     url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
     verified: true
@@ -83,6 +86,8 @@ Prior authorization means your insurance has to say yes before treatment starts.
 
 Insurance approves TMS on paperwork, so your paperwork has to tell the whole story. If a medication you tried isn't written down, the request can stall.
 
+Medication history isn't the only thing plans look at. Elizabeth Fenstermacher, MD, a psychiatrist who chaired the TMS clinic at CU Anschutz at the time, said in [a 2023 university article](https://news.cuanschutz.edu/news-stories/can-magnets-help-heal-depression) that "some patients face the added barrier of being able to demonstrate the severity of their symptoms" to get insurance approval. Ask your psychiatrist how they'll document yours.
+
 ## How do I get my medication history ready?
 
 Your medication list is the most valuable piece of paper in a TMS approval. (If your antidepressants aren't helping, start with [what to do next](/when-meds-dont-work/antidepressants-not-working/).) Plans want to see names, doses, how long you took each one, and why you stopped.
@@ -115,6 +120,6 @@ Write down the date, the name of the person you spoke with and a reference numbe
 
 ## What if insurance says no to TMS?
 
-A denial is a starting point. Ask why, in writing, and ask about an appeal. Sometimes the problem is missing paperwork, like a medication trial that wasn't documented. Your psychiatrist's office can tell you what's missing and whether an appeal makes sense.
+A denial is a starting point. Ask why, in writing, and ask about an appeal. Sometimes the problem is missing paperwork, like a medication trial that wasn't documented. Your psychiatrist's office can tell you what's missing and whether an appeal makes sense. Read your plan's own policy too, since it decides what's covered, and talk with your psychiatrist about whether TMS is right for you in the first place.
 
 If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) lists what each clinic says about the insurance it takes.

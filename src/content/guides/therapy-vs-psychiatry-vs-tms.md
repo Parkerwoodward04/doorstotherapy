@@ -3,7 +3,7 @@ title: "Talk therapy vs. psychiatry vs. TMS: which one do I need?"
 description: "Therapy, psychiatry, TMS or IV ketamine? A plain side-by-side of what each is, who it's for and where to start, from someone who works for a provider and says so."
 section: compare
 targetKeyword: therapy vs psychiatry
-updated: 2026-12-23
+updated: 2026-12-30
 image: conversation
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the "who it's usually for" lines and the table.
@@ -58,6 +58,10 @@ related:
 Most pages that compare therapy, psychiatry and TMS are written by a clinic that sells one of them. I'll be upfront too: I work at Serenity Mental Health Centers (my employer), which offers psychiatry, medication management, TMS and IV ketamine. So read this knowing I'm not neutral, and check what I say against the sources at the bottom.
 
 The question I hear most is simple: "Which one do I actually need?" Here's how the three fit together.
+
+> "You don't necessarily need to know right away which type of mental health provider is right for you."
+>
+> Leopoldo Pozuelo, MD, psychiatrist, in a [Cleveland Clinic article](https://health.clevelandclinic.org/psychiatrist-vs-psychologist)
 
 ## What's the difference between therapy, psychiatry and TMS?
 
@@ -127,6 +131,6 @@ Take these to your primary care doctor, a therapist or a psychiatrist:
 - **If medication hasn't helped:** see a psychiatrist and ask about next steps, including TMS and IV ketamine. Start with [what to do when antidepressants stop working](/when-meds-dont-work/antidepressants-not-working/).
 - **If you're in crisis:** call or text 988, or call 911 in an emergency.
 
-You don't have to pick the perfect door. You have to pick one, and a good provider will point you to the next.
+You don't have to pick the perfect door. You have to pick one, and a good provider will point you to the next. Read up on the options that interest you, then talk them through with a licensed clinician before you choose a treatment.
 
 For more on the first visit, read [what happens at your first psychiatrist appointment](/getting-care/first-psychiatrist-appointment/).

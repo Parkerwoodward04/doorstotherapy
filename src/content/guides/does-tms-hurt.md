@@ -3,7 +3,7 @@ title: "Does TMS hurt? What it actually feels like, session by session"
 description: "Does TMS hurt? Most people feel tapping and some scalp discomfort that eases with more sessions. Here's what each visit feels like and what to ask."
 section: tms
 targetKeyword: does tms hurt
-updated: 2026-12-23
+updated: 2026-12-30
 image: armchair
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the side effect figures, the "who shouldn't have TMS" list and the comfort tips.
@@ -18,6 +18,9 @@ quoteCards:
   - "That finger twitch at your first visit is how the team finds your dose."
   - "Uncomfortable at first, easier with time: that's how most people describe it."
 sources:
+  - title: "WTOP / U.S. News: What is TMS treatment for depression?"
+    url: "https://wtop.com/news/2022/01/what-is-tms-treatment-for-depression"
+    verified: true
   - title: "Mayo Clinic: Transcranial magnetic stimulation"
     url: "https://www.mayoclinic.org/tests-procedures/transcranial-magnetic-stimulation/about/pac-20384625"
     verified: true
@@ -64,6 +67,10 @@ TMS stands for transcranial magnetic stimulation. A magnetic coil rests against 
 Mayo Clinic describes it this way: when the machine turns on, you feel and hear rapid tapping on your scalp. You may have discomfort or even some pain during the tapping, but not during the pauses between pulses. The machine is loud, so the clinic gives you earplugs.
 
 Most people find the first few sessions are the hardest. Your scalp is getting used to a feeling it has never had before.
+
+> "The first day of TMS might feel like there's a woodpecker pecking on your head."
+>
+> Linda Carpenter, MD, psychiatrist and director of the Butler Hospital TMS Clinic, in a [U.S. News article carried by WTOP](https://wtop.com/news/2022/01/what-is-tms-treatment-for-depression)
 
 ## Is TMS the same as shock therapy?
 
@@ -142,5 +149,7 @@ Some people notice small things first, like sleeping a little better or having m
 - What happens at the mapping visit, and can I drive myself home?
 - What do most people feel in the first week?
 - Who do I call if I get a headache that won't go away?
+
+Ask your own doctor or psychiatrist these too, especially if you have a health condition, take other medications or have anything implanted. They know your history, and this guide doesn't.
 
 If you're in the Phoenix area, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) lists clinics with the device each one uses and how I checked them.
