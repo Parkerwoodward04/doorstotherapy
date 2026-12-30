@@ -3,12 +3,12 @@ title: "What happens at your first psychiatrist appointment (and the phone call 
 description: "What happens at your first psychiatrist appointment? From the booking call to the visit itself: what they'll ask, what to bring, and how to prepare."
 section: getting-care
 targetKeyword: first psychiatrist appointment
-updated: 2026-12-07
+updated: 2026-12-23
 image: notebook
 # DRAFT FOR REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Parker: please check the booking-call section against how intake calls really go.
 # Reviewer: please check the evaluation section.
-# Before publishing: replace the Headspace help page, NAMI helpline FAQ and MDEdge sources with primary sources (e.g., NIMH, APA, peer-reviewed wait-time studies). Added Dec 14, 2026.
+# Reviewer: no listed source covers how long follow-up visits are. Please confirm they are usually shorter than the first visit.
 draft: true
 medical: true
 review:
@@ -25,14 +25,9 @@ sources:
   - title: "Cleveland Clinic: Psychiatrist vs. psychologist"
     url: "https://health.clevelandclinic.org/psychiatrist-vs-psychologist"
     verified: true
-  - title: "MDedge: US psychiatrist shortage causing months-long wait times (APA 2023)"
-    url: "https://mdedge.com/content/us-psychiatrist-shortage-causing-months-long-wait-times"
-    verified: true
   - title: "Sun et al., Low availability, long wait times, and high geographic disparity of psychiatric outpatient care in the US (2023)"
     url: "https://pubmed.ncbi.nlm.nih.gov/37290263/"
-  - title: "Headspace: How will my psychiatrist manage my medication?"
-    url: "https://help.headspace.com/hc/en-us/articles/19793571523867-How-will-my-psychiatrist-manage-my-medication"
-    verified: false
+    verified: true
 shortAnswer:
   - "The booking call is short and practical: your details, your insurance, a short reason for the visit and times that work."
   - "The first visit is mostly a conversation about what's going on, your health and anything you've tried before."
@@ -43,7 +38,7 @@ faq:
   - q: "Do I need the right words when I call?"
     a: "No. \"I haven't felt like myself for a while\" is a perfectly good place to start. The person on the phone isn't diagnosing you."
   - q: "Are follow-up visits as long as the first one?"
-    a: "Usually not. Follow-ups, often called medication management visits, are shorter. How often you meet depends on your plan, often every few weeks at first and less often once things are steady."
+    a: "Usually not. Follow-ups, often called medication management visits, are shorter. How often you meet varies, so ask at your first visit."
 related:
   - therapy-vs-psychiatry-vs-tms
   - antidepressants-not-working
@@ -114,14 +109,16 @@ NAMI suggests questions like these:
 - Have you worked with people with concerns like mine?
 - What's your approach to treatment?
 - How will we set goals and track my progress?
-- What are my options, including options other than medication?
+- What are my medication options?
 - What side effects should I watch for?
 - How often will we meet?
+
+It's also fair to ask about options other than medication.
 
 ## What happens after the first visit?
 
 You'll usually leave with a plan: a follow-up appointment, maybe a referral for therapy, and any next steps the psychiatrist suggested.
 
-If you start a medication, the follow-ups become what's often called medication management. These visits are shorter than the first one. The psychiatrist asks how the medication is working, what side effects you've noticed and how you're sleeping and feeling, then decides whether to keep the dose, change it or try something else. How often you meet depends on the plan. Early on it's often every few weeks, and once things are steady it can be every one to two months. If something feels off between visits, call. You don't have to wait for the next appointment.
+If you start a medication, the follow-ups become what's often called medication management. These visits are shorter than the first one. The psychiatrist asks how the medication is working, what side effects you've noticed and how you're sleeping and feeling, then decides whether to keep the dose, change it or try something else. How often you meet varies, so ask what to expect. If something feels off between visits, call. You don't have to wait for the next appointment.
 
 If you're in crisis or thinking about suicide, don't wait for an appointment. Call or text 988, or call 911 in an emergency.

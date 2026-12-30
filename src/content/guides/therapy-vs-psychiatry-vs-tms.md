@@ -3,11 +3,11 @@ title: "Talk therapy vs. psychiatry vs. TMS: which one do I need?"
 description: "Therapy, psychiatry, TMS or IV ketamine? A plain side-by-side of what each is, who it's for and where to start, from someone who works for a provider and says so."
 section: compare
 targetKeyword: therapy vs psychiatry
-updated: 2026-12-07
+updated: 2026-12-23
 image: conversation
 # DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Reviewer: please check the "who it's usually for" lines and the table.
-# Before publishing: replace the Headspace help page source with a primary source (e.g., NIMH or APA). Added Dec 14, 2026.
+# Reviewer: no listed source covers how long medication visits are. Please confirm they are usually shorter than the first evaluation.
 draft: true
 medical: true
 review:
@@ -31,23 +31,23 @@ sources:
     verified: true
   - title: "FDA: potential risks associated with compounded ketamine"
     url: "https://www.fda.gov/drugs/human-drug-compounding/fda-warns-patients-and-health-care-providers-about-potential-risks-associated-compounded-ketamine"
-    verified: false
+    verified: true
   - title: "University of Utah Health (Huntsman Mental Health Institute): Ketamine infusion"
     url: "https://healthcare.utah.edu/hmhi/treatments/ketamine-infusion"
-    verified: false
-  - title: "Headspace: How will my psychiatrist manage my medication?"
-    url: "https://help.headspace.com/hc/en-us/articles/19793571523867-How-will-my-psychiatrist-manage-my-medication"
-    verified: false
+    verified: true
+  - title: "American Psychological Association: states where psychologists can prescribe (July 2026)"
+    url: "https://www.apa.org/news/press/releases/2026/07/psychologists-medications-hawaii-vermont"
+    verified: true
 shortAnswer:
   - "Talk therapy helps you work on patterns, stress and relationships, usually in regular conversations."
   - "A psychiatrist is a medical doctor who can diagnose and prescribe. See one when symptoms get in the way of daily life or medication hasn't helped."
-  - "TMS usually comes after medications haven't worked, and a psychiatrist orders it."
+  - "TMS usually comes after medications haven't worked, and a psychiatrist or psychiatric nurse practitioner orders it."
   - "IV ketamine is also usually for depression that hasn't improved with medication. It's off-label and often self-pay."
 faq:
   - q: "Can I see a therapist and a psychiatrist at the same time?"
     a: "Yes, and many people do. NIMH notes that therapy can be used alongside medication, and that it can help with specific issues even when medication relieves symptoms."
   - q: "Can a therapist prescribe medication?"
-    a: "No. Psychologists and counselors don't prescribe. Psychiatrists and psychiatric nurse practitioners do."
+    a: "Usually not. Counselors don't prescribe, and in most states, including Arizona, psychologists don't either. Psychiatrists and psychiatric nurse practitioners do."
   - q: "Is TMS ever the first step?"
     a: "Rarely. It usually comes up after antidepressants haven't helped, and insurance plans like Aetna ask for medication trials before they cover it."
 related:
@@ -63,9 +63,9 @@ The question I hear most is simple: "Which one do I actually need?" Here's how t
 
 **Talk therapy (psychotherapy)** is regular conversations with a trained professional. The National Institute of Mental Health describes it as a range of treatments that help you identify and change troubling emotions, thoughts and behaviors. Therapists can be psychologists, licensed counselors or social workers.
 
-**Psychiatry** is care from a psychiatrist, a medical doctor who can diagnose mental health conditions and prescribe medication and other medical treatments. Psychiatric nurse practitioners also prescribe. Psychologists and counselors don't prescribe.
+**Psychiatry** is care from a psychiatrist, a medical doctor who can diagnose mental health conditions and prescribe medication and other medical treatments. Psychiatric nurse practitioners also prescribe. Counselors don't prescribe, and in most states, including Arizona, psychologists don't either.
 
-**TMS (transcranial magnetic stimulation)** is a medical treatment that uses magnetic pulses on the head, done in a clinic, usually five days a week for four to six weeks. It's ordered by a psychiatrist. It's mostly used for depression that hasn't improved with medication. Here's [what TMS is FDA-cleared to treat](/tms/what-does-tms-help-with/).
+**TMS (transcranial magnetic stimulation)** is a medical treatment that uses magnetic pulses on the head, done in a clinic, usually five days a week for four to six weeks. It's ordered by a psychiatrist or psychiatric nurse practitioner. It's mostly used for depression that hasn't improved with medication. Here's [what TMS is FDA-cleared to treat](/tms/what-does-tms-help-with/).
 
 **IV ketamine** is a low dose of ketamine given through an IV in a clinic, with staff monitoring you during and after. The FDA hasn't approved ketamine for any psychiatric condition, so clinics that offer it for depression use it off-label. At the University of Utah's clinic, for example, each infusion takes about 40 minutes, a series is usually up to six infusions given twice a week, and you need someone to drive you home.
 
@@ -73,7 +73,7 @@ The question I hear most is simple: "Which one do I actually need?" Here's how t
 
 | | Talk therapy | Psychiatry and medication management | TMS | IV ketamine |
 | --- | --- | --- | --- | --- |
-| Who provides it | Psychologist, counselor or social worker | Psychiatrist or psychiatric nurse practitioner | A clinic team, ordered and supervised by a psychiatrist | A clinic team with medical monitoring |
+| Who provides it | Psychologist, counselor or social worker | Psychiatrist or psychiatric nurse practitioner | A clinic team, ordered by a psychiatrist or psychiatric nurse practitioner | A clinic team with medical monitoring |
 | What it involves | Regular conversations, often weekly | An evaluation, then shorter follow-ups to adjust treatment | Short daily sessions for several weeks | IV infusions in a clinic, often a series of about six |
 | Medication | No | Can prescribe | No medication involved in the treatment itself | Yes, ketamine, used off-label for depression |
 | Usually a first step? | Often | Often, especially for moderate to severe symptoms | No. Usually after medications haven't worked | No. Usually after medications haven't worked |
@@ -107,6 +107,18 @@ So TMS is rarely the first door. If you've tried two or more antidepressants and
 Like TMS, IV ketamine usually comes up after antidepressants haven't helped. It isn't FDA-approved for depression, and the FDA has warned about ketamine used without a health care provider monitoring you, so it should only happen in a clinic that watches you during and after the infusion. Insurance often doesn't cover it. The University of Utah's clinic, for example, says its infusions are self-pay.
 
 If you're curious, ask a psychiatrist whether it fits your situation, what the clinic's monitoring looks like and what the full series will cost.
+
+## What should I ask before I choose?
+
+Take these to your primary care doctor, a therapist or a psychiatrist:
+
+- Based on what I've told you, would you start with therapy, medication or both? Why?
+- What would make you suggest a different option later?
+- Have I tried enough medication for TMS or IV ketamine to be worth discussing?
+- What are the risks and side effects of each option for me?
+- How much time will this take each week, and for how long?
+- What does my insurance need before it will cover this, and what would I pay?
+- How will we know if it's working, and when will we check?
 
 ## So where should I start?
 
