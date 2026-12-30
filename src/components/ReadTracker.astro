@@ -1,0 +1,34 @@
+---
+/**
+ * Counts a "guide_read" in Rampify when someone reaches the end of a guide's main text and has had
+ * the page on screen for at least analytics.guideReadSeconds. Place it right after the guide's text.
+ * Sent at most once per page view. It sends only the label: no scroll position, no exact reading time.
+ * Visitors whose browser sends Global Privacy Control or Do Not Track are never counted.
+ * The privacy page describes this: update that page first if you change what is counted.
+ */
+import { analytics } from '../site.config';
+const enabled = analytics.rampifySiteId && analytics.guideReadSeconds > 0 && !import.meta.env.DEV;
+---
+{enabled && <div data-guide-end data-seconds={analytics.guideReadSeconds} aria-hidden="true"></div>}
+{enabled && (
+  <script>
+    const end = document.querySelector<HTMLElement>('[data-guide-end]');
+    const nav = navigator as Navigator & { globalPrivacyControl?: boolean };
+    const optedOut = nav.globalPrivacyControl === true || nav.doNotTrack === '1';
+    if (end && !optedOut) {
+      const needed = Number(end.dataset.seconds);
+      let seconds = 0;
+      let reachedEnd = false;
+      const timer = setInterval(() => {
+        if (document.visibilityState !== 'visible') return;
+        seconds++;
+        // On screen now, or already scrolled past.
+        if (end.getBoundingClientRect().top < window.innerHeight) reachedEnd = true;
+        if (!reachedEnd || seconds < needed) return;
+        clearInterval(timer);
+        const { rampify } = window as unknown as { rampify?: { trackConversion?: (c: { label: string }) => void } };
+        rampify?.trackConversion?.({ label: 'guide_read' });
+      }, 1000);
+    }
+  </script>
+)}
