@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CrisisBox from '../../components/CrisisBox.astro';
-import EmployerNote from '../../components/EmployerNote.astro';
+import GuideNote from '../../components/GuideNote.astro';
 import Photo from '../../components/Photo.astro';
 import { imageUrl } from '../../data/images';
 import SerenityCTA from '../../components/SerenityCTA.astro';
@@ -118,16 +118,9 @@ const schema: object[] = [
       )}
     </header>
     {d.shortAnswer.length > 0 && <ShortAnswer points={d.shortAnswer} section={d.section} />}
-    {d.medical && (
-      <p class="disclaimer-line">
-        <strong>Use this guide as a starting point.</strong> Read the sources at the end, do your own research, and talk with
-        a licensed clinician before you start, stop or change any treatment. Any clinicians quoted here were speaking in other
-        publications. They haven't reviewed or endorsed this guide.
-      </p>
-    )}
+    <GuideNote medical={d.medical} mentionsSerenity={mentionsSerenity(guide)} />
     <CrisisBox compact />
     {d.image && <Photo image={d.image} ratio={2.2} maxWidth={760} eager class="photo guide-photo" />}
-    {mentionsSerenity(guide) && <EmployerNote />}
     {toc.length > 2 && (
       <nav class="toc" aria-label="On this page">
         <p>On this page</p>
@@ -151,7 +144,9 @@ const schema: object[] = [
     />
     <p class="disclaimer-line">
       This guide is general information, not medical advice. Results vary from person to person.
-      Talk with a licensed clinician about your own care. <a href="/medical-disclaimer/">Medical disclaimer</a>.
+      Talk with a licensed clinician about your own care.
+      {d.medical && <>Clinicians quoted here were speaking in other publications and haven't reviewed or endorsed this guide.{' '}</>}
+      <a href="/medical-disclaimer/">Medical disclaimer</a>.
     </p>
     {d.sources.length > 0 && (
       <section class="sources" aria-labelledby="sources-h">

@@ -142,7 +142,7 @@ The build stops with a clear message if:
 - `serenityCta` is set to Spravato, because Serenity doesn't offer it;
 - `serenityCta` names a service that isn't in `serenity.services` in the config.
 
-Every page gets the 988 crisis box, the medical disclaimer and a Disclosure link in its footer. The employer note itself shows only where Serenity is mentioned (guides that mention it, and the directory pages), not on the home page.
+Every page gets the 988 crisis box, the medical disclaimer and a Disclosure link in its footer. The employer disclosure itself shows only where Serenity is mentioned (in the short note near the top of guides that mention it, and on the directory pages), not on the home page.
 
 ### Writing rules (from the research doc's compliance checklist)
 
