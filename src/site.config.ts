@@ -61,12 +61,15 @@ export const serenity = {
  * then paste each form's full embed code between the backticks below.
  */
 /**
- * Analytics. Rampify is cookie-free (sessionStorage only) and records page visits, their source
- * and clicks on links marked with data-conversion. Set rampifySiteId to '' to switch it off.
+ * Analytics. Rampify is cookie-free (sessionStorage only) and records page visits, their source,
+ * clicks on links marked with data-conversion, and guides read to the end. Set rampifySiteId to '' to switch it off.
  * The privacy page describes it: update that page first if you change or add analytics.
  */
 export const analytics = {
   rampifySiteId: '3df4a366-d7e3-43d0-9b7f-a9bef2624c42',
+  // A guide counts as read ("guide_read" in Rampify) when someone reaches the end of its text and has had
+  // the page on screen for at least this many seconds. Set to 0 to switch it off. See ReadTracker.astro.
+  guideReadSeconds: 30,
 };
 
 export const newsletter = {

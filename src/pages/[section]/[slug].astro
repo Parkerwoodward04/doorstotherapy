@@ -11,6 +11,7 @@ import BeehiivEmbed from '../../components/BeehiivEmbed.astro';
 import ShortAnswer from '../../components/ShortAnswer.astro';
 import GuideFaq from '../../components/GuideFaq.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
+import ReadTracker from '../../components/ReadTracker.astro';
 import NextStep from '../../components/NextStep.astro';
 import { getGuides, guideUrl, isLive, reviewerFor, formatDate, mentionsSerenity, undisclosedSerenityMentions, type Guide } from '../../lib/guides';
 import { site, author, sections, type SectionId } from '../../site.config';
@@ -129,6 +130,7 @@ const schema: object[] = [
     <div class="prose">
       <Content />
     </div>
+    <ReadTracker />
     {d.faq.length > 0 && <GuideFaq items={d.faq} />}
     {d.serenityCta && <SerenityCTA service={d.serenityCta} campaign={guide.id} />}
     <NextStep guides={related} />
