@@ -7,6 +7,7 @@ import EmployerNote from '../../../components/EmployerNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
 import AtAGlance from '../../../components/AtAGlance.astro';
 import GuideLinks from '../../../components/GuideLinks.astro';
+import GuideFaq from '../../../components/GuideFaq.astro';
 import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck, glance } from '../../../lib/directory';
 import { site } from '../../../site.config';
 
@@ -24,13 +25,40 @@ const cityParts = g.cities.map(([city, n]) => `${city} (${n})`);
 const cityList = cityParts.length > 1 ? `${cityParts.slice(0, -1).join(', ')} and ${cityParts.at(-1)}` : cityParts.join('');
 const devices = (name: string) => clinics.filter((c) => c.tmsDevices.some((d) => d.includes(name))).length;
 const neurostar = devices('NeuroStar');
+// Valley areas for the "which parts of the Valley" section, counted from the listings so they never drift.
+const eastValley = ['Scottsdale', 'Tempe', 'Mesa', 'Chandler', 'Gilbert', 'Queen Creek', 'San Tan Valley', 'Fountain Hills'];
+const westValley = ['Glendale', 'Peoria', 'Surprise', 'Goodyear', 'Avondale', 'Buckeye', 'Sun City'];
+const farOut = ['Anthem', 'Surprise', 'Buckeye', 'Goodyear'];
+const inArea = (names: string[]) => g.cities.filter(([city]) => names.includes(city));
+const areaText = (parts: [string, number][]) => {
+  const p = parts.map(([city, n]) => `${city} (${n})`);
+  return p.length > 1 ? `${p.slice(0, -1).join(', ')} and ${p.at(-1)}` : p.join('');
+};
+const east = inArea(eastValley);
+const west = inArea(westValley);
+const missing = farOut.filter((city) => !g.cities.some(([c]) => c === city));
+const missingText = missing.length > 1 ? `${missing.slice(0, -1).join(', ')} or ${missing.at(-1)}` : missing.join('');
+const faq = [
+  {
+    q: 'Do I need a referral for TMS in Arizona?',
+    a: "It depends on your plan. A referral is a written order from your primary care doctor to see a specialist, and many HMO plans need one before they'll pay for care from anyone else. Separately, most plans need to approve TMS itself before you start. Call the number on your insurance card and ask about both. If you're paying yourself, ask the clinic whether it needs anything from your current doctor.",
+  },
+  {
+    q: 'How are the clinics on this list chosen and ordered?',
+    a: "A clinic is listed when its own website says it offers TMS at a Phoenix-area location and a second source, such as the federal NPI Registry or a TMS device maker's locator, confirms that location. No one pays to be listed. Clinics run by Serenity Mental Health Centers (my employer) come first and are labeled as featured. The rest are sorted by city, then by name.",
+  },
+  {
+    q: 'Does this list show which insurance each TMS clinic takes?',
+    a: "It shows only what each clinic's own website says about insurance, and the insurance filter is built from that. Networks change, so confirm with the clinic and with your plan before your first visit.",
+  },
+];
 ---
 <BaseLayout title={title} description={description} schema={[clinicListSchema(h1, url, clinics)]}>
   <div class="page directory">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Find care', href: '/find-care/' }, { name: 'Phoenix', href: '/find-care/phoenix/' }, { name: 'TMS', href: '/find-care/phoenix/tms/' }]} />
     <h1>{h1}</h1>
     <p class="lede">
-      {clinics.length} locations from {orgs} practices across the Phoenix metro that list TMS therapy (transcranial magnetic stimulation) for depression and other conditions.
+      {clinics.length} locations from {orgs} practices across the Phoenix metro in Arizona that list TMS therapy (transcranial magnetic stimulation) for depression and other conditions.
       Each one was checked against at least two sources. Last checked {formatCheck(latestCheck(clinics))}. <a href="#before-you-call">What to ask before you call</a>.
     </p>
     <CrisisBox compact />
@@ -46,6 +74,14 @@ const neurostar = devices('NeuroStar');
       <p>
         The {clinics.length} locations above are in {cityList}. Use the city filter at the top of the list to see only the
         ones near you. Each listing has the clinic's address with a map link, and its phone number.
+      </p>
+
+      <h2 id="valley-areas">Which parts of the Valley have TMS clinics?</h2>
+      <p>
+        {east.length > 0 && <>In the East Valley, the list has locations in {areaText(east)}. </>}
+        {west.length > 0 && <>In the West Valley, it has locations in {areaText(west)}. </>}
+        The rest are in Phoenix itself.
+        {missing.length > 0 && <> None are in {missingText} yet, so if you live out there, use each listing's map link to check the drive before you call.</>}
       </p>
       <p>
         Distance matters more for TMS than for most appointments. A common schedule is five days a week for several weeks,
@@ -106,6 +142,8 @@ const neurostar = devices('NeuroStar');
       <GuideLinks intro="If the clinics your plan lists as in network don't call back, read" items={[
         { id: 'in-network-psychiatrist-no-callback', label: 'how to get an appointment when the list is wrong' },
       ]} />
+
+      <GuideFaq items={faq} />
     </div>
 
     <p class="small directory-foot">

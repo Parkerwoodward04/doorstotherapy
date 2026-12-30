@@ -1,6 +1,6 @@
 ---
 title: "How to fit 36 TMS sessions around work and family"
-description: "A TMS schedule is often five days a week for weeks. How to fit it around work and family: picking a time slot, talking to your employer and the leave you may have."
+description: "A TMS schedule is often five days a week for weeks. How to fit it around work and family: choosing a time slot, talking to your employer and your leave options."
 section: tms
 targetKeyword: TMS schedule around work
 published: 2026-12-15
@@ -33,6 +33,7 @@ faq:
 related:
   - questions-to-ask-tms-ketamine-clinic
   - prior-authorization-for-tms
+  - tms-cost-phoenix
 sources:
   - title: "Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)"
     url: "https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms"
@@ -116,4 +117,4 @@ Give notice as soon as you know your start date. The Department of Labor says FM
 - Can someone drive me the first time, and do I need that after?
 - Can you give me a letter for my employer that doesn't name my diagnosis?
 
-For more questions to ask before you book, read [questions to ask a TMS or IV ketamine clinic](/tms/questions-to-ask-tms-ketamine-clinic/). If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) shows each clinic's location, so you can find one close to work or home.
+For more questions to ask before you book, read [questions to ask a TMS or IV ketamine clinic](/tms/questions-to-ask-tms-ketamine-clinic/). If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) shows each clinic's location, so you can find one close to work or home. To work out what all those visits add up to, read [what TMS costs in the Phoenix area](/tms/tms-cost-phoenix/).
