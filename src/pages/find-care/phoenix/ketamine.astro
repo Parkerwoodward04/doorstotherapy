@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisBox from '../../../components/CrisisBox.astro';
 import Photo from '../../../components/Photo.astro';
-import EmployerNote from '../../../components/EmployerNote.astro';
+import GuideNote from '../../../components/GuideNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
 import AtAGlance from '../../../components/AtAGlance.astro';
 import { publishedClinics, waitingClinics, clinicListSchema, latestCheck, formatCheck } from '../../../lib/directory';
@@ -29,7 +29,7 @@ import GuideLinks from '../../../components/GuideLinks.astro';
 
     <ClinicList clinics={clinics} focus="ketamine" campaign="directory-phoenix-ketamine" />
 
-    <EmployerNote />
+    <GuideNote mentionsSerenity />
     <AtAGlance clinics={clinics} focus="ketamine" />
 
     <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />
