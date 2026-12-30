@@ -3,13 +3,12 @@ title: "Does insurance cover TMS? A plain-English guide to getting approved"
 description: "Does insurance cover TMS? Usually, for adult depression after medications haven't worked. Here's what plans ask for, what prior authorization means, and what to ask."
 section: insurance
 targetKeyword: does insurance cover tms
+published: 2026-12-30
 updated: 2026-12-30
 image: paperwork
-# DRAFT FOR CLINICAL REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
-# Reviewer: payer policies change. Recheck Aetna CPB 0469 before this goes live,
-# and confirm the summary of each is fair.
-# Reviewer: also recheck the Ambetter/Arizona Complete Health summary (CP.BH.200, CP.BH.201).
-draft: true
+# Published without clinical review, with Parker's OK (Dec 30, 2026). Shows a "Not medically reviewed" label. Written by a non-clinician. Nothing here comes from a real patient's call.
+# Payer policies were read on Dec 23, 2026: Aetna CPB 0469, Cigna 0383, Ambetter CP.BH.200 and CP.BH.201. Recheck them when updating.
+draft: false
 medical: true
 review:
   status: pending
@@ -49,11 +48,11 @@ faq:
   - q: "What should I do if my plan says no to TMS?"
     a: "Ask why, in writing, and ask about an appeal. Missing paperwork, like a medication trial that wasn't written down, is a common reason. Your psychiatrist's office can tell you what's missing."
 related:
-  - what-does-tms-help-with
-  - antidepressants-not-working
+  - prior-authorization-for-tms
+  - insurance-denied-tms-ketamine-appeal
 ---
 
-When people ask me about TMS, the very next question is usually about money: "Does insurance cover TMS?" It's the right question to ask early. A full course is often [30 to 36 sessions](/tms/does-tms-hurt/), and nobody wants to find out about the bill halfway through.
+When people ask me about TMS, the very next question is usually about money: "Does insurance cover TMS?" It's the right question to ask early. A full course is often [30 to 36 sessions](/tms/how-long-does-tms-take/), and nobody wants to find out about the bill halfway through.
 
 Here's the short answer. Most major plans do cover TMS for adults with major depression, but only after you've met their rules. Those rules almost always include antidepressants that didn't work and a diagnosis from a psychiatrist. Many plans also want to approve treatment before you start, called prior authorization. For other conditions, coverage is much less common.
 
@@ -82,7 +81,7 @@ Policies change, so check with your plan before you start.
 
 ## What is prior authorization for TMS?
 
-Prior authorization means your insurance has to say yes before treatment starts. Not every plan requires it: in 2026, Evernorth dropped it for contracted TMS providers treating Evernorth and Cigna members, though its other rules still apply. Ask your plan. When it is required, the clinic usually sends the request for you, with your diagnosis, your medication history and notes from your psychiatrist.
+Prior authorization means your insurance has to say yes before treatment starts. Not every plan requires it: in 2026, Evernorth dropped it for contracted TMS providers treating Evernorth and Cigna members, though its other rules still apply. Ask your plan. When it is required, the clinic usually sends the request for you, with your diagnosis, your medication history and notes from your psychiatrist. The [prior authorization guide](/insurance/prior-authorization-for-tms/) covers the steps.
 
 Insurance approves TMS on paperwork, so your paperwork has to tell the whole story. If a medication you tried isn't written down, the request can stall.
 
@@ -90,7 +89,7 @@ Medication history isn't the only thing plans look at. Elizabeth Fenstermacher, 
 
 ## How do I get my medication history ready?
 
-Your medication list is the most valuable piece of paper in a TMS approval. (If your antidepressants aren't helping, start with [what to do next](/when-meds-dont-work/antidepressants-not-working/).) Plans want to see names, doses, how long you took each one, and why you stopped.
+Your medication list is the most valuable piece of paper in a TMS approval. Plans want to see names, doses, how long you took each one, and why you stopped.
 
 Make a simple table before your first appointment:
 
@@ -104,7 +103,7 @@ Your pharmacy and patient portal can fill in dates you don't remember. If you've
 
 Usually not, even when a device is FDA-cleared for the use. Aetna lists OCD among the uses it considers unproven. Some commercial plans do cover OCD. Cigna's policy, for example, covers Deep TMS for adults with OCD who meet its rules. It's worth asking, but plan for a no.
 
-The guide to [what TMS helps with](/tms/what-does-tms-help-with/) has the full list of cleared uses.
+Clearance depends on the device, so ask the clinic whether theirs is cleared for your condition. Here are more [questions to ask a TMS clinic](/tms/questions-to-ask-tms-ketamine-clinic/).
 
 ## Five questions to ask your insurance about TMS
 
@@ -120,6 +119,6 @@ Write down the date, the name of the person you spoke with and a reference numbe
 
 ## What if insurance says no to TMS?
 
-A denial is a starting point. Ask why, in writing, and ask about an appeal. Sometimes the problem is missing paperwork, like a medication trial that wasn't documented. Your psychiatrist's office can tell you what's missing and whether an appeal makes sense. Read your plan's own policy too, since it decides what's covered, and talk with your psychiatrist about whether TMS is right for you in the first place.
+A denial is a starting point. Ask why, in writing, and ask about an appeal. Sometimes the problem is missing paperwork, like a medication trial that wasn't documented. Your psychiatrist's office can tell you what's missing and whether an appeal makes sense, and the [appeal guide](/insurance/insurance-denied-tms-ketamine-appeal/) goes step by step. Read your plan's own policy too, since it decides what's covered, and talk with your psychiatrist about whether TMS is right for you in the first place.
 
 If you're near Phoenix, the [Phoenix TMS clinic directory](/find-care/phoenix/tms/) lists what each clinic says about the insurance it takes.

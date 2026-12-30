@@ -3,13 +3,13 @@ title: "What happens at your first psychiatrist appointment (and the phone call 
 description: "What happens at your first psychiatrist appointment? From the booking call to the visit itself: what they'll ask, what to bring, and how to prepare."
 section: getting-care
 targetKeyword: first psychiatrist appointment
+published: 2026-12-30
 updated: 2026-12-30
 image: notebook
-# DRAFT FOR REVIEW. Written by a non-clinician. Nothing here comes from a real patient's call.
+# Published without clinical review, with Parker's OK (Dec 30, 2026). Shows a "Not medically reviewed" label. Written by a non-clinician. Nothing here comes from a real patient's call.
 # Parker: please check the booking-call section against how intake calls really go.
-# Reviewer: please check the evaluation section.
-# Reviewer: no listed source covers how long follow-up visits are. Please confirm they are usually shorter than the first visit.
-draft: true
+# Reviewer, when there is one: please check the evaluation section.
+draft: false
 medical: true
 review:
   status: pending
@@ -17,7 +17,7 @@ serenityCta: psychiatry
 quoteCards:
   - "You don't need the right words. \"I haven't felt like myself for a while\" is a perfectly good place to start."
   - "Booking the appointment is often the hardest part. By the time you're in the room, you've already done it."
-  - "Your first psychiatry visit is a conversation. Nobody can make you start a medication."
+  - "Your first psychiatry visit is a conversation. You can ask questions and take time to think."
 sources:
   - title: "NAMI HelpLine: How can I prepare for a first appointment with a prescriber?"
     url: "https://helplinefaqs.nami.org/article/305-how-can-i-prepare-for-a-first-appointment-with-a-prescriber"
@@ -31,17 +31,17 @@ sources:
 shortAnswer:
   - "The booking call is short and practical: your details, your insurance, a short reason for the visit and times that work."
   - "The first visit is mostly a conversation about what's going on, your health and anything you've tried before."
-  - "Nobody can make you start a medication. You can ask questions, take time to think or try something else first."
+  - "At a regular office visit, starting a medication is your choice. You can ask questions, take time to think or ask about other options."
 faq:
   - q: "How long is the wait for a first psychiatrist appointment?"
     a: "It varies a lot. In a 2022 study of 948 psychiatrists in five states, the median wait was 67 days in person and 43 days by video. Ask for a cancellation list and call a few places the same day."
   - q: "Do I need the right words when I call?"
     a: "No. \"I haven't felt like myself for a while\" is a perfectly good place to start. The person on the phone isn't diagnosing you."
   - q: "Are follow-up visits as long as the first one?"
-    a: "Usually not. Follow-ups, often called medication management visits, are shorter. How often you meet varies, so ask at your first visit."
+    a: "They're often shorter, but it depends on the clinic. Ask how long follow-ups are and how often you'd meet."
 related:
-  - therapy-vs-psychiatry-vs-tms
-  - antidepressants-not-working
+  - first-call-to-a-psychiatry-clinic
+  - in-network-psychiatrist-no-callback
 ---
 
 Booking a first psychiatrist appointment can feel like a big step, and a lot of people put it off because they don't know what will happen. I lead a team that answers those calls, and the nerves usually sound the same: "What will they ask me? Do I have to take medication? What if I say the wrong thing?"
@@ -74,7 +74,7 @@ If the first place you call is booked out, ask to be put on a cancellation list,
 
 ## What happens at the first appointment?
 
-The first visit is usually called a psychiatric evaluation. It's mostly a conversation. A psychiatrist is a medical doctor, which means they can diagnose conditions and prescribe medication. (Not sure you need one? See [therapy vs. psychiatry vs. TMS](/compare/therapy-vs-psychiatry-vs-tms/), or ask your primary care doctor.) Expect to talk about:
+The first visit is usually called a psychiatric evaluation. It's mostly a conversation. A psychiatrist is a medical doctor, which means they can diagnose conditions and prescribe medication. (Not sure you need one? Your primary care doctor can help you decide.) Expect to talk about:
 
 - What's going on now, and how long it's been happening
 - How it affects your sleep, appetite, energy, work and relationships
@@ -94,7 +94,7 @@ Booking the appointment is often the hardest part. By the time you're in the roo
 
 ## Will I have to take medication?
 
-Your first psychiatry visit is a conversation. Nobody can make you start a medication. The psychiatrist may suggest options, which could include medication, therapy, or other treatments. You can ask questions, ask for time to think, or say you'd rather try something else first. If a medication is suggested, look it up, write down your questions, and go over them with the psychiatrist or your pharmacist before you decide.
+Your first psychiatry visit is a conversation. At a regular office visit, starting a medication is your choice. The psychiatrist may suggest options, which could include medication, therapy, or other treatments. You can ask questions, ask for time to think, or say you'd rather try something else first. If a medication is suggested, look it up, write down your questions, and go over them with the psychiatrist or your pharmacist before you decide.
 
 ## What should I bring to my first psychiatrist appointment?
 
@@ -102,7 +102,7 @@ NAMI suggests gathering your medical history, your past diagnoses, symptoms and 
 
 - Your insurance card and a photo ID
 - A list of every medication you take now, with doses
-- A list of mental health medications you've tried before, with roughly how long and why you stopped ([here's a simple table to fill in](/when-meds-dont-work/antidepressants-not-working/))
+- A list of mental health medications you've tried before, with roughly how long and why you stopped
 - A few notes on what you've been feeling and what you want to get out of care
 - Your questions, written down so you don't forget them in the moment
 
@@ -123,6 +123,6 @@ It's also fair to ask about options other than medication.
 
 You'll usually leave with a plan: a follow-up appointment, maybe a referral for therapy, and any next steps the psychiatrist suggested.
 
-If you start a medication, the follow-ups become what's often called medication management. These visits are shorter than the first one. The psychiatrist asks how the medication is working, what side effects you've noticed and how you're sleeping and feeling, then decides whether to keep the dose, change it or try something else. How often you meet varies, so ask what to expect. If something feels off between visits, call. You don't have to wait for the next appointment.
+If you start a medication, the follow-ups become what's often called medication management. These visits are often shorter than the first one. The psychiatrist asks how the medication is working, what side effects you've noticed and how you're sleeping and feeling, then decides whether to keep the dose, change it or try something else. How often you meet varies, so ask what to expect. If something feels off between visits, call. You don't have to wait for the next appointment.
 
 If you're in crisis or thinking about suicide, don't wait for an appointment. Call or text 988, or call 911 in an emergency.

@@ -112,7 +112,7 @@ const schema: object[] = [
           {reviewer && d.review.status === 'reviewed' && d.review.date ? (
             <>Medically reviewed by <a href="/medical-review/">{reviewer.name}, {reviewer.credential}</a> on <time datetime={d.review.date.toISOString()}>{formatDate(d.review.date)}</time></>
           ) : (
-            <>Medical review: pending</>
+            <>Not medically reviewed. No clinician has checked this guide. <a href="/medical-review/">How review works</a></>
           )}
         </p>
       )}

@@ -109,7 +109,7 @@ section: tms            # getting-care, when-meds-dont-work, tms, ketamine, insu
 targetKeyword: does tms hurt
 updated: 2026-12-10
 draft: true             # stays off the live site until you set it to false
-medical: true           # medical guides also need a finished clinical review
+medical: true           # medical guides also need a finished clinical review, or Parker's OK in unreviewedGuides
 review:
   status: reviewed
   reviewerId: jdoe      # must match a reviewer in site.config.ts
@@ -131,6 +131,7 @@ sources:
 Every guide also gets a "Read next" block and an author box automatically. The author box shows `author.photo` from `site.config.ts` once you add a real photo of yourself to `public/` (it shows your initial until then).
 
 A guide goes live only when **both** are true: `draft: false`, and (for medical guides) `review.status: reviewed` with a listed reviewer and a date.
+The one exception is a guide Parker has approved in `unreviewedGuides` in `src/site.config.ts`. It shows a "Not medically reviewed" label.
 The "Medically reviewed by" line, the noindex tag and the sitemap all follow these settings automatically.
 
 ### Guardrails built into the build

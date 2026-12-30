@@ -15,7 +15,7 @@ const guides = defineCollection({
     updated: z.coerce.date(),
     // true = not ready. Drafts never appear on the live site.
     draft: z.boolean().default(true),
-    // Medical guides need a clinical review before they can go live.
+    // Medical guides need a clinical review before they can go live, unless listed in unreviewedGuides (site.config.ts).
     medical: z.boolean().default(true),
     review: z
       .object({
