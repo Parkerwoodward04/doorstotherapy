@@ -9,7 +9,7 @@ image: paperwork
 # Drafted Dec 24, 2026 by the weekday SEO task, from the content plan's "Next" keyword row (Parker, Dec 22, 2026).
 # Coverage questions only: the schedule is described in general terms, with nothing on results or who it suits.
 # Facts checked December 24, 2026 against Cigna EN0383 (effective Mar 15, 2026), Cigna's TMS prior authorization FAQ (Jan 2026), FEP Blue policy 2.01.50 (Jan 1, 2026), Premera policy 2.01.526 (revised Nov 6, 2026) and Psychiatric Times (Dec 16, 2026).
-draft: false
+draft: true
 medical: false
 serenityCta: TMS
 quoteCards:
