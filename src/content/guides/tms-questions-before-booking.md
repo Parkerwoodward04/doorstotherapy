@@ -3,16 +3,16 @@ title: "TMS questions Arizona callers ask before booking, answered"
 description: "Straight answers to the TMS questions Arizona callers ask before booking: insurance, cost, referrals, schedule, driving, work and what to save for the consult."
 section: tms
 targetKeyword: tms questions
-published: 2026-12-22
+published: 2026-12-31
 updated: 2026-12-31
 image: conversation
-# Drafted Dec 22, 2026 for Parker's review, from the content plan's first-party ideas (row 1).
+# Published without clinical review, with Parker's OK (Dec 31, 2026). Drafted Dec 22, 2026, from the content plan's first-party ideas (row 1).
 # Covers side effects and cleared uses in general terms, so it's marked medical. Not clinically reviewed.
 # Nothing here comes from a real patient's call. First-hand lines ("In my experience", "my team") are Parker's own general answers, Dec 30, 2026.
 # Facts checked December 22, 2026 against UNC Health's TMS FAQ, Cleveland Clinic, FSU Neuromodulation, A.R.S. 20-3404 and HealthCare.gov.
 # Added December 30, 2026: Cleveland Clinic (ECT), Mayo Clinic and CMS billing article 57072.
 # Quote cards 1 and 3 are placeholders: swap in lines in Parker's own words if he has better ones.
-draft: true
+draft: false
 medical: true
 review:
   status: pending
