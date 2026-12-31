@@ -105,7 +105,7 @@ export const reviewers: Array<{
  * Each one shows a "Not medically reviewed" label until a listed reviewer has signed it off.
  * Don't add a guide here without Parker's yes.
  */
-export const unreviewedGuides = ['does-insurance-cover-tms', 'first-psychiatrist-appointment'];
+export const unreviewedGuides = ['tms-questions-before-booking', 'does-insurance-cover-tms', 'first-psychiatrist-appointment'];
 
 /** Guide sections, following the site map in the launch research doc. */
 export const sections = {
