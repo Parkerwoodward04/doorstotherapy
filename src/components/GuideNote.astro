@@ -1,0 +1,13 @@
+---
+// One short note near the top of a guide: talk to a clinician (medical guides), and the Serenity disclosure
+// (guides that mention Serenity, and directory pages. In guides it must stay above the first mention, FTC: clear and close).
+import { serenity } from '../site.config';
+interface Props { medical?: boolean; mentionsSerenity: boolean }
+const { medical = false, mentionsSerenity } = Astro.props;
+---
+{(medical || mentionsSerenity) && (
+  <p class="guide-note">
+    {medical && <>Do your own research, and talk with a licensed clinician before changing any treatment.{' '}</>}
+    {mentionsSerenity && <>I work at {serenity.name} (my employer), but this site is my own and Serenity doesn't review it. <a href="/disclosure/">Disclosure</a></>}
+  </p>
+)}

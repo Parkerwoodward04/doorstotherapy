@@ -31,7 +31,7 @@ const role = author.role.replace(/ at .*$/, '');
       Last updated <time datetime={updated.toISOString()}>{formatDate(updated)}</time>.
       {medical && (reviewed && reviewer && reviewDate
         ? <> Medically reviewed by <a href="/medical-review/">{reviewer.name}, {reviewer.credential}</a> on <time datetime={reviewDate.toISOString()}>{formatDate(reviewDate)}</time>.</>
-        : <> Medical review: pending. A clinician checks every medical guide before it goes live.</>)}
+        : <> Not medically reviewed: no clinician has checked this guide.</>)}
     </p>
     <p class="small"><a href="/about/">About me</a> · <a href="/disclosure/">Disclosure</a></p>
   </div>

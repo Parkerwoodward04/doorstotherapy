@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisBox from '../../../components/CrisisBox.astro';
 import Photo from '../../../components/Photo.astro';
-import EmployerNote from '../../../components/EmployerNote.astro';
+import GuideNote from '../../../components/GuideNote.astro';
 import ClinicList from '../../../components/ClinicList.astro';
 import AtAGlance from '../../../components/AtAGlance.astro';
 import GuideLinks from '../../../components/GuideLinks.astro';
@@ -37,7 +37,7 @@ const neurostar = devices('NeuroStar');
 
     <ClinicList clinics={clinics} focus="tms" campaign="directory-phoenix-tms" />
 
-    <EmployerNote />
+    <GuideNote mentionsSerenity />
     <AtAGlance clinics={clinics} focus="tms" />
 
     <Photo image="phoenix" ratio={3.2} maxWidth={760} class="photo banner-photo narrow" />

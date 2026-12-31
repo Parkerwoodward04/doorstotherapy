@@ -115,7 +115,7 @@ main:focus { outline: none; }
 
 .page { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .page > h1, .page > .lede, .page > .byline, .prose, .guide-header, .guide .crisis,
-.employer-note, .toc, .serenity-cta, .disclaimer-line, .sources, .signup, .draft-banner, .breadcrumbs, .why {
+.guide-note, .toc, .serenity-cta, .disclaimer-line, .sources, .signup, .draft-banner, .breadcrumbs, .why {
   max-width: var(--measure);
 }
 .guide { max-width: calc(var(--measure) + 2rem); }
@@ -148,10 +148,7 @@ main:focus { outline: none; }
 .crisis a { color: #5a3a00; font-weight: 600; }
 .crisis--compact { margin: 0 0 1.25rem; }
 
-.employer-note {
-  background: var(--paper); border: 1px dashed var(--night-600); border-radius: var(--radius);
-  padding: 0.75rem 1rem; font-size: 1rem; margin: 1.25rem 0;
-}
+.guide-note { font-size: 1rem; margin: 1.25rem 0; }
 
 .serenity-cta {
   margin: 2.5rem auto; padding: 1.75rem 1.5rem; border-radius: var(--radius);
@@ -258,7 +255,7 @@ main:focus { outline: none; }
 .review-panel ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
 
 /* Find care directory */
-.directory > h1, .directory > .lede, .directory > .breadcrumbs, .directory > .crisis, .directory > .employer-note, .directory > .prose { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+.directory > h1, .directory > .lede, .directory > .breadcrumbs, .directory > .crisis, .directory > .guide-note, .directory > .prose { max-width: var(--measure); margin-left: auto; margin-right: auto; }
 .directory .doors { margin: 1.5rem 0; }
 .filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.8rem 1rem; margin: 2rem 0 0.5rem; position: sticky; top: 0; z-index: 2; }
 .filters label { font-weight: 600; font-size: 0.98rem; display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; }
