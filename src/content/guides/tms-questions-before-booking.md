@@ -4,23 +4,25 @@ description: "Straight answers to the TMS questions Arizona callers ask before b
 section: tms
 targetKeyword: tms questions
 published: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 image: conversation
 # Drafted Dec 22, 2026 for Parker's review, from the content plan's first-party ideas (row 1).
-# Logistics only: no claims about how well TMS works, who qualifies or side effects. Those questions are sent to the consult.
+# Covers side effects and cleared uses in general terms, so it's marked medical. Not clinically reviewed.
 # Nothing here comes from a real patient's call. First-hand lines ("In my experience", "my team") are Parker's own general answers, Dec 30, 2026.
 # Facts checked December 22, 2026 against UNC Health's TMS FAQ, Cleveland Clinic, FSU Neuromodulation, A.R.S. 20-3404 and HealthCare.gov.
 # Added December 30, 2026: Cleveland Clinic (ECT), Mayo Clinic and CMS billing article 57072.
 # Quote cards 1 and 3 are placeholders: swap in lines in Parker's own words if he has better ones.
 draft: true
-medical: false
+medical: true
+review:
+  status: pending
 serenityCta: TMS
 quoteCards:
   - "Most questions before booking TMS are about insurance, cost and scheduling, and you can ask every one of them on the first call."
   - "If a question is about your health, save it for the consult. If it's about your calendar or your bill, ask it on the first call."
   - "Write your medical questions down for the consult. Ask the money and calendar ones before you hang up."
 shortAnswer:
-  - "This guide answers the practical TMS questions: will insurance pay, what will I owe, how often do I go, and can I drive and work. Medical questions go to your consult."
+  - "This guide answers the practical TMS questions: will insurance pay, what will I owe, how often do I go, and can I drive and work. It also covers how TMS compares with ECT and whether it hurts."
   - "Many plans need to approve TMS before it starts (prior authorization). Your cost depends on your deductible and your plan's copay or coinsurance per session."
   - "A common schedule is five sessions a week for four to six weeks, often 20 to 40 minutes each for standard TMS, in person at the clinic."
   - "Questions about whether TMS is right for you, side effects or your medications belong at the consult with a psychiatric provider."
@@ -75,7 +77,7 @@ I work at Serenity Mental Health Centers (my employer), which offers TMS. These 
 
 ## What are the most common TMS questions before booking?
 
-Here are some of the most frequently asked questions I get asked about TMS:
+Here are some of the questions I get asked most about TMS:
 
 1. Is TMS like ECT?
 2. Does TMS hurt?
@@ -94,16 +96,16 @@ Here are some of the most frequently asked questions I get asked about TMS:
 
 ## Is TMS like ECT?
 
-This is the question I hear most. In reality, they're two different treatments and are very different treatments.
+This is the question I hear most. In reality, they're two very different treatments.
 
 - **ECT (electroconvulsive therapy):** Cleveland Clinic says it happens under general anesthesia, and a small electrical current triggers a seizure. It's often done two to three times a week, and a responsible adult needs to drive you to and from each treatment.
 - **TMS (transcranial magnetic stimulation):** It uses magnetic pulses from a coil placed against your head. Cleveland Clinic says you're awake the whole time and there's no anesthesia. A common schedule is five days a week.
 
-The biggest difference between the two is that TMS has minimal to no side effects and is far painless than ECT treatments. TMS is a treatment that almost anyone can use to help treat anything from general anxiety, ADHD struggles, or even more complex PTSD symptoms. ECT, on the other hand, is a lot more invasive and has more side effects.
+The biggest difference between the two is what a visit is like. With TMS there's no anesthesia, and Mayo Clinic says that, unlike ECT, it doesn't cause memory loss. TMS still has side effects, most often a headache or scalp discomfort, and it isn't safe for everyone, including some people with metal implants in or near their head or a history of seizures. ECT is a lot more involved, but it's the right choice for some people, so talk through both with your provider.
 
 ## Does TMS hurt?
 
-We get this question all the time at Serenity, and it might be one of the top questions people ask. TMS is rather painless but there are a few possible side effects it's important to be aware of and things to consult with your provider. Primarily, the main experience people share is almost like a light tapping sensation on the side of their head during the treatment. Occasionally people have also reported migraines with the first few sessions though those usually go away quickly.
+We get this question all the time at Serenity (my employer), and it might be one of the top questions people ask. For most people it's more uncomfortable than painful, but there are a few side effects it's important to know about and go over with your provider. The main thing people describe is a tapping sensation on their head during the treatment. Mayo Clinic says you may also have scalp discomfort, some pain during the tapping, or a headache, and that these usually ease shortly after a session. Serious side effects like seizures are rare.
 
 If you'd like to read how other people describe it, two published accounts are [a college journalist's column about their own TMS course](https://dailytarheel.com/article/2024/03/donotpub-dth-opinion-alterntive-mh-treatments) and [patient stories from an NHS clinic in England](https://www.penninecare.nhs.uk/tms/patient-stories). Each is one person's experience, and yours may be different.
 
@@ -111,15 +113,17 @@ For me personally, I've done TMS myself and primarily noticed the aforementioned
 
 ## Will TMS work for what I'm dealing with?
 
-While we can never "gaurantee" the results you'll have with TMS, it has been used for over 20 years to treat things from depression, anxiety, Bipolar Disorders, and even addictions. So while I can't promise a total remission or reduction of symptoms you can find a list of all the diagnoses TMS can help with [HERE])https://www.mayoclinic.org/tests-procedures/transcranial-magnetic-stimulation/about/pac-20384625).
+While we can never guarantee the results you'll have with TMS, it's been FDA-cleared for depression since 2008. Certain devices are also cleared for OCD and for helping people quit smoking. Researchers are still studying it for other conditions, like generalized anxiety, bipolar disorder and other addictions.
+
+So while I can't promise a total remission or reduction of symptoms, you can [see what Mayo Clinic says TMS is used for here](https://www.mayoclinic.org/tests-procedures/transcranial-magnetic-stimulation/about/pac-20384625). Then ask your provider whether the clinic's device is cleared for your condition.
 
 ## Do I have to come in every day?
 
-We typically schedule patients for 30 to 36 sessions split up daily for an estimated 6 weeks to ensure the best success for your TMS Treatment. The Cleveland Clinic says a common schedule is five days a week for four to six weeks across most facilities, often about 30 to 36 sessions for depression, and that it varies by device and diagnosis.
+We typically schedule patients for 30 to 36 sessions split up daily for an estimated 6 weeks. The Cleveland Clinic says a common schedule is five days a week for four to six weeks across most facilities, often about 30 to 36 sessions for depression, and that it varies by device and diagnosis.
 
 For standard TMS, each session often takes 20 to 40 minutes, according to both Cleveland Clinic and UNC Health. Some clinics offer accelerated schedules with more than one session a day. We always recommend asking which one the clinic uses and whether your plan covers it.
 
-When callers ask about missing days or coming in less often, my team encourages them to come to as many sessions as they can, as consistently as they can. The latest research at [UNC Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC8111778/) says TMS has only been studied with daily sessions, and that there's no data on whether a less frequent schedule works.
+When callers ask about missing days or coming in less often, my team encourages them to come to as many sessions as they can, as consistently as they can. [UNC Health](https://med.unc.edu/psych/patient-care/interventional-psychiatry/tms/tms-faq) says TMS has only been studied with daily sessions, and that it doesn't have data on whether a less frequent schedule works.
 
 Life still happens. If you know you'll miss a day, tell the clinic early. Also, we always recommend before you start your treatment to ask:
 
@@ -128,7 +132,7 @@ Life still happens. If you know you'll miss a day, tell the clinic early. Also, 
 - Are you closed on any days during my course?
 - Who do I talk to if the schedule stops working for me?
 
-Our guide to [fitting TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) has more on time slots, childcare and time off. At Serenity, we have a dedicated team to answer these questions and assist with scheduling but check to make sure the clinic you use has someone to answer your questions too.
+Our guide to [fitting TMS sessions around work and family](/tms/fitting-tms-sessions-around-work-and-family/) has more on time slots, childcare and time off. At Serenity (my employer), we have a dedicated team to answer these questions and assist with scheduling but check to make sure the clinic you use has someone to answer your questions too.
 
 ## How do I get started?
 
@@ -144,7 +148,7 @@ The wait between steps depends on the clinic and your plan, so ask how long each
 
 ## Does my insurance cover TMS?
 
-It always depends on your plan, and many plans prefer to have approval before you start. That approval is called prior authorization and your clinic likely has a team dedicated to working with your assurance on this process so you can focus on your treatment.
+It always depends on your plan, and many plans prefer to have approval before you start. That approval is called prior authorization and your clinic likely has a team dedicated to working with your insurance on this process so you can focus on your treatment.
 
 Two things help on the first call. Have your insurance card in front of you, and ask the clinic whether it's in network with your plan.
 
@@ -152,7 +156,7 @@ In my experience, the clinic sends the request to your insurance. Then someone c
 
 You can help by giving the clinic a complete list of the medications and therapy you've tried. You can also bring this info to your first appointment or go over it with your provider. When it's approved, ask how many sessions are covered and when the approval ends.
 
-The prior authorization process can seem daunting so I also made a more detailed plan you can go through here [prior authorization for TMS, in plain words](/insurance/prior-authorization-for-tms/).
+The prior authorization process can seem daunting so I also made a more detailed guide you can go through here: [prior authorization for TMS, in plain words](/insurance/prior-authorization-for-tms/).
 
 If the answer is no, you can appeal. Here's [how to appeal a TMS denial, step by step](/insurance/insurance-denied-tms-ketamine-appeal/).
 
@@ -166,7 +170,7 @@ It means your plan will help pay. It doesn't mean TMS is free, or that your copa
 4. Ask how much of your deductible is left.
 5. Multiply the per-session amount by the number of sessions planned. Your plan's out-of-pocket limit caps the total for covered, in-network care.
 
-A small copay adds up. For example, if your copay is $30 a session for 36 sessions that is an estimated $1,080. This is why I also recommend making sure your clinic has payment plans and doesn't use third party collection services. Every facility is different but make sure you're never adding on financial stress to the mental health stress you're already experiencing. At Serenity it's our policy to process billing and payments in house but, like I said, every place is differnt.
+A small copay adds up. For example, if your copay is $30 a session for 36 sessions that is an estimated $1,080. This is why I also recommend making sure your clinic has payment plans and doesn't use third party collection services. Every facility is different but make sure you're never adding on financial stress to the mental health stress you're already experiencing. At Serenity (my employer), it's our policy to process billing and payments in house but, like I said, every place is different.
 
 ## How much will I pay for TMS?
 
@@ -178,7 +182,7 @@ If you're paying yourself, ask what the price includes: the consult, the first m
 
 Our guide to [TMS cost in Phoenix](/tms/tms-cost-phoenix/) walks through both, with what to ask.
 
-Always ask about cost on the first call then or during your first consult.
+Always ask about cost on the first call or during your first consult.
 
 ## Do I need a referral for TMS?
 
@@ -188,19 +192,19 @@ Remember, a referral and prior authorization are different things. A referral se
 
 ## How long is the first mapping visit?
 
-In my experience, it takes about 30 minutes, like the other TMS sessions. The intake visit with a provider is separate, comes first, and can take up to an hour. Times vary by clinic and device though the Mayo Clinic says a first TMS appointment usually lasts about an hour across the board.
+In my experience, it takes about 30 minutes, like the other TMS sessions. The intake visit with a provider is separate, comes first, and can take up to an hour. Times vary by clinic and device, though, and Mayo Clinic says a first TMS appointment usually lasts about an hour.
 
 At this visit, the team finds the right spot on your head and the right strength for you. Many clinics give the first treatment the same day so leave some extra room in your calendar, and ask how long to plan for from check-in to leaving.
 
 ## Can I drive myself to TMS and go back to work after?
 
-In almost all situations you can drive yourself to TMS and to work after. Always confirm this with your clinic but UNC Health also says patients can drive themselves to and from the clinic, and confirms most go straight back to work or school. When I did TMS I always did it before my shift at work and never noticed it negatively impact by performance during treatment.
+In most situations you can drive yourself to TMS and to work after. Always confirm this with your clinic, since some suggest a ride to your first appointment, but UNC Health also says patients can drive themselves to and from the clinic, and that many go straight back to work or school. When I did TMS I always did it before my shift at work and never noticed it negatively impact my performance during treatment.
 
 ## Can any part of TMS happen by video?
 
 The sessions unfortunately can't, because the equipment is at the clinic. In my experience, scheduling happens over the phone and the other steps are usually in person.
 
-Clinics differ, so ask whether each of these requires an in-person visit or telehealth:
+Clinics differ, so ask whether each of these is in person or by telehealth:
 
 - The consult
 - Paperwork and insurance questions
@@ -211,9 +215,9 @@ If travel is hard for you, say so on the first call. You may be able to group so
 
 ## Do I have to stop my medication for TMS?
 
-Don't change or stop any medication on your own. This is a question for the psychiatric provider at your consult, they will go over what you take and tell you what their clinic asks of patients during a course.
+Don't change or stop any medication on your own. This is a question for the psychiatric provider at your consult. They'll go over what you take and tell you what their clinic asks of patients during a course.
 
-We always recommend patients be upfront and honest about how medications make them feel during treatment or if any changes need to make. Let your provider know if any adjustments need to be made.
+We always recommend patients be upfront and honest about how medications make them feel during treatment and let your provider know if anything needs to be adjusted.
 
 ## Where can I get TMS near me in Arizona?
 
