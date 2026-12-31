@@ -128,7 +128,7 @@ Get the approval in writing, with the number of sessions a day on it, before you
 
 An accelerated course usually has about the same number of sessions as a standard one, so ask for the full-course price rather than a per-day price.
 
-[Parker: In general terms, do self-pay prices for an accelerated course tend to differ from a standard course? No single clinic's prices.]
+In my experience, the self-pay price for an accelerated course is usually about the same as for a standard one. It can vary by clinic, so it's always worth asking the practice manager whether they offer a reduced rate or a discount.
 
 For costs on the standard schedule, read [what TMS costs in the Phoenix area](/tms/tms-cost-phoenix/). If your course could cross January 1, read [your deductible may reset in January](/insurance/deductible-resets-january-insurance-checklist/) too.
 
