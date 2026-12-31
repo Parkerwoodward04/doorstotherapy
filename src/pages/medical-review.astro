@@ -2,15 +2,16 @@
 import PageLayout from '../layouts/PageLayout.astro';
 import { reviewers, site } from '../site.config';
 ---
-<PageLayout title="Medical review" description={`Who reviews ${site.name} medical guides and what a review covers.`} updated="2026-12-30">
+<PageLayout title="Medical review" description={`Who reviews ${site.name} medical guides and what a review covers.`} updated="2026-12-31">
   <p>
-    The author isn't a clinician, so guides that explain treatments, side effects or medications wait for a licensed clinician's
-    review before they're published. A reviewed guide shows the reviewer's name, credential and the review date.
+    The author isn't a clinician, and the site doesn't have a clinical reviewer yet. Each medical guide says at the top whether a
+    licensed clinician has reviewed it. A reviewed guide shows the reviewer's name, credential and the review date.
   </p>
   <h2>Guides published without a review</h2>
   <p>
-    A few guides touch on medical care but are mostly practical, like how insurance works or what happens at a first appointment.
-    Some of these are published before a clinician has reviewed them. Each one says "Not medically reviewed" at the top.
+    Some guides that touch on medical care are published before a clinician has reviewed them. They cover things like insurance,
+    first appointments, how treatments differ and what a TMS session feels like. Each one says "Not medically reviewed" at the top
+    and lists its sources. Guides about changing medication, or about which conditions a treatment helps, wait for a review.
     Clinicians quoted in a guide were speaking in other publications. A quote is not a review.
   </p>
   <h2>What a review checks</h2>
