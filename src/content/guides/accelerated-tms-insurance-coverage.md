@@ -87,7 +87,7 @@ Sometimes, and it depends on the plan. Here's what a few published policies say,
 - **FEP Blue,** the Blue Cross Blue Shield plan for federal employees (policy 2.01.50, effective January 1, 2026), includes theta burst among the types of TMS that may be covered when its criteria are met. It says theta burst "may be administered using an accelerated protocol," with SAINT's 10 sessions a day for 5 days as an example. It doesn't say whether it pays for more than one session a day, so ask. If you or your spouse work for the federal government in Arizona, this is the policy to ask about.
 - **Premera Blue Cross** (policy 2.01.526, effective November 1, 2026) shows how a plan can write this out. It may cover more than one TMS treatment a day when its criteria are met: up to 5 a day for standard or deep TMS, or 10 a day for theta burst, within a maximum of 36 or 44 total treatments depending on the type. It calls accelerated TMS guided by MRI or neuronavigation, including SAINT and SNT, investigational.
 
-[Parker: Can you confirm what UnitedHealthcare (Optum) and Blue Cross Blue Shield of Arizona say about more than one TMS session a day? Published policy text only.]
+If you have UnitedHealthcare or Blue Cross Blue Shield of Arizona, I don't have a policy to quote for you here, so call the number on your card and ask them directly.
 
 Plans can cover standard TMS and still exclude, limit or say nothing about accelerated schedules. The only way to know is to ask about your schedule by name.
 
