@@ -103,8 +103,6 @@ Billing codes are where this shows up. The codes 90867, 90868 and 90869 are the 
 2. **Call your plan.** Use the member services number on your card and ask the questions below.
 3. **Ask for the written policy.** Ask for your plan's TMS medical policy by name or number, then read the part about accelerated or more than one session a day.
 4. **Let the clinic send the request.** If your plan needs [prior authorization](/insurance/prior-authorization-for-tms/), make sure the request names the accelerated schedule as well as TMS. For plans regulated by Arizona, state law sets how long the plan has to answer; the prior authorization guide has the details.
-
-   [Parker: From the intake side, does a request usually need to name the schedule or the codes, and do requests for a faster schedule tend to take longer? General terms only.]
 5. **Read the approval.** Check that it states the number of sessions, the end date and how many a day, if it says.
 6. **If it's denied,** ask why in writing, and decide with your clinic whether to switch to the standard schedule, pay for the faster one yourself or [appeal](/insurance/insurance-denied-tms-ketamine-appeal/).
 
