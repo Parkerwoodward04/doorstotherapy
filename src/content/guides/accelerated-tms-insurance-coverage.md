@@ -3,13 +3,13 @@ title: "Accelerated TMS insurance coverage: what to ask your plan"
 description: "Accelerated TMS insurance coverage depends on your plan's written policy. What to ask your insurer and clinic before booking several TMS sessions a day."
 section: insurance
 targetKeyword: accelerated tms insurance coverage
-published: 2026-12-24
-updated: 2026-12-24
+published: 2026-12-31
+updated: 2026-12-31
 image: paperwork
 # Drafted Dec 24, 2026 by the weekday SEO task, from the content plan's "Next" keyword row (Parker, Dec 22, 2026).
 # Coverage questions only: the schedule is described in general terms, with nothing on results or who it suits.
 # Facts checked December 24, 2026 against Cigna EN0383 (effective Mar 15, 2026), Cigna's TMS prior authorization FAQ (Jan 2026), FEP Blue policy 2.01.50 (Jan 1, 2026), Premera policy 2.01.526 (revised Nov 6, 2026) and Psychiatric Times (Dec 16, 2026).
-draft: true
+draft: false
 medical: false
 serenityCta: TMS
 quoteCards:
@@ -74,7 +74,7 @@ FDA clearance tells you a device can be used on a faster schedule. Your plan's p
 Plans also use several names that sound alike, and they can treat each one differently:
 
 - **Accelerated or intensive TMS:** more than one session a day.
-- **Theta burst stimulation (TBS or iTBS):** a type of TMS that FEP Blue's policy describes as given "at lower intensities and shorter intervals than conventional TMS." It can be given once a day or on an accelerated schedule.
+- **Theta burst stimulation (TBS or iTBS):** a type of TMS that FEP Blue's policy describes as given "at lower intensities and at shorter intervals than conventional TMS." It can be given once a day or on an accelerated schedule.
 - **SAINT or SNT (Stanford Neuromodulation Therapy):** an accelerated theta burst protocol that uses MRI scans to aim the treatment.
 
 ## Does insurance cover accelerated TMS?
