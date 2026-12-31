@@ -37,6 +37,9 @@ related:
   - questions-to-ask-tms-ketamine-clinic
   - fitting-tms-sessions-around-work-and-family
 sources:
+  - title: "Aetna Clinical Policy Bulletin 0469: Transcranial Magnetic Stimulation and Cranial Electrical Stimulation (last reviewed July 17, 2026)"
+    url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"
+    verified: true
   - title: "Cigna Medical Coverage Policy EN0383: Transcranial Magnetic Stimulation (effective March 15, 2026)"
     url: "https://a.static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/en_mm_0383_coveragepositioncriteria_transcranial_magnetic_stimulation.pdf"
     verified: true
@@ -58,7 +61,7 @@ Does insurance cover accelerated TMS? Accelerated TMS insurance coverage depends
 
 I work at Serenity Mental Health Centers (my employer), which offers TMS. This guide is about insurance in general, and the questions work at any clinic.
 
-[Parker: When callers ask about the faster schedule, what do they usually want to know first, and what do they tend to misunderstand about coverage? A sentence or two in general terms, with no caller details.]
+When callers ask me about the faster schedule, the first thing they want to know is whether insurance covers it. In my experience, it typically isn't covered when the whole course is done in about five days of back-to-back sessions. Plans differ, though, so always ask yours.
 
 ## What does "accelerated TMS" mean to an insurance plan?
 
@@ -78,12 +81,13 @@ Plans also use several names that sound alike, and they can treat each one diffe
 
 Sometimes, and it depends on the plan. Here's what a few published policies say, as of the dates shown. Policies change, so check your own plan's policy too.
 
+- **Aetna** (Clinical Policy Bulletin 0469, last reviewed July 17, 2026) lists "Accelerated TMS" and SAINT as "experimental, investigational, or unproven." The course it does cover, when its criteria are met, is up to 30 sessions at five days a week for six weeks, plus 6 tapering sessions.
 - **Cigna** (policy EN0383, effective March 15, 2026) lists "accelerated treatment protocols" such as theta burst, and SAINT and SNT, as "experimental, investigational or unproven."
 - **Cigna and Evernorth** also stopped requiring prior authorization for TMS from March 6, 2026, for in-network (Evernorth contracted) providers. Out-of-network providers still go through a medical necessity review. Cigna's FAQ for providers says the code for each later TMS session can be billed up to two times a day. That's a billing limit, and it doesn't change the policy's experimental label for accelerated protocols, so ask Cigna directly.
 - **FEP Blue,** the Blue Cross Blue Shield plan for federal employees (policy 2.01.50, effective January 1, 2026), includes theta burst among the types of TMS that may be covered when its criteria are met. It says theta burst "may be administered using an accelerated protocol," with SAINT's 10 sessions a day for 5 days as an example. It doesn't say whether it pays for more than one session a day, so ask. If you or your spouse work for the federal government in Arizona, this is the policy to ask about.
 - **Premera Blue Cross** (policy 2.01.526, effective November 1, 2026) shows how a plan can write this out. It may cover more than one TMS treatment a day when its criteria are met: up to 5 a day for standard or deep TMS, or 10 a day for theta burst, within a maximum of 36 or 44 total treatments depending on the type. It calls accelerated TMS guided by MRI or neuronavigation, including SAINT and SNT, investigational.
 
-[Parker: Can you confirm what Blue Cross Blue Shield of Arizona, Aetna and UnitedHealthcare (Optum) say about more than one TMS session a day? This run couldn't open their current policies. Their published policy text is enough; no numbers from Serenity (my employer) records.]
+[Parker: Can you confirm what UnitedHealthcare (Optum) and Blue Cross Blue Shield of Arizona say about more than one TMS session a day? Published policy text only.]
 
 Plans can cover standard TMS and still exclude, limit or say nothing about accelerated schedules. The only way to know is to ask about your schedule by name.
 
