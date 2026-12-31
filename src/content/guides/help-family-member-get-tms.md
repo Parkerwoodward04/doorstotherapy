@@ -24,7 +24,7 @@ shortAnswer:
   - "An Arizona health care or mental health care power of attorney is for when the person can't make decisions. It isn't needed for helping an adult who can."
 faq:
   - q: "Can I book a TMS consult for my spouse or adult child?"
-    a: "You can call and ask how booking works, but your spouse or adult child needs to be on the call. The clinic needs their explicit permission to schedule, and they'll answer the intake questions themselves."
+    a: "You can call and ask how booking works, but your spouse or adult child needs to be on the call. Expect the clinic to ask for their explicit permission to schedule, and they'll answer the intake questions themselves."
   - q: "Will the clinic tell me if my parent has an appointment?"
     a: "Not unless your parent has said it's OK, either in front of the clinic or on a signed release. If they haven't, many clinics won't confirm it either way."
   - q: "My adult child is on my plan and wants their care kept private. Is that possible?"
@@ -103,7 +103,7 @@ Here is one way to do it:
 4. **Ask the clinic for its release form** if they'd like you to be able to call on your own later.
 5. **Call the insurance plan the same way,** together, and ask the cost and insurance questions in the [questions-to-ask guide](/tms/questions-to-ask-tms-ketamine-clinic/).
 
-From my side of the phone: to schedule for someone else, the clinic needs the patient's explicit permission, said out loud on the call. So the patient is the one who has to be there, even if you do most of the talking.
+From my side of the phone: to schedule for someone else, expect the clinic to ask for the patient's explicit permission, said out loud on the call. So the patient is the one who has to be there, even if you do most of the talking.
 
 If your family member isn't ready to make the call, that's their choice to make. You can still look up clinics, gather the paperwork and offer to sit with them when they are.
 
@@ -127,7 +127,7 @@ At the clinic where I work, the new patient paperwork has a place to list the pe
 
 Usually only with your family member's written OK, and holding the policy doesn't automatically change that. Plans set their own rules: AZ Blue, for example, lets a policyholder discuss an adult disabled dependent on the policy without a release form. Each plan has its own form.
 
-Blue Cross Blue Shield of Arizona is one example. Its form is called the Confidential Information Release Form, and the member decides how much the plan can share and when it stops. AZ Blue says it can't share anything until it has a complete, valid form, and it says many forms it receives are incomplete. The part people miss most is the section on when to stop sharing, so fill that in (or tick "No expiration") and check every section before you send it.
+Blue Cross Blue Shield of Arizona is one example. Its form is called the Confidential Information Release Form, and the member decides how much the plan can share and when it stops. AZ Blue says it can't share anything until it has a complete, valid form, and it says many forms it receives are incomplete. One of the most common things missing is when the form expires, so fill in the section on when to stop sharing (or tick "No expiration") and check every section before you send it.
 
 At AZ Blue, the release form alone isn't enough to file an appeal. It uses a separate Authorized Representative Designation Form for appeals and grievances. If your family member's TMS request is denied, ask the plan which form you'd need to help with the appeal, then read [how to appeal a TMS or ketamine denial](/insurance/insurance-denied-tms-ketamine-appeal/).
 
@@ -139,7 +139,7 @@ Usually not. For an adult who can make their own decisions, their own say-so and
 
 Arizona's powers of attorney are for a different situation. The state's sample mental health care power of attorney says the agent can make decisions only while the person has been determined to be incapable. The Arizona Attorney General's health care power of attorney form says the agent acts when the person can't make or communicate their own health care decisions.
 
-Some families set these up anyway, as a plan for later. The Attorney General's Life Care Planning packet has free forms, says no lawyer is needed to fill them out, and asks for either one adult witness or a notary when you sign, not both. The witness can't be a relative, the person named as agent, or anyone providing their health care, so a family member helping out can't be the witness. You can also file copies in Arizona's free advance directive registry, so family, first responders or a hospital can get to them if copies aren't at hand. HHS adds that if a health care power of attorney is in effect, the named agent generally counts as the patient's personal representative under HIPAA.
+Some families set these up anyway, as a plan for later. The Attorney General's Life Care Planning packet has free forms, says no lawyer is needed to fill them out, and asks for either one adult witness or a notary when you sign, not both. The witness can't be a relative, the person named as agent, anyone entitled to part of their estate, or anyone providing their health care, so a family member helping out can't be the witness. You can also file copies in Arizona's free advance directive registry, so family, first responders or a hospital can get to them if copies aren't at hand. HHS adds that if a health care power of attorney is in effect, the named agent generally counts as the patient's personal representative under HIPAA.
 
 This is general information, not legal advice. If your situation is complicated, talk with an Arizona attorney.
 
