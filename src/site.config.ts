@@ -34,7 +34,7 @@ export const author = {
   url: '/about/',
   // Shown in the author box at the end of each guide. Keep it free of Serenity's name:
   // the disclosure appears wherever Serenity itself is mentioned.
-  bio: "I lead a team that answers the phone for people trying to start psychiatric care. I write down the questions I hear most and answer them in plain words. I'm not a clinician, so medical guides are checked by one before they go live.",
+  bio: "I lead a team that answers the phone for people trying to start psychiatric care. I write down the questions I hear most and answer them in plain words. I'm not a clinician, so each medical guide says whether one has reviewed it.",
   // A real photo of Parker only (never a stock face). Put the file in public/ and set e.g. '/parker.jpg'.
   // While empty, the author box shows his initial.
   photo: '',
@@ -61,12 +61,15 @@ export const serenity = {
  * then paste each form's full embed code between the backticks below.
  */
 /**
- * Analytics. Rampify is cookie-free (sessionStorage only) and records page visits, their source
- * and clicks on links marked with data-conversion. Set rampifySiteId to '' to switch it off.
+ * Analytics. Rampify is cookie-free (sessionStorage only) and records page visits, their source,
+ * clicks on links marked with data-conversion, and guides read to the end. Set rampifySiteId to '' to switch it off.
  * The privacy page describes it: update that page first if you change or add analytics.
  */
 export const analytics = {
   rampifySiteId: '3df4a366-d7e3-43d0-9b7f-a9bef2624c42',
+  // A guide counts as read ("guide_read" in Rampify) when someone reaches the end of its text and has had
+  // the page on screen for at least this many seconds. Set to 0 to switch it off. See ReadTracker.astro.
+  guideReadSeconds: 30,
 };
 
 export const newsletter = {
@@ -95,6 +98,14 @@ export const reviewers: Array<{
   bio: string;
   affiliations: string;
 }> = [];
+
+/**
+ * Medical guides that may go live without a clinical review, by file name.
+ * Parker approved these two on Dec 30, 2026, because they are about insurance and appointments, not treatment.
+ * Each one shows a "Not medically reviewed" label until a listed reviewer has signed it off.
+ * Don't add a guide here without Parker's yes.
+ */
+export const unreviewedGuides = ['does-insurance-cover-tms', 'first-psychiatrist-appointment'];
 
 /** Guide sections, following the site map in the launch research doc. */
 export const sections = {

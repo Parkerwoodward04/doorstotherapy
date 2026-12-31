@@ -1,17 +1,24 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { reviewers, preview, type SectionId } from '../site.config';
+import { reviewers, preview, unreviewedGuides, type SectionId } from '../site.config';
 
 export type Guide = CollectionEntry<'guides'>;
 
 /** Drafts show in `npm run dev`, in `npm run build:drafts`, and while preview mode is on (see site.config.ts). */
 export const showDrafts = import.meta.env.DEV || process.env.SHOW_DRAFTS === 'true' || preview.enabled;
 
-/** A guide can go live only if it is not a draft and, when medical, a listed clinician has reviewed it. */
-export function isLive(g: Guide): boolean {
-  if (g.data.draft) return false;
-  if (!g.data.medical) return true;
+/** True once a listed clinician has reviewed the guide. */
+export function isReviewed(g: Guide): boolean {
   const r = g.data.review;
   return r.status === 'reviewed' && !!r.date && reviewers.some((x) => x.id === r.reviewerId);
+}
+
+/**
+ * A guide can go live only if it is not a draft and, when medical, a listed clinician has reviewed it
+ * or Parker has approved it to run with a "Not medically reviewed" label (unreviewedGuides in site.config.ts).
+ */
+export function isLive(g: Guide): boolean {
+  if (g.data.draft) return false;
+  return !g.data.medical || isReviewed(g) || unreviewedGuides.includes(g.id);
 }
 
 export async function getGuides(opts: { includeDrafts?: boolean } = {}): Promise<Guide[]> {
