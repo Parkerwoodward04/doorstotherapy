@@ -136,7 +136,7 @@ For costs on the standard schedule, read [what TMS costs in the Phoenix area](/t
 
 You still have choices. You can ask for the standard schedule your plan covers. You can ask the clinic for a written self-pay estimate for the accelerated course and decide whether it's worth it to you. Or you can appeal, with your clinic's help, using the denial letter's reason.
 
-[Parker: Is there a short, general point from the phone side worth adding here, such as what people wish they'd asked before choosing between the two schedules? No caller details.]
+The accelerated schedule can be a good fit if you can set aside a big chunk of time all at once but can't come in consistently over several weeks. That said, daily 30-minute sessions are usually easier to fit in than most people think, so don't rule out the standard schedule before you've looked at your calendar.
 
 If you're in crisis or thinking about suicide, don't wait for an appointment. Call or text 988, or call 911 in an emergency.
 
