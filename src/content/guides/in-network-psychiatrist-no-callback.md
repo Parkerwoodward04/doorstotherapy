@@ -1,5 +1,5 @@
 ---
-title: "\"In-network\" but nobody calls back: how to actually get a psychiatry appointment"
+title: "Can't get a psychiatry appointment? How to get booked"
 description: "Can't get a psychiatry appointment, even with in-network names from your insurance? Why the lists are often wrong, what the law requires and how to get booked faster."
 section: getting-care
 targetKeyword: can't get a psychiatry appointment

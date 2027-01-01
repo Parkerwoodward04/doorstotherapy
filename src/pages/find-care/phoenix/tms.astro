@@ -13,9 +13,9 @@ import { site } from '../../../site.config';
 const clinics = publishedClinics('phoenix', (c) => c.services.tms === true);
 const waiting = waitingClinics('phoenix', (c) => c.services.tms === true);
 // Search results title (gets " | Doors to Therapy" added) and the on-page heading.
-const title = 'TMS clinics in Phoenix, Scottsdale and Mesa';
+const title = 'TMS therapy clinics in Phoenix, Arizona';
 const h1 = 'TMS therapy clinics in Phoenix, Scottsdale, Mesa and nearby';
-const description = `${clinics.length} TMS therapy clinic locations in Phoenix, Scottsdale, Mesa, Gilbert and nearby, each hand-checked against two sources, with the device each one uses.`;
+const description = `${clinics.length} TMS clinic locations in Phoenix, Arizona, plus Scottsdale, Mesa, Gilbert and nearby, each hand-checked against two sources, with the device each uses.`;
 const url = new URL('/find-care/phoenix/tms/', site.url).href;
 const orgs = new Set(clinics.map((c) => c.organization)).size;
 const g = glance(clinics);
@@ -54,10 +54,16 @@ const neurostar = devices('NeuroStar');
       <GuideLinks intro="For help planning the drive and the time off, read" items={[
         { id: 'fitting-tms-sessions-around-work-and-family', label: 'how to fit TMS sessions around work and family' },
       ]} />
+
+      <h2 id="elsewhere-in-arizona">Looking for TMS therapy in Arizona outside Phoenix?</h2>
       <p>
         This directory covers only the Phoenix metro for now. If you're looking for TMS therapy elsewhere in Arizona, such as
         Tucson or Flagstaff, ask your insurance plan for its list of in-network TMS providers near you, then use the
         questions below when you call.
+      </p>
+      <p>
+        If the nearest clinic is a long drive, ask two things when you call: whether the first consult can happen by video,
+        and whether the clinic offers a schedule with fewer weeks of visits. Then check which schedule your plan pays for.
       </p>
 
       <h2 id="before-you-call">Before you call a TMS clinic</h2>

@@ -1,5 +1,5 @@
 ---
-title: "New DEA telehealth rules on January 1, 2027: what changes if you get ADHD or anxiety medication by video"
+title: "DEA telehealth rules 2027: ADHD and anxiety meds by video"
 description: "The DEA's new telehealth prescribing rules start January 1, 2027. What changes for ADHD and anxiety medication by video, what stays the same, and what to ask."
 section: getting-care
 targetKeyword: DEA telehealth rules 2027
