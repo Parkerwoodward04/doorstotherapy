@@ -8,7 +8,7 @@ export const site = {
   url: 'https://doorstotherapy.com',
   tagline: 'Plain-language guides for finding mental health care, written from the patient side of the phone.',
   description:
-    'Plain-language guides for people looking for mental health care: what to do when meds stop working, TMS, ketamine, insurance and your first psychiatry appointment.',
+    'Plain-language guides for finding mental health care in Arizona: TMS, IV ketamine, insurance, what to do when meds stop working and your first psychiatry visit.',
   locale: 'en_US',
   // Optional: an address readers can write to. Leave empty to hide it.
   contactEmail: '',
@@ -127,7 +127,7 @@ export const sections = {
     title: 'TMS',
     door: "I'm curious about TMS",
     blurb: 'What TMS is, what it feels like, how long it takes and what it costs.',
-    description: 'Plain-language TMS guides for people in Arizona: the questions to ask a TMS clinic before you book, and how to fit sessions around work and family.',
+    description: 'Plain-language TMS guides for people in Arizona: what TMS costs in Phoenix, the questions to ask a clinic before you book, and fitting sessions around work.',
   },
   ketamine: {
     title: 'Ketamine',
