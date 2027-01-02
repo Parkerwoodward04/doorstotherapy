@@ -102,12 +102,12 @@ export const reviewers: Array<{
 /**
  * Medical guides that may go live without a clinical review, by file name.
  * Parker approved the insurance and first appointment guides on Dec 30, 2026, and the TMS questions, therapy vs.
- * psychiatry vs. TMS, and Does TMS hurt guides on Dec 31, 2026, because Parker has no clinical reviewer.
- * Guides about changing medication or which conditions a treatment helps are still held.
+ * psychiatry vs. TMS, Does TMS hurt, and antidepressants guides on Dec 31, 2026, because Parker has no clinical reviewer.
+ * Guides about which conditions a treatment helps are still held.
  * Each one shows a "Not medically reviewed" label until a listed reviewer has signed it off.
  * Don't add a guide here without Parker's yes.
  */
-export const unreviewedGuides = ['tms-questions-before-booking', 'does-insurance-cover-tms', 'first-psychiatrist-appointment', 'therapy-vs-psychiatry-vs-tms', 'does-tms-hurt'];
+export const unreviewedGuides = ['tms-questions-before-booking', 'does-insurance-cover-tms', 'first-psychiatrist-appointment', 'therapy-vs-psychiatry-vs-tms', 'does-tms-hurt', 'antidepressants-not-working'];
 
 /** Guide sections, following the site map in the launch research doc. */
 export const sections = {
