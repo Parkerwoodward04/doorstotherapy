@@ -4,7 +4,6 @@
 //
 // With --base, only problems that the base build doesn't have stop the check. Older ones are just counted.
 // Links to other sites are tested only with --base, and only the ones the base build doesn't have.
-import { lookup } from 'node:dns/promises';
 import { appendFileSync, existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -138,7 +137,7 @@ function inspect(dir) {
 }
 
 /** 'broken' only when the other site clearly says so. Many sites turn away automated visitors, which proves nothing. */
-async function testLink(url, online) {
+async function testLink(url) {
   try {
     const res = await fetch(url, { signal: AbortSignal.timeout(20_000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; link-check)' } });
     await res.body?.cancel();
@@ -147,7 +146,8 @@ async function testLink(url, online) {
     if (res.status === 404 || res.status === 410) return { state: 'broken', why: `the site answered ${res.status}` };
     return res.ok ? { state: 'ok' } : { state: 'unknown', why: `the site answered ${res.status}` };
   } catch (err) {
-    if (online && err.cause?.code === 'ENOTFOUND') return { state: 'broken', why: "that web address doesn't exist" };
+    // Only trusted on GitHub: a computer that's offline or behind a filter gives the same error.
+    if (process.env.GITHUB_ACTIONS && err.cause?.code === 'ENOTFOUND') return { state: 'broken', why: "that web address doesn't exist" };
     return { state: 'unknown', why: 'the site did not answer' };
   }
 }
@@ -161,8 +161,7 @@ const olderCount = current.problems.length - fresh.length;
 const unknown = [];
 if (base) {
   const added = [...current.external].filter(([url]) => !base.external.has(url));
-  const online = await lookup(new URL(SITE).hostname).then(() => true, () => false);
-  const results = await Promise.all(added.map(([url]) => testLink(url, online)));
+  const results = await Promise.all(added.map(([url]) => testLink(url)));
   results.forEach(({ state, why }, i) => {
     const [url, page] = added[i];
     if (state === 'broken') fresh.push({ page, rule: 'Broken link', message: `It links to ${url}, but ${why}.` });
