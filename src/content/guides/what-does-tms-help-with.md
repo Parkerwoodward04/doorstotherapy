@@ -1,5 +1,5 @@
 ---
-title: "What does TMS help with? What the FDA has cleared, in plain words"
+title: "What does TMS help with? What the FDA has cleared"
 description: "What does TMS treat? See which conditions TMS devices are FDA-cleared for, with links to the FDA records, what's still being studied and what to ask a clinic."
 section: tms
 targetKeyword: what does tms treat
