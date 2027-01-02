@@ -144,6 +144,20 @@ The build stops with a clear message if:
 
 Every page gets the 988 crisis box, the medical disclaimer and a Disclosure link in its footer. The employer disclosure itself shows only where Serenity is mentioned (in the short note near the top of guides that mention it, and on the directory pages), not on the home page.
 
+### SEO check on pull requests
+
+Every pull request gets an "SEO check" (`.github/workflows/seo-check.yml`). It turns red when the pull request adds:
+
+- a title over 60 characters, not counting the site name;
+- a description shorter than 140 or longer than 160 characters;
+- a missing title or description, or one that another page already uses;
+- a broken link;
+- a page that's missing from the sitemap, or a sitemap entry that leads nowhere.
+
+Problems already on the live site don't turn it red. The length limits are our own targets, not Google rules, so a red check
+over a length doesn't stop you from merging. Drafts aren't on the site yet, so a guide is checked when it's set to `draft: false`.
+To list every problem on the site, run `npm run build` and then `npm run check:seo`.
+
 ### Writing rules (from the research doc's compliance checklist)
 
 - Say "FDA-cleared" for TMS devices and name the device.
@@ -164,6 +178,7 @@ npm install            # once
 npm run dev            # live preview at http://localhost:4321, drafts included
 npm run build          # the live site, drafts left out, into dist/
 npm run build:drafts   # a review build with drafts, marked noindex
+npm run check:seo      # list SEO problems in the last build
 npm run preview        # look at the last build locally
 ```
 
