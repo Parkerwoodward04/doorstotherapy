@@ -39,12 +39,3 @@ jobs:
           npx astro build
       - name: Check
         run: node scripts/check-seo.mjs dist --base ../main/dist
-      - name: Temporary test of every link to another site
-        run: |
-          cp -r dist ../nolinks && find ../nolinks -name '*.html' -exec sed -i -E 's#(href|src)="https?://[^"]*"##g' {} +
-          git fetch -q --depth=1 https://github.com/Parkerwoodward04/doorstotherapy refs/pull/22/head && git show FETCH_HEAD:src/content/guides/out-of-network-tms.md > /tmp/a.md
-          git fetch -q --depth=1 https://github.com/Parkerwoodward04/doorstotherapy refs/pull/25/head && git show FETCH_HEAD:src/content/guides/what-does-tms-help-with.md >> /tmp/a.md
-          mkdir dist/zz && grep -oE 'https?://[^")> ]+' /tmp/a.md | sort -u | sed 's#.*#<a href="&">x</a>#' > dist/zz/index.html
-          grep -ohE '<(a|img)[^>]* (href|src)="https?://[^"]*"' -r dist | grep -oE 'https?://[^"]*' | sort -u | wc -l > /tmp/n
-          GITHUB_STEP_SUMMARY=/tmp/s node scripts/check-seo.mjs dist --base ../nolinks > /dev/null || true
-          node -e 'const fs=require("fs");console.log("::notice title=LINKS::"+(fs.readFileSync("/tmp/n","utf8")+fs.readFileSync("/tmp/s","utf8").split("\n").filter(l=>/http/.test(l)).join("\n")).replace(/%/g,"%25").replace(/\n/g,"%0A"))'
