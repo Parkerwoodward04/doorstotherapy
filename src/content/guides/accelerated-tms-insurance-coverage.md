@@ -3,8 +3,8 @@ title: "Accelerated TMS insurance coverage: what to ask your plan"
 description: "Accelerated TMS insurance coverage depends on your plan's written policy. What to ask your insurer and clinic before booking several TMS sessions a day."
 section: insurance
 targetKeyword: accelerated tms insurance coverage
-published: 2026-12-31
-updated: 2026-12-31
+published: 2027-01-01
+updated: 2027-01-01
 image: paperwork
 # Drafted Dec 24, 2026 by the weekday SEO task, from the content plan's "Next" keyword row (Parker, Dec 22, 2026).
 # Coverage questions only: the schedule is described in general terms, with nothing on results or who it suits.
